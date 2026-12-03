@@ -1072,4 +1072,54 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/piece-of-here/ko/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/piece-of-here/en/" />
   </url>
+  <url>
+    <loc>https://hinomaru-labs.com/nendocue/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/nendocue/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/nendocue/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/nendocue/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/nendocue/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/nendocue/hi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/nendocue/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/nendocue/en/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/nendocue/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/nendocue/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/nendocue/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/nendocue/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/nendocue/hi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/nendocue/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/nendocue/zh-hans/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/nendocue/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/nendocue/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/nendocue/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/nendocue/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/nendocue/hi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/nendocue/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/nendocue/zh-hant/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/nendocue/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/nendocue/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/nendocue/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/nendocue/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/nendocue/hi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/nendocue/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/nendocue/hi/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/nendocue/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/nendocue/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/nendocue/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/nendocue/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/nendocue/hi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/nendocue/" />
+  </url>
 </urlset>
