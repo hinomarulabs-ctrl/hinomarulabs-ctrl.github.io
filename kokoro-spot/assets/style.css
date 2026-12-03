@@ -180,3 +180,9 @@ body:has(.screen-dialog[open]){overflow:hidden}
 .play-badge img{display:block;width:var(--badge-width);max-width:100%;height:auto;object-fit:contain;border:0;border-radius:0;box-shadow:none;filter:none}
 @media(max-width:760px){.play-badge{--badge-width:180px;--badge-space:14px}}
 @media(max-width:370px){.play-badge{--badge-width:160px;--badge-space:12px}}
+
+/* Keep the platform badges aligned without crowding narrow screens. */
+.store-badges{display:flex;align-items:center;gap:12px;flex-wrap:wrap;max-width:100%}
+.download-actions .store-badges{justify-content:center}
+.store-badges .app-store-badge,.store-badges .play-badge{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:48px;padding:0;line-height:0}
+.store-badges .app-store-badge img,.store-badges .play-badge img{display:block;width:auto;height:40px;max-width:100%}
