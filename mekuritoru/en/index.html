@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mekuritoru | Auto Scan for Books &amp; Manga</title>
-  <meta name="description" content="Scan paper books and manga as you turn the pages. Edit scans in batches, read them on your phone, or export to PDF or CBZ. Free for Android.">
+  <meta name="description" content="Scan paper books and manga as you turn the pages. Edit scans in batches, read them on your phone, or export to PDF or CBZ. Free for iPhone and Android.">
   <meta name="theme-color" content="#153d31">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
@@ -27,7 +27,7 @@
   <meta property="og:image:alt" content="An open manga book and the Mekuritoru reader">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="../assets/icon.png">
-  <link rel="stylesheet" href="../styles.css?v=f163149c2e">
+  <link rel="stylesheet" href="../styles.css?v=4b11b0dabd">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -58,9 +58,7 @@
             <a href="/mekuritoru/zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
           </nav>
         </details>
-        <a class="store-badge store-badge-compact" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.mekuritoru">
-          <img src="../assets/en/google-play.png" width="646" height="250" alt="Get it on Google Play">
-        </a>
+        <a class="header-download" href="#downloads">Download</a>
       </div>
     </div>
   </header>
@@ -72,10 +70,15 @@
           <p class="hero-label">Book &amp; manga scanner</p>
           <h1 id="hero-title"><span>Turn the page.</span><span>Save the book.</span></h1>
           <p class="hero-description">Point your camera at an open book and turn the page. <br class="desktop-break"><span class="app-name">Mekuritoru</span> automatically captures the next spread. <br class="desktop-break">Read the scanned book right on your phone.</p>
-          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.mekuritoru">
-            <img src="../assets/en/google-play.png" width="646" height="250" alt="Get it on Google Play">
-          </a>
-          <p class="download-note">Free for Android</p>
+          <div class="store-links">
+            <a class="store-badge store-badge-app-store" href="https://apps.apple.com/us/app/mekuritoru-book-manga-scan/id6837563279">
+              <img src="../assets/app-store-en-us.svg" width="120" height="40" alt="Download on the App Store">
+            </a>
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.mekuritoru">
+              <img src="../assets/en/google-play.png" width="646" height="250" alt="Get it on Google Play">
+            </a>
+          </div>
+          <p class="download-note">Free for iPhone and Android</p>
         </div>
         <figure class="hero-art" aria-label="A paper book alongside its scanned pages in the Mekuritoru reader">
           <span class="frame frame-top" aria-hidden="true"></span>
@@ -187,7 +190,7 @@
       </div>
     </section>
 
-    <section class="download-section" aria-labelledby="download-title">
+    <section id="downloads" class="download-section" aria-labelledby="download-title">
       <div class="container download-inner">
         <div class="download-brand">
           <img src="../assets/icon.png" width="60" height="60" alt="" loading="lazy">
@@ -196,9 +199,14 @@
             <p>Book &amp; manga scanner</p>
           </div>
         </div>
-        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.mekuritoru">
-          <img src="../assets/en/google-play.png" width="646" height="250" alt="Get it on Google Play">
-        </a>
+        <div class="store-links">
+          <a class="store-badge store-badge-app-store" href="https://apps.apple.com/us/app/mekuritoru-book-manga-scan/id6837563279">
+            <img src="../assets/app-store-en-us.svg" width="120" height="40" alt="Download on the App Store">
+          </a>
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.mekuritoru">
+            <img src="../assets/en/google-play.png" width="646" height="250" alt="Get it on Google Play">
+          </a>
+        </div>
       </div>
     </section>
   </main>
@@ -216,6 +224,7 @@
         <a href="/mekuritoru/zh-cn/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
         <a href="/mekuritoru/zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
       </nav>
+      <small class="store-credit">Apple, the Apple logo, App Store, and iPhone are trademarks of Apple Inc.</small>
     </div>
   </footer>
 </body>
