@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://hinomaru-labs.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/" />
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://hinomaru-labs.com/en/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/" />
@@ -1225,5 +1225,109 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/railway-sketchbook/pt-br.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/railway-sketchbook/ko.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/railway-sketchbook/en.html" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/globe-and-page/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/globe-and-page/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/globe-and-page/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/globe-and-page/id/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/globe-and-page/hi/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/globe-and-page/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/globe-and-page/en/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/globe-and-page/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/globe-and-page/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/globe-and-page/id/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/globe-and-page/hi/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/globe-and-page/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/globe-and-page/zh-hans/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/globe-and-page/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/globe-and-page/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/globe-and-page/id/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/globe-and-page/hi/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/globe-and-page/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/globe-and-page/zh-hant/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/globe-and-page/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/globe-and-page/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/globe-and-page/id/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/globe-and-page/hi/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/globe-and-page/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/globe-and-page/id/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/globe-and-page/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/globe-and-page/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/globe-and-page/id/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/globe-and-page/hi/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/globe-and-page/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/globe-and-page/hi/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/globe-and-page/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/globe-and-page/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/globe-and-page/id/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/globe-and-page/hi/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/globe-and-page/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/globe-and-page/pt-br/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/globe-and-page/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/globe-and-page/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/globe-and-page/id/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/globe-and-page/hi/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/globe-and-page/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/globe-and-page/ko/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/globe-and-page/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/globe-and-page/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/globe-and-page/id/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/globe-and-page/hi/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/globe-and-page/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/" />
   </url>
 </urlset>

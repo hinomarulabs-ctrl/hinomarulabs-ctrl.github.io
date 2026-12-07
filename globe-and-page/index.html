@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>まわる世界図鑑｜3D地球儀で世界の国々と人口・GDPを調べる</title>
+  <meta name="description" content="まわる世界図鑑は、3D地球儀で199の国・地域をめぐるAndroidアプリ。国旗・首都・主要産業を調べ、人口・GDP・面積などの世界ランキングや2か国比較をオフラインで見られます。">
+  <meta name="theme-color" content="#071c33">
+  <link rel="canonical" href="https://hinomaru-labs.com/globe-and-page/">
+  <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/">
+  <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/globe-and-page/zh-hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/globe-and-page/zh-hant/">
+  <link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/globe-and-page/id/">
+  <link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/globe-and-page/hi/">
+  <link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/globe-and-page/pt-br/">
+  <link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preload" href="assets/atlas-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="language-menu.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:site_name" content="まわる世界図鑑">
+  <meta property="og:title" content="まわる世界図鑑｜3D地球儀で、199の国・地域へ">
+  <meta property="og:description" content="まわる世界図鑑は、3D地球儀で199の国・地域をめぐるAndroidアプリ。国旗・首都・主要産業を調べ、人口・GDP・面積などの世界ランキングや2か国比較をオフラインで見られます。">
+  <meta property="og:url" content="https://hinomaru-labs.com/globe-and-page/">
+  <meta property="og:image" content="https://hinomaru-labs.com/globe-and-page/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="青い地球儀と、まわる世界図鑑の紹介">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "@id": "https://hinomaru-labs.com/globe-and-page/#app",
+    "name": "まわる世界図鑑 - 3D地球儀",
+    "alternateName": "Globe & Page",
+    "url": "https://hinomaru-labs.com/globe-and-page/",
+    "description": "まわる世界図鑑は、3D地球儀で199の国・地域をめぐるAndroidアプリ。国旗・首都・主要産業を調べ、人口・GDP・面積などの世界ランキングや2か国比較をオフラインで見られます。",
+    "applicationCategory": "ReferenceApplication",
+    "operatingSystem": "Android",
+    "inLanguage": "ja",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Hinomaru Labs",
+      "url": "https://hinomaru-labs.com/"
+    },
+    "image": "https://hinomaru-labs.com/globe-and-page/assets/icon.png",
+    "installUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=ja",
+    "offers": {
+      "@type": "Offer",
+      "price": 0,
+      "priceCurrency": "JPY",
+      "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=ja"
+    }
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へスキップ</a>
+  <div class="opening">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <img src="assets/icon.png" alt="" width="42" height="42">
+          <span>まわる世界図鑑</span>
+        </a>
+        <div class="header-tools">
+          <nav aria-label="ページ内メニュー">
+            <a href="#features">機能</a>
+            <a href="#sources">データと出典</a>
+            <a href="#faq">よくある質問</a>
+          </nav>
+          <details class="language-menu">
+            <summary><span class="sr-only">表示言語 </span><span>日本語</span></summary>
+            <ul aria-label="表示言語">
+            <li><a href="./" hreflang="ja" lang="ja" aria-current="page">日本語</a></li>
+            <li><a href="en/" hreflang="en" lang="en">English</a></li>
+            <li><a href="zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+            <li><a href="zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+            <li><a href="id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+            <li><a href="hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+            <li><a href="pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+            <li><a href="ko/" hreflang="ko" lang="ko">한국어</a></li>
+            </ul>
+          </details>
+        </div>
+        <a class="store-link store-link-outline" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=ja" aria-label="Google Playでまわる世界図鑑を開く">
+          <span class="play-symbol" aria-hidden="true"></span><span>Google Play</span>
+        </a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1 id="hero-title"><span>地球儀で、</span><span>世界をひらく。</span></h1>
+            <p class="hero-description">3D地球儀を回して、199の国・地域へ。<br>国旗や首都、産業、人口・GDPがわかります。</p>
+            <a class="store-link store-link-fill" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=ja">
+              <span class="play-symbol" aria-hidden="true"></span><span>Google Play で入手</span>
+            </a>
+          </div>
+          <div class="hero-art">
+            <div class="orbits" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img class="hero-globe" src="assets/globe.webp" alt="大西洋を中心に、アメリカ大陸とヨーロッパ・アフリカが見える3D地球儀" width="960" height="960" fetchpriority="high">
+          </div>
+        </div>
+      </section>
+      <div class="paper">
+        <div class="container">
+          <section id="features" class="feature-section" aria-labelledby="features-title">
+            <div class="section-title">
+              <h2 id="features-title">世界を知る、3つの見方</h2>
+            </div>
+            <div class="features">
+              <article class="feature">
+                <div class="device-stage">
+                  <img src="assets/explore.webp" alt="Androidの地球儀画面。地球儀の上で国の位置を調べることができる" width="540" height="960" loading="lazy" decoding="async">
+                </div>
+                <h3>地球儀から国を開く</h3>
+                <p>3D地球儀を指で回して、気になる国をタップ。場所がわからない国は、国名検索で見つけられます。</p>
+              </article>
+              <article class="feature">
+                <div class="device-stage">
+                  <img src="assets/country.webp" alt="チリの国カード。国旗に加え、銅鉱業などの主な産業や人口、GDPを表示" width="540" height="960" loading="lazy" decoding="async">
+                </div>
+                <h3>国の暮らしと産業を読む</h3>
+                <p>国旗や首都、言語や通貨を確認できます。たとえばチリの銅鉱業から、電線に使われる銅の生産や貿易をたどれます。</p>
+              </article>
+              <article class="feature">
+                <div class="device-stage">
+                  <img src="assets/rankings.webp" alt="世界のGDPランキング。人口、一人当たりGDP、面積、人口密度にも切り替えられる" width="540" height="960" loading="lazy" decoding="async">
+                </div>
+                <h3>世界ランキングで比べる</h3>
+                <p>人口、GDP、一人当たりGDP、面積、人口密度を見比べられます。チリとアルゼンチンなど、選んだ2か国の数字も並べて確認できます。</p>
+              </article>
+            </div>
+          </section>
+          <section id="sources" class="data-section" aria-labelledby="sources-title">
+            <div class="data-intro">
+              <h2 id="sources-title">データの見方と出典</h2>
+              <p>国や地域によって、統計がそろう年は異なります。世界ランキングは基準年をそろえて、指標ごとに該当年のデータがある国・地域を集計します。数値とあわせて、年・単位・出典をアプリで確認できます。</p>
+            </div>
+            <dl class="data-list">
+              <div>
+                <dt>地図と地形</dt>
+                <dd><a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-cross-blend-hypso/" lang="en">Natural Earth</a></dd>
+              </div>
+              <div>
+                <dt>人口・経済など</dt>
+                <dd><a href="https://datatopics.worldbank.org/world-development-indicators/" lang="en">World Development Indicators</a></dd>
+              </div>
+              <div>
+                <dt>産業別データ</dt>
+                <dd><a href="https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information" lang="en">USGS</a>、<a href="https://www.fao.org/faostat/en/#data/QCL" lang="en">FAOSTAT</a>、<a href="https://wits.worldbank.org/" lang="en">World Bank WITS</a> など</dd>
+              </div>
+              <div>
+                <dt>未収録の数値</dt>
+                <dd>対象の統計がない場合は「データなし」と表示</dd>
+              </div>
+            </dl>
+          </section>
+          <section id="faq" class="faq-section" aria-labelledby="faq-title">
+            <div class="faq-heading">
+              <h2 id="faq-title">よくある質問</h2>
+            </div>
+            <div class="faq-list">
+              <details open>
+                <summary>どんなアプリですか？</summary>
+                <p>まわる世界図鑑は、3D地球儀で199の国・地域を調べられるAndroid向けの地理図鑑です。国旗、首都、文化や産業、人口・GDPなどをひとつのアプリで確認できます。</p>
+              </details>
+              <details>
+                <summary>どのランキングを見られますか？</summary>
+                <p>人口、GDP（国内総生産）、一人当たりGDP、面積、人口密度の5種類です。同じ指標の数字を2か国で並べる比較画面もあります。</p>
+              </details>
+              <details>
+                <summary>オフラインで使えますか？</summary>
+                <p>はい。地球儀、国カード、世界ランキングはアプリに収録されています。出典のウェブページを開く際はインターネット接続が必要です。</p>
+              </details>
+              <details>
+                <summary>無料で使えますか？</summary>
+                <p>Google Playから無料でインストールできます。アプリ内に広告が表示される場合があります。</p>
+              </details>
+            </div>
+          </section>
+        </div>
+      </div>
+      <section class="closing" aria-labelledby="closing-title">
+        <div class="closing-map" aria-hidden="true"><i></i><i></i></div>
+        <div class="container closing-inner">
+          <img src="assets/icon.png" alt="" width="78" height="78" loading="lazy" decoding="async">
+          <h2 id="closing-title">気になる国から、世界へ。</h2>
+          <a class="store-link store-link-fill" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=ja">
+            <span class="play-symbol" aria-hidden="true"></span><span>Google Play で入手</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="https://hinomaru-labs.com/" lang="en">Hinomaru Labs</a>
+      <a href="https://hinomaru-labs.com/privacy.html" hreflang="en">プライバシーポリシー</a>
+    </div>
+  </footer>
+</body>
+</html>
