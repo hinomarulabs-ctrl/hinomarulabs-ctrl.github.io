@@ -118,20 +118,55 @@ h3 { font-size: clamp(1.25rem, 2.05vw, 1.85rem); line-height: 1.35; letter-spaci
   white-space: nowrap;
 }
 .language-switch:hover { background-color: #23473b; }
-.store-badge {
-  display: inline-block;
-  width: clamp(12.5rem, 17.5vw, 16rem);
-  vertical-align: middle;
+.header-download {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: 1rem;
+  border-radius: .5rem;
+  background: var(--mint);
+  color: var(--forest);
+  font-size: .925rem;
+  font-weight: 750;
+  text-decoration: none;
+  white-space: nowrap;
 }
-.store-badge img { width: 100%; height: auto; }
-.store-badge-header { flex: none; width: clamp(10.125rem, 13.75vw, 13.25rem); }
-/* Match the visible size of the Japanese badge while keeping the English artwork intact. */
-.store-badge:lang(en) { width: clamp(14.3rem, 20vw, 18.3rem); }
-.store-badge-header:lang(en) {
-  width: clamp(11.55rem, 15.7vw, 15.15rem);
-  margin-inline-end: clamp(-.96rem, -1vw, -.735rem);
+.header-download:hover { background: #bce5d3; }
+
+.store-links {
+  --badge-height: clamp(3rem, 4.6vw, 3.75rem);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .85rem 1rem;
 }
-.hero .store-badge:lang(en) { margin-inline-start: clamp(-1.16rem, -1.27vw, -.91rem); }
+.closing .store-links { justify-content: center; }
+.store-badge { display: block; flex: none; border-radius: .5rem; }
+.store-badge-app-store img { width: auto; height: var(--badge-height); }
+
+/* Align the visible artwork using the transparent margins of each Play badge. */
+.store-badge-play {
+  --play-artwork-width: 646;
+  --play-visible-width: 646;
+  --play-visible-height: 192;
+  position: relative;
+  width: calc(var(--badge-height) * var(--play-visible-width) / var(--play-visible-height));
+  height: var(--badge-height);
+}
+.store-badge-play:lang(en) {
+  --play-visible-width: 564;
+  --play-visible-height: 168;
+}
+.store-badge-play img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(100% * var(--play-artwork-width) / var(--play-visible-width));
+  max-width: none;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
 
 .hero-grid {
   display: grid;
@@ -315,7 +350,7 @@ h3 { font-size: clamp(1.25rem, 2.05vw, 1.85rem); line-height: 1.35; letter-spaci
 }
 
 @media (max-width: 480px) {
-  .store-badge-header { display: none; }
+  .header-download { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

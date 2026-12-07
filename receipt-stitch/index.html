@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#102d25">
   <title>領収書つづり｜レシートを読み取り、月ごとにPDF化</title>
-  <meta name="description" content="紙のレシートを撮影し、日付・金額・店名を自動で読み取り。電子領収書と一緒に月ごとに整理し、経費精算に添付できる索引付きPDFを作れます。Androidで無料、登録不要。">
+  <meta name="description" content="紙のレシートを撮影し、日付・金額・店名を自動で読み取り。電子領収書と一緒に月ごとに整理し、経費精算に添付できる索引付きPDFを作れます。iPhone・iPad・Androidで無料、登録不要。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:locale:alternate" content="en_US">
@@ -27,8 +27,11 @@
       "name": "領収書つづり",
       "inLanguage": "ja",
       "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Android",
-      "installUrl": "https://play.google.com/store/apps/details?id=jp.hinomarulabs.receipt_submission",
+      "operatingSystem": ["iOS", "iPadOS", "Android"],
+      "installUrl": [
+        "https://apps.apple.com/jp/app/id6837590242",
+        "https://play.google.com/store/apps/details?id=jp.hinomarulabs.receipt_submission"
+      ],
       "offers": { "@type": "Offer", "price": 0, "priceCurrency": "JPY" }
     }
   </script>
@@ -47,9 +50,7 @@
         <a href="#faq">よくある質問</a>
       </nav>
       <a class="language-switch" href="./en/" hreflang="en" lang="en">English</a>
-      <a class="store-badge store-badge-header" href="https://play.google.com/store/apps/details?id=jp.hinomarulabs.receipt_submission">
-        <img src="./assets/google-play-badge-ja.png" alt="Google Play で手に入れよう" width="646" height="250">
-      </a>
+      <a class="header-download" href="#download">入手する</a>
     </div>
   </header>
 
@@ -62,9 +63,14 @@
             <span class="hero-emphasis">ひとつのPDFに。</span>
           </h1>
           <p class="hero-description">撮ったレシートも、受け取ったPDFも。<span class="phrase">日付・金額・店名</span>を読み取り、<span class="phrase">経費精算に添付できる</span><span class="phrase">月別PDFへ。</span></p>
-          <a class="store-badge" href="https://play.google.com/store/apps/details?id=jp.hinomarulabs.receipt_submission">
-            <img src="./assets/google-play-badge-ja.png" alt="Google Play で手に入れよう" width="646" height="250">
-          </a>
+          <div class="store-links" id="download">
+            <a class="store-badge store-badge-app-store" href="https://apps.apple.com/jp/app/id6837590242">
+              <img src="./assets/app-store-ja-jp.svg" alt="App Storeからダウンロード" width="109" height="40">
+            </a>
+            <a class="store-badge store-badge-play" href="https://play.google.com/store/apps/details?id=jp.hinomarulabs.receipt_submission">
+              <img src="./assets/google-play-badge-ja.png" alt="Google Play で手に入れよう" width="646" height="250">
+            </a>
+          </div>
           <p class="hero-note">無料・広告あり<span aria-hidden="true"> ／ </span><span class="screen-reader">、</span>アカウント登録不要</p>
         </div>
         <div class="hero-photo">
@@ -140,9 +146,14 @@
   <footer class="site-footer">
     <section class="closing content-width" aria-labelledby="closing-title">
       <h2 id="closing-title">月末の領収書を、ひとつに。</h2>
-      <a class="store-badge" href="https://play.google.com/store/apps/details?id=jp.hinomarulabs.receipt_submission">
-        <img src="./assets/google-play-badge-ja.png" alt="Google Play で手に入れよう" width="646" height="250">
-      </a>
+      <div class="store-links">
+        <a class="store-badge store-badge-app-store" href="https://apps.apple.com/jp/app/id6837590242">
+          <img src="./assets/app-store-ja-jp.svg" alt="App Storeからダウンロード" width="109" height="40">
+        </a>
+        <a class="store-badge store-badge-play" href="https://play.google.com/store/apps/details?id=jp.hinomarulabs.receipt_submission">
+          <img src="./assets/google-play-badge-ja.png" alt="Google Play で手に入れよう" width="646" height="250">
+        </a>
+      </div>
     </section>
     <div class="footer-links content-width">
       <a class="footer-brand" href="#">領収書つづり</a>
