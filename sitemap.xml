@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://hinomaru-labs.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/" />
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://hinomaru-labs.com/en/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/" />
@@ -1329,5 +1329,109 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/globe-and-page/pt-br/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/tokubai-clip/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/tokubai-clip/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/tokubai-clip/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/tokubai-clip/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/tokubai-clip/id.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/tokubai-clip/hi.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/tokubai-clip/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/tokubai-clip/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/tokubai-clip/en.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/tokubai-clip/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/tokubai-clip/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/tokubai-clip/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/tokubai-clip/id.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/tokubai-clip/hi.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/tokubai-clip/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/tokubai-clip/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/tokubai-clip/zh-hans.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/tokubai-clip/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/tokubai-clip/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/tokubai-clip/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/tokubai-clip/id.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/tokubai-clip/hi.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/tokubai-clip/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/tokubai-clip/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/tokubai-clip/zh-hant.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/tokubai-clip/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/tokubai-clip/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/tokubai-clip/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/tokubai-clip/id.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/tokubai-clip/hi.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/tokubai-clip/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/tokubai-clip/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/tokubai-clip/id.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/tokubai-clip/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/tokubai-clip/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/tokubai-clip/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/tokubai-clip/id.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/tokubai-clip/hi.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/tokubai-clip/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/tokubai-clip/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/tokubai-clip/hi.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/tokubai-clip/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/tokubai-clip/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/tokubai-clip/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/tokubai-clip/id.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/tokubai-clip/hi.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/tokubai-clip/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/tokubai-clip/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/tokubai-clip/pt-br.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/tokubai-clip/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/tokubai-clip/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/tokubai-clip/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/tokubai-clip/id.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/tokubai-clip/hi.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/tokubai-clip/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/tokubai-clip/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+  </url>
+  <url>
+    <loc>https://hinomaru-labs.com/tokubai-clip/ko.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/tokubai-clip/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/tokubai-clip/zh-hans.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/tokubai-clip/zh-hant.html" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://hinomaru-labs.com/tokubai-clip/id.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/tokubai-clip/hi.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/tokubai-clip/pt-br.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/tokubai-clip/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/tokubai-clip/en.html" />
   </url>
 </urlset>

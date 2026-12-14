@@ -1,0 +1,106 @@
+@font-face{font-family:Nunito;src:url("assets/Nunito.woff2") format("woff2");font-weight:200 1000;font-display:swap}
+@font-face{font-family:Devanagari;src:url("assets/NotoSansDevanagari.woff2") format("woff2");font-weight:100 900;font-display:swap}
+html:not([lang=ja]){font-family:Nunito,system-ui,sans-serif;font-weight:600;line-height:1.55}
+html[lang=zh-Hans]{font-family:Nunito,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+html[lang=zh-Hant]{font-family:Nunito,"PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}
+html[lang=ko]{font-family:Nunito,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all}
+html[lang=hi]{font-family:Nunito,Devanagari,sans-serif}
+html:not([lang=ja]) :is(h1,h2,h3,.brand){font-weight:1000;letter-spacing:-.036em}
+html:not([lang=ja]) .brand{font-family:Nunito,sans-serif;font-size:clamp(22px,2.96cqw,36px);white-space:nowrap}
+.bar{column-gap:clamp(12px,1.8cqw,24px);row-gap:6px}
+.bar nav{margin-left:auto;gap:clamp(14px,2.16cqw,30px)}
+.languages{position:relative;flex:none}
+.languages summary{cursor:pointer;display:flex;align-items:center;justify-content:center;list-style:none;gap:8px;min-width:54px;min-height:44px;padding:0 8px;font:750 15px/1.3 Nunito,Devanagari,system-ui,sans-serif}
+.languages summary::-webkit-details-marker{display:none}
+.languages summary:after{content:"";width:6px;height:6px;transform:translateY(-2px) rotate(45deg);border:solid currentColor;border-width:0 2px 2px 0}
+.languages[open] summary:after{transform:translateY(1px) rotate(-135deg)}
+.language-menu{position:absolute;top:calc(100% + 6px);right:0;width:min(230px,83vw);max-height:min(68vh,370px);overflow-y:auto;overscroll-behavior:contain;background:#fff;border:1px solid #0b423329;box-shadow:0 7px 25px #30270f35;border-radius:16px;padding:8px}
+.language-menu a,.language-list a{display:flex;align-items:center;min-height:44px;line-height:1.3;font-family:Nunito,Devanagari,system-ui,sans-serif;overflow-wrap:anywhere}
+.language-menu a{padding:.55em .86em;font-weight:700;border-radius:9px}
+.language-menu a:focus-visible,.language-list a:focus-visible{outline-offset:-3px}
+.language-menu a:hover{background:#f3f8f5}
+.language-menu a[aria-current]{background:var(--yellow);font-weight:900}
+.language-list{display:flex;flex-wrap:wrap;gap:0 1.65em;justify-content:center;width:fit-content;margin:1em auto 0;max-width:100%}
+.language-list a{font-weight:600}
+.language-list a[aria-current]{color:var(--yellow);font-weight:850}
+.language-list a:hover{text-decoration:underline}
+.language-list a:focus-visible,footer a:focus-visible{outline-color:var(--yellow)}
+/* Local editions reuse the printed flyer from the store artwork. */
+.paperclip{display:none}
+html:not([lang=ja]) .paper{background:white var(--paper) center / contain no-repeat;aspect-ratio:3/4;border:.48cqw solid white;border-radius:.3cqw;top:1.5cqw;left:3.25cqw;width:23.55cqw}
+html:not([lang=ja]) .paperclip{display:block;position:absolute;color:#0a5847;width:20%;height:18%;top:-12%;left:8%;transform:rotate(-18deg);filter:drop-shadow(0 2px 1px #193a3040)}
+html:not([lang=ja]) .add-menu .phone:before{background-image:var(--add)}
+html:not([lang=ja]) .select-dates .phone:before{background-image:var(--dates)}
+html:not([lang=ja]) h1{font-size:8.6cqw;letter-spacing:-.036em;line-height:1.06}
+html:is([lang=en],[lang=id]) .pitch h1{font-size:7.65cqw;font-weight:950}
+html:not([lang=ja]) h1 .rays{right:-.6em;top:-.32em;width:.68em}
+html:not([lang=ja]) h1 .paint{top:99%;height:18%}
+html:not([lang=ja]) .lead{max-width:94%;font-size:clamp(1rem,2.07cqw,25px);line-height:1.44;letter-spacing:-.012em;text-wrap:pretty}
+html:not([lang=ja]) .availability{font-size:clamp(.815rem,1.35cqw,1.05rem)}
+html:not([lang=ja]) .center-title{line-height:1.23;text-wrap:balance}
+html:not([lang=ja]) .center-title span{max-width:100%;word-break:normal}
+html:not([lang=ja]) .center-title .paint{height:.21em;inset:auto 5% -.23em;width:90%}
+html:not([lang=ja]) .examples p{max-width:28em;line-height:1.6;letter-spacing:0;text-wrap:balance}
+html:not([lang=ja]) .examples h3{line-height:1.28}
+html:not([lang=ja]) .favorites h2{font-size:clamp(26px,3.85cqw,46px);line-height:1.2}
+html:not([lang=ja]) .favorites p{letter-spacing:0;line-height:1.62}
+html:not([lang=ja]) .favorites .rays{right:-.8em;top:-.24em;width:.78em}
+html:not([lang=ja]) .questions p{line-height:1.7}
+html:not([lang=ja]) .get h2{font-size:clamp(25px,3.7cqw,46px);max-width:16em;text-wrap:balance}
+html:not([lang=ja]) .get .rays{right:-.8em;top:-.32em}
+html:not([lang=ja]) .get-copy{max-width:73%}
+html[lang=hi] :is(.pitch h1,.favorites h2,.center-title,.examples h3,.get-copy h2){letter-spacing:0;line-height:1.36}
+html[lang=hi] .pitch h1{font-size:7.35cqw}
+html[lang=hi] .pitch h1 .paint{top:90%}
+html[lang=hi] .pitch .lead{line-height:1.6;font-size:max(1.03rem,2.04cqw)}
+html[lang=hi] .examples p{line-height:1.72}
+html[lang=ko] .pitch h1{line-height:1.16}
+html:is([lang=zh-Hans],[lang=zh-Hant]) .pitch h1{line-height:1.18}
+html:is([lang=zh-Hans],[lang=zh-Hant],[lang=ko]) .examples p{line-height:1.78}
+@media(max-width:970px){
+ .bar .download-link{display:none}
+ .bar nav{gap:1.95cqw}
+ html:not([lang=ja]) .availability span+span{padding-left:.4em;margin-left:.4em}
+}
+@media(max-width:760px),(max-width:47.5em){
+ .bar{padding-block:12px 7px;gap:0;display:grid;grid-template-columns:1fr auto}
+ .bar nav{grid-area:2/1/3/3;margin:auto;justify-content:center;gap:0 5cqw;flex-wrap:wrap}
+ .bar .how-link{display:inline-flex}
+ .bar .languages{grid-area:1/2}
+ .languages summary{font-size:clamp(13px,4.2cqw,16px);padding:0 4px;gap:6px}
+ .brand{font-size:clamp(21px,6.1cqw,30px)}
+ html:not([lang=ja]) .brand{font-size:clamp(18px,6.12cqw,31px)}
+ html:not([lang=ja]) .paper{top:4cqw;left:6.2cqw;width:44cqw;border-width:.82cqw}
+ html:not([lang=ja]) .keyvisual{padding-top:4.6cqw}
+ html:not([lang=ja]) h1{font-size:16.5cqw;line-height:1.05}
+ html:not([lang=ja]) h1 span:first-child{padding-left:0}
+ html:not([lang=ja]) h1 span:last-child{transform:none}
+ html:not([lang=ja]) .pitch .lead{font-size:clamp(1rem,4.98cqw,1.4rem);text-wrap:balance;margin-inline:auto;max-width:100%;margin-top:6.5cqw}
+ html:not([lang=ja]) .availability{font-size:clamp(.8125rem,3.94cqw,1rem);gap:.5em 0}
+ html:not([lang=ja]) .availability span+span{margin-left:.52em;padding-left:.52em}
+ html:not([lang=ja]) .center-title{font-size:clamp(26px,8cqw,40px)}
+ html:not([lang=ja]) .center-title .paint{width:66%;left:17%}
+ html:not([lang=ja]) .examples p{max-width:26em}
+ html:not([lang=ja]) .favorites h2{font-size:clamp(24px,7.75cqw,38px);max-width:100%}
+ html:not([lang=ja]) .favorites .rays{right:-.64em}
+ html:not([lang=ja]) .get-copy{max-width:100%}
+ html:not([lang=ja]) .get h2{font-size:clamp(23px,7.35cqw,34px);max-width:88cqw}
+ html:is([lang=en],[lang=id]) .pitch h1{font-size:15.46cqw}
+ html[lang=hi] .pitch h1{font-size:14.3cqw;line-height:1.36}
+ .language-list{gap:0 1.35em}
+}
+@container(max-width:18rem){
+ .bar nav{gap:0 .8em}
+ .availability span+span{border:0}
+}
+/* Preserve brand names and natural phrase breaks in compact headings. */
+.app-name{display:inline-block;white-space:nowrap;font-family:Nunito,sans-serif}
+html:is([lang=zh-Hans],[lang=zh-Hant],[lang=ko]) #how-title>span{word-break:keep-all}
+html:not([lang=ja]) .get h2{letter-spacing:-.035em}
+@media(max-width:760px),(max-width:47.5em){
+ html:not([lang=ja]) .get h2{font-size:min(7.05cqw,34px);max-width:91cqw}
+ html:is([lang=zh-Hans],[lang=zh-Hant],[lang=ko],[lang=hi]) .app-name{display:block}
+ html:is([lang=zh-Hans],[lang=zh-Hant],[lang=ko],[lang=hi]) .get-copy h2{line-height:1.34}
+}
+.bar nav a,.language-list a{min-width:44px;justify-content:center}
+.questions :is(summary,p){overflow-wrap:anywhere;hyphens:auto}
