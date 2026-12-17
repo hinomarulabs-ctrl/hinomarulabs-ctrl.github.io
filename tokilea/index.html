@@ -3,103 +3,261 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tokilea（トキレア）｜腕時計の管理・着用記録・整備履歴</title>
+  <meta name="description" content="Tokilea（トキレア）は、腕時計の写真、着用日、思い出、修理やオーバーホールの履歴を一本ごとに記録できる時計管理アプリです。全機能無料・広告付き。アカウント登録は不要です。">
+  <meta name="theme-color" content="#031713">
   <link rel="canonical" href="https://hinomaru-labs.com/tokilea/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/tokilea/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/tokilea/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hinomaru-labs.com/tokilea/zh-hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://hinomaru-labs.com/tokilea/zh-hant/">
   <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/tokilea/en/">
-  <title>Tokilea（トキレア）｜腕時計の管理・整備履歴・思い出を一冊に</title>
-  <meta name="description" content="Tokilea（トキレア）は、大切な腕時計の写真、思い出、整備履歴、日々の着用を一本ごとに残せる時計管理アプリ。オーバーホールや修理の費用、次回整備予定もまとめて記録。全機能無料・広告付き、アカウント登録不要。">
-  <meta name="theme-color" content="#23372e">
-
-
-
-
-  <meta property="og:site_name" content="Tokilea">
-
   <link rel="icon" href="./assets/tokilea-icon.webp" type="image/webp">
-  <link rel="stylesheet" href="./styles.css">
-  <script type="application/ld+json" id="app-schema">{"@context":"https://schema.org","@type":"MobileApplication","name":"Tokilea","alternateName":"トキレア","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, Android","downloadUrl":["https://apps.apple.com/jp/app/tokilea-%E8%85%95%E6%99%82%E8%A8%88%E3%81%AE%E7%AE%A1%E7%90%86-%E8%A8%98%E9%8C%B2/id6813483717","https://play.google.com/store/apps/details?id=com.hinomarulabs.watchjournal"],"inLanguage":["ja","en"],"description":"腕時計の写真、日付付きの思い出、整備履歴、着用記録を一本ごとに保存する時計管理アプリ。全機能無料・広告付き。","featureList":["腕時計の登録と写真付きコレクション","気持ち・思い出のタイムライン","オーバーホール・修理・電池交換の履歴","日々の着用記録","ユーザーが設定する次回整備予定日","ライト・ダークモード"],"creator":{"@type":"Organization","name":"Hinomaru Labs","url":"https://hinomaru-labs.com/"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Tokileaは、どんなアプリですか？","acceptedAnswer":{"@type":"Answer","text":"Tokilea（トキレア）は、腕時計の写真、気持ちや思い出、整備履歴、着用記録を一本ごとに保存する時計管理アプリです。入手日からの経過年月や、自分で設定した次回整備予定日も確認できます。"}},{"@type":"Question","name":"無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"すべての機能を無料で利用できます。広告付きで、アプリ内課金やサブスクリプションはありません。時計の登録本数による有料化もありません。"}},{"@type":"Question","name":"時計を一本しか持っていなくても使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。大切な一本から使えます。時計の価格やブランドによる登録条件はありません。名前だけで登録でき、写真や購入情報はあとから追加できます。"}},{"@type":"Question","name":"オーバーホールや修理は、何を記録できますか？","acceptedAnswer":{"@type":"Answer","text":"実施日、整備の種類、作業内容、依頼先、費用と通貨、写真を記録できます。次回の整備予定日は、実施済みの履歴とは別に自分で設定できます。予定日はアプリ内で確認する仕様で、OS通知はありません。"}},{"@type":"Question","name":"アカウント登録は必要ですか？ データはどこに保存されますか？","acceptedAnswer":{"@type":"Answer","text":"アカウント登録は不要です。時計の記録と取り込んだ写真は端末内に保存されます。クラウド同期や、アプリ内でのバックアップ・復元機能はありません。広告の配信には通信を利用します。"}},{"@type":"Question","name":"対応しているOSと言語を教えてください。","acceptedAnswer":{"@type":"Answer","text":"iOS版はApp Store、Android版はGoogle Playから入手できます。アプリは日本語・英語に対応し、ライトモード・ダークモードを選べます。"}}]}</script>
+  <link rel="preload" as="font" type="font/woff2" href="./assets/ja/serif.woff2" crossorigin>
+  <link rel="preload" as="image" href="./assets/ja/velvet.webp">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="Tokilea">
   <meta property="og:url" content="https://hinomaru-labs.com/tokilea/">
-  <meta property="og:title" content="Tokilea｜時計と過ごす日々を、一冊に。">
-  <meta property="og:description" content="大切な時計の写真、思い出、整備履歴。一本にまつわる物語を、少しずつ残す時計管理アプリ。">
-  <meta property="og:image" content="https://hinomaru-labs.com/tokilea/images/x-card/ja-20261110.jpg">
-  <meta property="og:image:secure_url" content="https://hinomaru-labs.com/tokilea/images/x-card/ja-20261110.jpg">
-  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:title" content="Tokilea｜腕時計と過ごす日々を、一冊に。">
+  <meta property="og:description" content="Tokilea（トキレア）は、腕時計の写真、着用日、思い出、修理やオーバーホールの履歴を一本ごとに記録できる時計管理アプリです。全機能無料・広告付き。アカウント登録は不要です。">
+  <meta property="og:image" content="https://hinomaru-labs.com/tokilea/assets/ja/tokilea-og.png">
+  <meta property="og:image:secure_url" content="https://hinomaru-labs.com/tokilea/assets/ja/tokilea-og.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Tokilea — 時計と過ごす日々を、 一冊に。 腕時計の写真・思い出・整備履歴を記録">
+  <meta property="og:image:alt" content="Tokileaと青い針の腕時計。腕時計と過ごす日々を、記録に。">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Tokilea｜時計と過ごす日々を、一冊に。">
-  <meta name="twitter:description" content="大切な時計の写真、思い出、整備履歴。一本にまつわる物語を、少しずつ残す時計管理アプリ。">
-  <meta name="twitter:image" content="https://hinomaru-labs.com/tokilea/images/x-card/ja-20261110.jpg">
-  <meta name="twitter:image:alt" content="Tokilea — 時計と過ごす日々を、 一冊に。 腕時計の写真・思い出・整備履歴を記録">
+  <meta name="twitter:title" content="Tokilea｜腕時計と過ごす日々を、一冊に。">
+  <meta name="twitter:description" content="Tokilea（トキレア）は、腕時計の写真、着用日、思い出、修理やオーバーホールの履歴を一本ごとに記録できる時計管理アプリです。全機能無料・広告付き。アカウント登録は不要です。">
+  <meta name="twitter:image" content="https://hinomaru-labs.com/tokilea/assets/ja/tokilea-og.png">
+  <meta name="twitter:image:alt" content="深緑の布に置かれた青い針の腕時計とTokileaのロゴ">
   <meta name="twitter:site" content="@HinomaruLabsJP">
+  <link rel="stylesheet" href="./styles.css?v=6aa11077ae">
+  <script src="./main.js?v=67cfd93017" defer></script>
+  <script type="application/ld+json" id="app-schema">{"@context":"https://schema.org","@type":"MobileApplication","name":"Tokilea","alternateName":"トキレア","url":"https://hinomaru-labs.com/tokilea/","description":"Tokilea（トキレア）は、腕時計の写真、着用日、思い出、修理やオーバーホールの履歴を一本ごとに記録できる時計管理アプリです。全機能無料・広告付き。アカウント登録は不要です。","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, iPadOS, Android","downloadUrl":["https://apps.apple.com/jp/app/id6813483717","https://play.google.com/store/apps/details?id=com.hinomarulabs.watchjournal"],"inLanguage":["ja","en","zh-Hans","zh-Hant"],"offers":{"@type":"Offer","price":0,"priceCurrency":"JPY"},"featureList":["今日の一本を選ぶ","時計箱に並べる","思い出を綴る","整備の履歴を残す"],"creator":{"@type":"Organization","name":"Hinomaru Labs","url":"https://hinomaru-labs.com/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Tokileaはどんなアプリですか？","acceptedAnswer":{"@type":"Answer","text":"Tokilea（トキレア）は、腕時計の写真や着用日、思い出、整備履歴を一本ごとに残せるアプリです。手に入れた日を登録すると、一緒に過ごした年月もわかります。"}},{"@type":"Question","name":"すべて無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。登録できる時計の本数にかかわらず、すべての機能を無料で使えます。アプリ内に広告が表示されます。アプリ内課金や定期購入はありません。"}},{"@type":"Question","name":"時計が一本だけでも使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。時計の名前だけで始められます。「父の時計」のような自分だけの呼び名でも大丈夫です。写真や購入時の情報はあとから追加できます。"}},{"@type":"Question","name":"過去のオーバーホールや修理も記録できますか？","acceptedAnswer":{"@type":"Answer","text":"時計の詳細で「整備」を開き、「整備履歴を追加」から過去の実施日を選べます。作業内容や依頼先、費用、通貨、写真を記録でき、次の整備予定日も別に設定できます。"}},{"@type":"Question","name":"データの保存先とバックアップ方法を教えてください。","acceptedAnswer":{"@type":"Answer","text":"アカウント登録は不要です。記録と取り込んだ写真はお使いの端末内に保存されます。クラウド同期やアプリ内でのバックアップ・復元には対応していません。機種変更やアプリの削除の前に、大切な写真の原本や記録を別途保管してください。"}},{"@type":"Question","name":"対応する端末や言語、表示モードは？","acceptedAnswer":{"@type":"Answer","text":"iPhone・iPadとAndroidに対応しています。日本語、英語、中国語（簡体字・繁体字）で利用できます。表示モードはダーク、ライト、端末の設定に合わせる自動の3種類です。"}}]}</script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">本文へ移動</a>
-  <header class="header">
-    <a class="brand" href="#top" aria-label="Tokilea トップ"><img src="./assets/tokilea-icon.webp" alt="" width="44" height="44"><span>Tokilea</span></a>
-    <nav aria-label="メインナビゲーション"><a href="#features">できること</a><a href="#experience">画面を見る</a><a href="#faq">よくある質問</a></nav>
-    <div class="header-actions"><a class="language-link" href="./en/" lang="en" hreflang="en">English</a><a class="header-cta" href="https://apps.apple.com/jp/app/tokilea-%E8%85%95%E6%99%82%E8%A8%88%E3%81%AE%E7%AE%A1%E7%90%86-%E8%A8%98%E9%8C%B2/id6813483717">App Store <span aria-hidden="true">↗</span></a></div>
+  <header>
+    <div class="mast">
+      <a class="brand" href="#top" aria-label="Tokilea トップ">
+        <svg aria-hidden="true" viewBox="0 0 32 46">
+          <path d="M7 11L9 1h13l2 10M7 35l2 10h13l2-10M29 21h2v4h-2"/>
+          <circle cx="15.5" cy="23" r="13.5"/><path d="M11 19.5l4.5 3.5 6-5"/>
+        </svg>Tokilea
+      </a>
+      <details class="lang">
+        <summary aria-label="JA · 言語を選択 (日本語)"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4.5" ry="10"></ellipse><path d="M2 12h20"></path></svg>JA</summary>
+        <div>
+          <a href="./index.html" hreflang="ja" lang="ja" aria-current="page">日本語</a>
+          <a href="./en/index.html" hreflang="en" lang="en">English</a>
+          <a href="./zh-hans/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+          <a href="./zh-hant/index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </div>
+      </details>
+      <button class="menu" hidden type="button" aria-label="メニュー" aria-expanded="false" aria-controls="nav"><span></span></button>
+      <nav id="nav" aria-label="メインナビゲーション">
+        <a href="#features">できること</a>
+        <a href="#experience">画面を見る</a>
+        <a href="#faq">よくある質問</a>
+        <a class="download" href="#release">ダウンロード<svg aria-hidden="true" viewBox="0 0 20 22"><path d="M10 1v19M3 13l7 7 7-7"/></svg></a>
+      </nav>
+    </div>
   </header>
   <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">A JOURNAL FOR YOUR WATCHES</p>
-        <p class="hero-category">腕時計の管理と、思い出の記録。</p>
-        <h1 id="hero-title">時を重ねるほど、<br>大切になる<br class="desktop-break">一本に。</h1>
-        <p class="hero-description">迎えた日の気持ちも、整備の履歴も。<br>あなたと時計の物語を、Tokileaに。</p>
-        <div class="store-links"><a class="button primary" href="https://apps.apple.com/jp/app/tokilea-%E8%85%95%E6%99%82%E8%A8%88%E3%81%AE%E7%AE%A1%E7%90%86-%E8%A8%98%E9%8C%B2/id6813483717">App Storeで見る <span aria-hidden="true">↗</span></a><a class="button play-store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.watchjournal">Google Playで入手 <span aria-hidden="true">↗</span></a></div>
-        <p class="hero-note">全機能無料・広告付き <span>／</span> アカウント登録不要</p>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="copy">
+          <h1 id="hero-title">腕時計と過ごす<br>日々を、一冊に。</h1>
+          <p>今日選んだ一本も、忘れたくない思い出も。<br>腕時計の写真、着用、整備を記録するアプリ。</p>
+          <div class="stores">
+          <a href="https://apps.apple.com/jp/app/id6813483717"><img src="./assets/ja/app-store.svg" width="109" height="40" alt="App Storeからダウンロード"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.hinomarulabs.watchjournal"><img src="./assets/ja/google-play.svg" width="135" height="40" alt="Google Playで手に入れよう"></a>
+        </div>
+          <p class="free">全機能無料<span>・</span>アカウント登録不要</p>
+        </div>
+        <div class="device hero-phone">
+          <img src="./assets/ja/today.webp" alt="Tokileaで今日の一本を選び、着用を記録する画面" width="792" height="1721" fetchpriority="high">
+        </div>
       </div>
-      <div class="hero-visual">
-        <img class="hero-photo" src="./assets/watch-ivory.webp" alt="柔らかな光の中に置かれたアイボリー文字盤の腕時計" width="1500" height="729" fetchpriority="high">
-        <div class="photo-caption"><span>EVERY WATCH HAS A STORY.</span><span>その一本と、これからも。</span></div>
-        <div class="hero-phone"><img src="./assets/collection.webp" alt="Tokileaの「私の時計」画面。時計の写真、名前、一緒に過ごした年月を一覧で表示" width="720" height="1565"></div>
-        <div class="visual-note"><span class="serif">日々を、愛着に。</span><span>写真から始まる、あなたの記録帳。</span></div>
+      <a class="scroll" href="#features" aria-label="SCROLL できることへスクロール">SCROLL</a>
+    </section>
+
+    <section class="features paper" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="intro">
+          <p class="label" lang="en">Features</p>
+          <h2 id="features-title">一本ごとに、物語を。</h2>
+        </div>
+        <div class="feature-options" role="radiogroup" aria-label="紹介する機能">
+          <label>
+            <input type="radio" name="feature" value="today" aria-controls="feature-today">
+            <span><i aria-hidden="true">01</i>今日</span>
+          </label>
+          <label>
+            <input type="radio" name="feature" value="box" aria-controls="feature-box" checked>
+            <span><i aria-hidden="true">02</i>時計箱</span>
+          </label>
+          <label>
+            <input type="radio" name="feature" value="memory" aria-controls="feature-memory">
+            <span><i aria-hidden="true">03</i>思い出</span>
+          </label>
+          <label>
+            <input type="radio" name="feature" value="care" aria-controls="feature-care">
+            <span><i aria-hidden="true">04</i>整備</span>
+          </label>
+        </div>
+        <div class="feature-panels" aria-live="polite">
+          <div id="feature-today" class="feature-panel">
+            <div class="feature-copy">
+              <h3>今日の一本を選ぶ</h3>
+              <p>腕に着けた時計を選んで「今日つけた」をタップ。久しぶりに手に取った一本も、前回いつ着けたかがわかります。</p>
+            </div>
+            <div class="preview">
+              <div class="device"><img src="./assets/ja/today.webp" width="792" height="1721" loading="lazy" alt="今日の画面で白い文字盤の時計を選択し、「今日つけた」ボタンが表示された様子"></div>
+            </div>
+          </div>
+          <div id="feature-box" class="feature-panel">
+            <div class="feature-copy">
+              <h3>時計箱に並べる</h3>
+              <p>名前と写真から始める、自分だけの時計箱。ブランドや型番、手に入れた日、購入店や金額も一本ごとに残せます。</p>
+            </div>
+            <div class="preview">
+              <div class="device"><img src="./assets/ja/box.webp" width="792" height="1721" loading="lazy" alt="時計箱に4本の腕時計の写真と所有期間が並ぶ様子"></div>
+            </div>
+          </div>
+          <div id="feature-memory" class="feature-panel">
+            <div class="feature-copy">
+              <h3>思い出を綴る</h3>
+              <p>記念日の夕食で、乾杯のたびに光った文字盤。その日の気持ちを写真と言葉で残し、時計ごとに読み返せます。</p>
+            </div>
+            <div class="preview">
+              <div class="device"><img src="./assets/ja/memory.webp" width="792" height="1721" loading="lazy" alt="夕暮れのレストランで撮った腕時計の写真と記念日のメモ"></div>
+            </div>
+          </div>
+          <div id="feature-care" class="feature-panel">
+            <div class="feature-copy">
+              <h3>整備の履歴を残す</h3>
+              <p>電池交換からオーバーホールまで、日付や費用、依頼先を記録。過去の修理と次の整備予定を一緒に確認できます。</p>
+            </div>
+            <div class="preview">
+              <div class="device"><img src="./assets/ja/care.webp" width="792" height="1721" loading="lazy" alt="次の整備予定日とオーバーホールや修理の費用をまとめた画面"></div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
-    <div class="intro-bar"><p>あなたの一本に、<br class="mobile-break">ひとつの居場所を。</p><ul><li><span>01</span> コレクション</li><li><span>02</span> 気持ち・思い出</li><li><span>03</span> 整備と着用</li></ul></div>
-    <section class="introduction section" aria-labelledby="intro-title">
-      <p class="eyebrow">MORE THAN A COLLECTION</p>
-      <h2 id="intro-title">覚えておきたいのは、<br>時計の名前だけじゃない。</h2>
-      <p>初めて腕につけた日のうれしさ。<br>大切な日に選んだ理由。整備を終えて、戻ってきた安心感。<br>時計と過ごす時間には、残しておきたいことがたくさんあります。</p>
-      <p class="definition">Tokilea（トキレア）は、腕時計の写真・思い出・整備履歴・着用記録を、<br class="desktop-break">一本ごとにまとめて保存できる時計管理アプリです。</p>
+
+    <section class="screens" id="experience" aria-labelledby="screens-title">
+      <div class="wrap">
+        <div class="row">
+          <div>
+            <p class="label" lang="en">Screens</p>
+            <h2 id="screens-title">記録を、手のひらに。</h2>
+          </div>
+          <div class="controls">
+          <button type="button" data-slide="-1" aria-label="前の画面"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+          <button type="button" data-slide="1" aria-label="次の画面"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+        </div>
+        </div>
+        <ul class="rail" aria-label="アプリの画面一覧">
+          <li><a href="./assets/ja/today.webp" data-screen="today" data-mode="dark" aria-label="今日の着用を記録するの画面を拡大">
+            <img width="792" height="1721" loading="lazy" alt="今日の画面で白い文字盤の時計を選択し、「今日つけた」ボタンが表示された様子" src="./assets/ja/today.webp"><span>今日の着用を記録する</span>
+          </a></li>
+          <li><a href="./assets/ja/box.webp" data-screen="box" data-mode="light" aria-label="時計箱を眺めるの画面を拡大">
+            <img width="792" height="1721" loading="lazy" alt="時計箱に4本の腕時計の写真と所有期間が並ぶ様子" src="./assets/ja/box.webp"><span>時計箱を眺める</span>
+          </a></li>
+          <li><a href="./assets/ja/memory.webp" data-screen="memory" data-mode="light" aria-label="写真と思い出を残すの画面を拡大">
+            <img width="792" height="1721" loading="lazy" alt="夕暮れのレストランで撮った腕時計の写真と記念日のメモ" src="./assets/ja/memory.webp"><span>写真と思い出を残す</span>
+          </a></li>
+          <li><a href="./assets/ja/care.webp" data-screen="care" data-mode="dark" aria-label="整備の履歴を確かめるの画面を拡大">
+            <img width="792" height="1721" loading="lazy" alt="次の整備予定日とオーバーホールや修理の費用をまとめた画面" src="./assets/ja/care.webp"><span>整備の履歴を確かめる</span>
+          </a></li>
+          <li><a href="./assets/ja/journal.webp" data-screen="journal" data-mode="dark" aria-label="日々の記録をたどるの画面を拡大">
+            <img width="792" height="1721" loading="lazy" alt="思い出や整備の記録を日付順に読み返せる一覧" src="./assets/ja/journal.webp"><span>日々の記録をたどる</span>
+          </a></li>
+          <li><a href="./assets/ja/story.webp" data-screen="story" data-mode="dark" aria-label="出会った日を振り返るの画面を拡大">
+            <img width="792" height="1721" loading="lazy" alt="手に入れたときの気持ちと最近の気持ちを読み比べられる時計の詳細" src="./assets/ja/story.webp"><span>出会った日を振り返る</span>
+          </a></li>
+        </ul>
+      </div>
     </section>
-    <section class="features section" id="features" aria-labelledby="features-title">
-      <div class="section-heading"><div><p class="eyebrow">MADE FOR YOUR TIMEPIECES</p><h2 id="features-title">一本を、大切にするために。</h2></div><p>眺める。思い出す。手入れする。<br>そのすべてを、ひとつの記録に。</p></div>
-      <article class="feature feature-collection">
-        <div class="feature-image"><img src="./assets/watch-chrono.webp" alt="深い色の文字盤とスチールブレスレットのクロノグラフ" width="1200" height="583" loading="lazy"><div class="image-label"><span>MY COLLECTION</span><strong>好きな一本を、いつでも眺める。</strong></div></div>
-        <div class="feature-copy"><span class="feature-number">01 / COLLECTION</span><h3>大切な時計に、<br>自分だけの記録帳を。</h3><p>写真と名前を並べて楽しむ、あなたのコレクション。ブランドや型番、購入店や金額も、時計ごとにひとまとめ。手に入れてからの年月が、愛着をそっと教えてくれます。</p><p class="detail-line">登録は時計の名前だけで。写真や詳しい情報は、あとから。</p></div>
-      </article>
-      <article class="feature feature-memory">
-        <div class="feature-copy"><span class="feature-number">02 / MEMORIES</span><h3>あの日の想いも、<br>時計とともに。</h3><p>記念日のディナーに選んだ一本。毎朝、手に取るときの気持ち。写真と一言を日付付きで残せます。過去の気持ちも大切に、あなたと時計の物語が積み重なります。</p><p class="detail-line">気持ちと整備の記録は、時計ごとのタイムラインへ。</p></div>
-        <div class="memory-stage"><span class="stage-caption">A MOMENT TO KEEP</span><div class="screen-crop"><img src="./assets/memories.webp" alt="思い出の記録画面。記念日の文章と時計の写真を日付付きで保存" width="720" height="1565" loading="lazy"></div><p>写真と一言が、<br><span class="serif">いつかの宝物になる。</span></p></div>
-      </article>
-      <article class="feature feature-service">
-        <div class="service-stage"><div class="screen-crop"><img src="./assets/maintenance.webp" alt="整備履歴の画面。オーバーホールと修理の実施日、作業内容、費用を一覧表示" width="720" height="1565" loading="lazy"></div></div>
-        <div class="feature-copy"><span class="feature-number">03 / CARE & WEAR</span><h3>「いつ、何をしたか」を、<br>すぐに振り返る。</h3><p>オーバーホール、修理、電池交換。作業内容・依頼先・費用を記録して、次の手入れの参考に。整備の写真も添付でき、次回の予定日は自分で設定できます。</p><div class="wear-note"><span aria-hidden="true">✓</span><div><h4>今日の一本は、ワンタップで。</h4><p>「今日つけた」を押すだけで着用を記録。最後に着けた日も確認できます。</p></div></div><p class="fine">整備予定日はアプリ内で確認できます。OS通知はありません。</p></div>
-      </article>
+
+    <section class="paper faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div>
+          <p class="label" lang="en">FAQ</p>
+          <h2 id="faq-title">よくある質問</h2>
+        </div>
+        <div class="questions">
+          <details>
+            <summary>Tokileaはどんなアプリですか？</summary>
+            <p>Tokilea（トキレア）は、腕時計の写真や着用日、思い出、整備履歴を一本ごとに残せるアプリです。手に入れた日を登録すると、一緒に過ごした年月もわかります。</p>
+          </details>
+          <details>
+            <summary>すべて無料で使えますか？</summary>
+            <p>はい。登録できる時計の本数にかかわらず、すべての機能を無料で使えます。アプリ内に広告が表示されます。アプリ内課金や定期購入はありません。</p>
+          </details>
+          <details>
+            <summary>時計が一本だけでも使えますか？</summary>
+            <p>はい。時計の名前だけで始められます。「父の時計」のような自分だけの呼び名でも大丈夫です。写真や購入時の情報はあとから追加できます。</p>
+          </details>
+          <details>
+            <summary>過去のオーバーホールや修理も記録できますか？</summary>
+            <p>時計の詳細で「整備」を開き、「整備履歴を追加」から過去の実施日を選べます。作業内容や依頼先、費用、通貨、写真を記録でき、次の整備予定日も別に設定できます。</p>
+          </details>
+          <details>
+            <summary>データの保存先とバックアップ方法を教えてください。</summary>
+            <p>アカウント登録は不要です。記録と取り込んだ写真はお使いの端末内に保存されます。クラウド同期やアプリ内でのバックアップ・復元には対応していません。機種変更やアプリの削除の前に、大切な写真の原本や記録を別途保管してください。</p>
+          </details>
+          <details>
+            <summary>対応する端末や言語、表示モードは？</summary>
+            <p>iPhone・iPadとAndroidに対応しています。日本語、英語、中国語（簡体字・繁体字）で利用できます。表示モードはダーク、ライト、端末の設定に合わせる自動の3種類です。</p>
+          </details>
+        </div>
+      </div>
     </section>
-    <section class="experience" id="experience" aria-labelledby="experience-title">
-      <div class="experience-copy"><p class="eyebrow">YOUR OWN QUIET SPACE</p><h2 id="experience-title">眺める時間まで、<br>お気に入りに。</h2><p>明るいアイボリーも、落ち着いたダークも。<br>写真と記録に、ゆっくり向き合える佇まいです。</p><div class="theme-switch" role="group" aria-label="アプリ画面の表示モード"><button type="button" data-theme="light" aria-pressed="true">ライト</button><button type="button" data-theme="dark" aria-pressed="false">ダーク</button></div><p class="fine">ボタンで実際のアプリ画面を切り替えられます。</p></div>
-      <div class="experience-stage" data-mode="light"><div class="experience-phone"><img id="theme-screen" src="./assets/collection.webp" alt="Tokileaのライトモードのコレクション画面" width="720" height="1565" loading="lazy"></div><span class="mode-label" aria-live="polite">LIGHT MODE</span></div>
+
+    <section class="release" id="release" aria-labelledby="release-title">
+      <div class="wrap">
+        <h2 id="release-title">最初の一本を、<br>今日から。</h2>
+        <div class="stores">
+          <a href="https://apps.apple.com/jp/app/id6813483717"><img src="./assets/ja/app-store.svg" width="109" height="40" alt="App Storeからダウンロード"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.hinomarulabs.watchjournal"><img src="./assets/ja/google-play.svg" width="135" height="40" alt="Google Playで手に入れよう"></a>
+        </div>
+      </div>
     </section>
-    <section class="start section" aria-labelledby="start-title"><div class="section-heading"><div><p class="eyebrow">START WITH ONE WATCH</p><h2 id="start-title">まずは、一本から。</h2></div><p>きっちり埋めなくても大丈夫。<br>残したくなったときに、少しずつ。</p></div><ol class="steps"><li><span>01</span><h3>時計に名前をつける</h3><p>必須なのは名前だけ。愛称でも、モデル名でも。写真を添えれば、あなたの一本に。</p></li><li><span>02</span><h3>今日の気持ちを残す</h3><p>迎えた日の思い出や、ふと感じた愛着を。短い一言から始められます。</p></li><li><span>03</span><h3>日々と一緒に育てる</h3><p>着用や整備のたびに記録を追加。振り返るほど、時計との時間が見えてきます。</p></li></ol></section>
-    <section class="faq section" id="faq" aria-labelledby="faq-title"><div class="faq-heading"><p class="eyebrow">QUESTIONS & ANSWERS</p><h2 id="faq-title">よくある質問</h2><p>使い始める前に、<br>知っておきたいこと。</p></div><div class="faq-list">
-      <details><summary>Tokileaは、どんなアプリですか？</summary><p>Tokilea（トキレア）は、腕時計の写真、気持ちや思い出、整備履歴、着用記録を一本ごとに保存する時計管理アプリです。入手日からの経過年月や、自分で設定した次回整備予定日も確認できます。</p></details>
-      <details><summary>無料で使えますか？</summary><p>すべての機能を無料で利用できます。広告付きで、アプリ内課金やサブスクリプションはありません。時計の登録本数による有料化もありません。</p></details>
-      <details><summary>時計を一本しか持っていなくても使えますか？</summary><p>はい。大切な一本から使えます。時計の価格やブランドによる登録条件はありません。名前だけで登録でき、写真や購入情報はあとから追加できます。</p></details>
-      <details><summary>オーバーホールや修理は、何を記録できますか？</summary><p>実施日、整備の種類、作業内容、依頼先、費用と通貨、写真を記録できます。次回の整備予定日は、実施済みの履歴とは別に自分で設定できます。予定日はアプリ内で確認する仕様で、OS通知はありません。</p></details>
-      <details><summary>アカウント登録は必要ですか？ データはどこに保存されますか？</summary><p>アカウント登録は不要です。時計の記録と取り込んだ写真は端末内に保存されます。クラウド同期や、アプリ内でのバックアップ・復元機能はありません。広告の配信には通信を利用します。</p></details>
-      <details><summary>対応しているOSと言語を教えてください。</summary><p>iOS版はApp Store、Android版はGoogle Playから入手できます。アプリは日本語・英語に対応し、ライトモード・ダークモードを選べます。</p></details>
-    </div></section>
-    <section class="release" id="release" aria-labelledby="release-title"><img src="./assets/tokilea-icon.webp" alt="Tokileaのアプリアイコン" width="84" height="84" loading="lazy"><p class="eyebrow">TOKILEA / トキレア</p><h2 id="release-title">大切な時計と、<br>これからも。</h2><p>あなたと時計の物語を、少しずつ。</p><div class="release-actions"><a class="release-status" href="https://apps.apple.com/jp/app/tokilea-%E8%85%95%E6%99%82%E8%A8%88%E3%81%AE%E7%AE%A1%E7%90%86-%E8%A8%98%E9%8C%B2/id6813483717">App Store <span aria-hidden="true">↗</span></a><a class="release-status" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.watchjournal">Google Play <span aria-hidden="true">↗</span></a></div><p class="release-note">全機能無料・広告付き。</p></section>
   </main>
-  <footer><a class="footer-brand" href="#top">Tokilea</a><p>時計と過ごす日々を、一冊に。</p><div class="footer-links"><a href="https://hinomaru-labs.com/" rel="noopener">Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html" rel="noopener">プライバシーポリシー</a><a href="./terms-ja.html">利用規約</a></div><small>© Hinomaru Labs<span>画面はサンプルデータを用いた表示例です。</span></small></footer>
-  <script src="./main.js" defer></script>
+  <footer>
+    <div class="wrap">
+      <a href="#top" class="brand">Tokilea</a>
+      <nav aria-label="フッター">
+        <a href="./terms-ja.html">利用規約</a>
+        <a href="https://hinomaru-labs.com/privacy.html">プライバシーポリシー</a>
+        <a href="https://forms.gle/6wrJ3Bc4ykjZkRmm7">お問い合わせ</a>
+        <a href="https://hinomaru-labs.com/" lang="en">Hinomaru Labs</a>
+      </nav>
+      <small>© Hinomaru Labs<span>画面はサンプルデータを用いた表示例です。</span></small>
+    </div>
+  </footer>
+  <dialog aria-labelledby="expanded-title">
+    <div class="reader">
+      <button class="close" aria-label="閉じる" type="button" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4l16 16M4 20L20 4"/></svg></button>
+      <p id="expanded-title" aria-live="polite"></p>
+      <img id="expanded" width="792" height="1721" alt="">
+      <div class="toolbar">
+        <div class="controls">
+          <button type="button" data-step="-1" aria-label="前の画面"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+          <button type="button" data-step="1" aria-label="次の画面"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+        </div>
+        <div class="modes" role="group" aria-label="表示モード">
+          <button type="button" data-mode="dark">ダーク</button>
+          <button type="button" data-mode="light">ライト</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
