@@ -1,55 +1,164 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>くじ暦｜宝くじの吉日カレンダー・購入予定と購入履歴を管理</title>
-<meta name="description" content="一粒万倍日・天赦日など、宝くじを買う日に参考にしたい吉日をカレンダーで確認。購入予定、購入額、履歴、予算もまとめて管理できるアプリ「くじ暦」。">
-<meta name="keywords" content="くじ暦,宝くじ,吉日,吉日カレンダー,一粒万倍日,天赦日,大安,宝くじ購入予定,宝くじ購入記録">
-<meta name="robots" content="index,follow">
-<meta name="theme-color" content="#f7efdc">
-<link rel="canonical" href="https://hinomaru-labs.com/kujigoyomi/">
-<link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/kujigoyomi/">
-<link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/kujigoyomi/en/">
-<link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/kujigoyomi/en/">
-<link rel="icon" href="/kujigoyomi/assets/app-icon.png" type="image/png">
-<link rel="apple-touch-icon" href="/kujigoyomi/assets/app-icon.png">
-<link rel="stylesheet" href="/kujigoyomi/styles.css">
-<link rel="preload" as="image" href="/kujigoyomi/assets/app-icon.png"/>
-<link rel="preload" as="image" href="/kujigoyomi/assets/google-play-badge-ja.png"/>
-<link rel="preload" as="image" href="/kujigoyomi/assets/calendar-clean.png"/>
-
-
-<meta property="og:site_name" content="Kujigoyomi">
-
-
-
-
-
-
-
-
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Kujigoyomi","alternateName":"くじ暦","applicationCategory":"LifestyleApplication","operatingSystem":"Android","url":"https://hinomaru-labs.com/kujigoyomi/","downloadUrl":"https://play.google.com/store/apps/details?id=jp.hinomarulabs.kujigoyomi","inLanguage":"ja","description":"吉日・注意日をカレンダーで確認し、宝くじの購入予定、購入額、購入履歴を管理できるアプリ。","featureList":["一粒万倍日・天赦日・大安などの吉日をカレンダーで確認","宝くじの購入予定と購入額を記録","購入履歴と月間の購入額を確認","購入予定日の通知時刻を設定"],"creator":{"@type":"Organization","name":"Hinomaru Labs","url":"https://hinomaru-labs.com/"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"くじ暦とは何ですか？","acceptedAnswer":{"@type":"Answer","text":"くじ暦は、吉日・注意日をカレンダーで確認し、宝くじの購入予定、購入額、購入履歴を管理できるアプリです。"}},{"@type":"Question","name":"宝くじを買うのにいい日はわかりますか？","acceptedAnswer":{"@type":"Answer","text":"一粒万倍日、天赦日、大安など、文化や習慣上参考にされる吉日を確認できます。"}},{"@type":"Question","name":"吉日に買うと当選確率は上がりますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。吉日は文化・習慣上の参考情報であり、当選確率や当選結果を保証するものではありません。"}},{"@type":"Question","name":"購入予定を通知できますか？","acceptedAnswer":{"@type":"Answer","text":"はい。購入予定日の前日と当日に通知できます。通知時刻も設定できます。"}},{"@type":"Question","name":"購入金額を記録できますか？","acceptedAnswer":{"@type":"Answer","text":"はい。購入額、購入済みの記録、月間の購入額、予算を管理できます。"}}]}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>くじ暦｜宝くじの吉日カレンダー・購入予定と記録</title>
+  <meta name="description" content="次の一粒万倍日や天赦日はいつ？ 今日からの吉日とその意味を確認できます。くじ暦は、宝くじを買う日の予定、リマインダー、購入履歴、月の予算をひとつにまとめたAndroidアプリです。">
+  <meta name="theme-color" content="#fff5e2">
+  <link rel="canonical" href="https://hinomaru-labs.com/kujigoyomi/">
+  <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/kujigoyomi/">
+  <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/kujigoyomi/en/">
+  <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/kujigoyomi/en/">
+  <link rel="icon" href="ja/icon.png">
+  <link rel="apple-touch-icon" href="ja/icon.png">
+  <link rel="preload" as="image" href="ja/fuji.webp">
+  <link rel="stylesheet" href="ja/site.css">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="くじ暦">
+  <meta property="og:title" content="宝くじを買う日、次の吉日はいつ？｜くじ暦">
+  <meta property="og:description" content="一粒万倍日や天赦日など、今日からの吉日を確認。宝くじの購入予定も月の予算も、くじ暦で。">
   <meta property="og:url" content="https://hinomaru-labs.com/kujigoyomi/">
-  <meta property="og:title" content="くじ暦｜吉日を、もっと身近に。">
-  <meta property="og:description" content="宝くじを買う日の参考に、吉日をカレンダーで確認。購入予定・購入額・購入履歴もまとめて管理。">
-  <meta property="og:image" content="https://hinomaru-labs.com/kujigoyomi/images/x-card/ja-20261110.jpg">
-  <meta property="og:image:secure_url" content="https://hinomaru-labs.com/kujigoyomi/images/x-card/ja-20261110.jpg">
-  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image" content="https://hinomaru-labs.com/kujigoyomi/ja/share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="くじ暦 — 吉日を、 もっと身近に。 宝くじの購入予定と記録をひとつに">
+  <meta property="og:image:alt" content="くじ暦｜宝くじを買う日、次の吉日はいつ？ 富士山と梅の花、くじ暦の吉日一覧画面">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="くじ暦｜吉日を、もっと身近に。">
-  <meta name="twitter:description" content="宝くじを買う日の参考に、吉日をカレンダーで確認。購入予定・購入額・購入履歴もまとめて管理。">
-  <meta name="twitter:image" content="https://hinomaru-labs.com/kujigoyomi/images/x-card/ja-20261110.jpg">
-  <meta name="twitter:image:alt" content="くじ暦 — 吉日を、 もっと身近に。 宝くじの購入予定と記録をひとつに">
-  <meta name="twitter:site" content="@HinomaruLabsJP">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"くじ暦","alternateName":"Kujigoyomi","operatingSystem":"Android","applicationCategory":"LifestyleApplication","inLanguage":"ja","url":"https://hinomaru-labs.com/kujigoyomi/","downloadUrl":"https://play.google.com/store/apps/details?id=jp.hinomarulabs.kujigoyomi","description":"吉日や注意日をカレンダーで確認し、宝くじの購入予定、購入履歴、月の予算をまとめて管理できるアプリ。","creator":{"@type":"Organization","name":"Hinomaru Labs","url":"https://hinomaru-labs.com/"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"どんな吉日がわかりますか？","acceptedAnswer":{"@type":"Answer","text":"大安、一粒万倍日、天赦日、寅の日、巳の日、己巳の日、辰の日、甲子の日を確認できます。注意日とされる不成就日も、吉日と重なる場合を含めて表示します。"}},{"@type":"Question","name":"吉日に買うと当たりやすくなりますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。吉日は日取りを決めるときに親しまれてきた暦の目安です。購入日によって当選確率が変わることはありません。"}},{"@type":"Question","name":"アプリで宝くじを買えますか？","acceptedAnswer":{"@type":"Answer","text":"くじ暦は、購入予定や買ったくじを記録するアプリです。アプリ内で宝くじの販売や購入の代行は行っていません。"}},{"@type":"Question","name":"いつ通知が届きますか？","acceptedAnswer":{"@type":"Answer","text":"登録した購入予定の前日と当日に、日本時間で設定した時刻に届きます。アプリの通知設定でリマインダーをオンにし、端末でも通知を許可してください。"}},{"@type":"Question","name":"無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。吉日の確認、購入予定の登録、通知、購入履歴や予算の管理は無料で使えます。広告を非表示にする有料オプションもあります。"}}]}
+  </script>
+  <script defer src="ja/days.js"></script>
+  <script defer src="ja/site.js"></script>
 </head>
-<body>
-<main><header class="site-header"><a href="#top" class="brand"><span class="brand-mark"><img src="/kujigoyomi/assets/app-icon.png" alt="" decoding="async"/></span><span><strong>くじ暦</strong><small>吉日カレンダーアプリ</small></span></a><div class="header-actions"><a href="/kujigoyomi/en/" class="language-switch" lang="en">English</a><a class="google-play-badge-link header-play-badge" href="https://play.google.com/store/apps/details?id=jp.hinomarulabs.kujigoyomi"><img class="google-play-badge" src="/kujigoyomi/assets/google-play-badge-ja.png" alt="Google Playで手に入れよう" width="646" height="250" decoding="async"/></a></div></header><section class="hero section-paper" id="top"><div class="hero-copy"><p class="eyebrow">吉日を、もっと身近に。</p><h1>宝くじを買う日を選べる、<em>吉日</em>カレンダーアプリ</h1><p class="lead">一粒万倍日や天赦日など、吉日をカレンダーで確認。<br/>購入予定・購入額・履歴もまとめて管理できます。</p><a class="google-play-badge-link " href="https://play.google.com/store/apps/details?id=jp.hinomarulabs.kujigoyomi"><img class="google-play-badge" src="/kujigoyomi/assets/google-play-badge-ja.png" alt="Google Playで手に入れよう" width="646" height="250" decoding="async"/></a></div><div class="phone hero-phone"><img src="/kujigoyomi/assets/calendar-clean.png" alt="くじ暦の吉日カレンダー画面" decoding="async"/></div><div class="mountain" aria-hidden="true">△</div></section><section class="problem section-cream"><div><p class="section-kicker">こんなお悩みありませんか？</p><h2>宝くじを買うのに<span>いい日</span>を、<br/>毎回調べていませんか？</h2><ul class="check-list"><li>吉日を検索して、サイトをいくつも見てしまう</li><li>どの日がいいのか、迷って決められない</li><li>調べた吉日を忘れて、買いそびれてしまう</li></ul></div><div class="problem-art"><img src="/kujigoyomi/assets/problem-art.png" alt="カレンダーを虫眼鏡で調べるイメージ" loading="lazy" decoding="async"/></div></section><section class="culture section-paper"><p class="section-kicker">吉日を知る</p><h2><span>吉日</span>は、<br/>さまざまな「縁起ごと」に選ばれてきました。</h2><img class="culture-artwork" src="/kujigoyomi/assets/culture-art.png" alt="宝くじ、結婚のお祝い、新しい始まりを表す三つのイメージ" loading="lazy" decoding="async"/><div class="culture-grid"><article><h3>宝くじ・買い物</h3><p>宝くじの購入や買い物など、金運に関わることに。</p></article><article><h3>結婚・お祝い</h3><p>結婚やお祝いごとなど、新しい門出に。</p></article><article><h3>新しいはじまり</h3><p>開業・転職・引越しなど、新しい一歩に。</p></article></div><p class="notice">ⓘ 吉日は文化・習慣上の参考情報です。当選確率や結果を保証するものではありません。</p></section><section class="calendar-feature section-cream"><div class="feature-copy"><p class="section-kicker">くじ暦なら</p><h2>今日と今月の<span>吉日</span>が<br/>すぐわかります。</h2><p>一粒万倍日・天赦日・寅の日などの吉日と、注意したい日をひと目で確認。買う日選びを、もっとかんたんに。</p></div><div class="tablet"><img src="/kujigoyomi/assets/calendar-clean.png" alt="くじ暦のカレンダー画面" loading="lazy" decoding="async"/></div></section><section class="features section-paper"><div class="feature-heading"><span class="line"></span><h2>便利な機能で、買う日選びから記録までサポート。</h2><span class="line"></span></div><div class="feature-grid"><article><div class="feature-number">1</div><h3>買いたい日を決めたら、<br/>予定として残せます。</h3><div class="phone "><img src="/kujigoyomi/assets/plan.png" alt="予定追加画面" loading="lazy" decoding="async"/></div></article><article><div class="feature-number">2</div><h3>購入額もきちんと<br/>記録できます。</h3><div class="phone "><img src="/kujigoyomi/assets/record.png" alt="購入記録画面" loading="lazy" decoding="async"/></div></article><article><div class="feature-number">3</div><h3>決めた時間に、<br/>購入予定を思い出せます。</h3><div class="phone "><img src="/kujigoyomi/assets/notification.png" alt="通知設定画面" loading="lazy" decoding="async"/></div></article></div></section><section class="faq section-cream" id="faq"><p class="section-kicker">よくある質問</p><h2>くじ暦について、<span>よくあるご質問</span></h2><div class="faq-list"><details open=""><summary>くじ暦とは何ですか？</summary><p>くじ暦は、吉日・注意日をカレンダーで確認し、宝くじの購入予定、購入額、購入履歴を管理できるアプリです。</p></details><details><summary>宝くじを買うのにいい日はわかりますか？</summary><p>一粒万倍日、天赦日、大安など、文化や習慣上参考にされる吉日を確認できます。</p></details><details><summary>吉日に買うと当選確率は上がりますか？</summary><p>いいえ。吉日は文化・習慣上の参考情報であり、当選確率や当選結果を保証するものではありません。</p></details><details><summary>購入予定を通知できますか？</summary><p>はい。購入予定日の前日と当日に通知できます。通知時刻も設定できます。</p></details><details><summary>購入金額を記録できますか？</summary><p>はい。購入額、購入済みの記録、月間の購入額、予算を管理できます。</p></details></div></section><section class="final section-gold" id="download"><div><p class="section-kicker">自分のペースで楽しむために</p><h2><span>吉日</span>を参考に、<br/>自分の<span>購入日</span>を決めよう。</h2><p>くじ暦は、吉日を参考にしながら、購入予定・購入額・購入履歴をまとめて管理できるアプリです。</p></div><a class="google-play-badge-link " href="https://play.google.com/store/apps/details?id=jp.hinomarulabs.kujigoyomi"><img class="google-play-badge" src="/kujigoyomi/assets/google-play-badge-ja.png" alt="Google Playで手に入れよう" width="646" height="250" decoding="async"/></a></section><footer><div class="brand"><span class="brand-mark"><img src="/kujigoyomi/assets/app-icon.png" alt="" loading="lazy" decoding="async"/></span><span><strong>くじ暦</strong><small>吉日カレンダーアプリ</small></span></div><p>吉日・注意日は文化・習慣上の参考情報であり、当選確率や当選結果を保証するものではありません。</p><small>© Kujigoyomi</small><nav class="footer-links" aria-label="関連リンク"><a href="https://hinomaru-labs.com/">Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html">プライバシーポリシー</a></nav></footer></main>
+<body id="top">
+  <a class="skip" href="#dates">吉日を見る</a>
+  <main>
+    <div class="hero">
+      <header>
+        <a href="#top" class="brand"><img src="ja/icon.png" alt="" width="48" height="48">くじ暦</a>
+        <a class="lang" href="en/index.html" lang="en" hreflang="en">English<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17 17 3M4 3h13v13"/></svg></a>
+        <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="メニュー"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 7h22M1 17h22"/></svg></button>
+        <nav aria-label="メイン" id="menu">
+          <a href="#dates">今度の吉日</a>
+          <a href="#guide">使い方</a>
+          <a href="#faq">よくある質問</a>
+        </nav>
+      </header>
+      <div class="lead">
+        <div class="copy">
+          <h1>宝くじを買う日、<br>次の<em>吉日</em>はいつ？</h1>
+          <p>一粒万倍日や天赦日を、ひと目で。<br>宝くじの購入予定と記録も、くじ暦で。</p>
+          <a class="store" href="https://play.google.com/store/apps/details?id=jp.hinomarulabs.kujigoyomi&amp;hl=ja"><img src="ja/play.png" alt="Google Play で手に入れよう" width="646" height="250"></a>
+          <a class="jump" href="#dates">今度の吉日を見る<svg viewBox="0 0 28 20" aria-hidden="true"><path d="M0 10h26m-9-9 9 9-9 9"/></svg></a>
+        </div>
+        <div class="phone"><img src="ja/list.webp" alt="くじ暦の一覧表示。日付順に吉日と注意日、購入予定が並ぶ画面例" width="780" height="1560" fetchpriority="high"></div>
+      </div>
+    </div>
+    <section id="dates" aria-labelledby="dates-title">
+      <div class="crest"></div>
+      <h2 id="dates-title">今度の吉日</h2>
+      <p class="hint">今日からの吉日を日本時間で表示しています。<br class="compact">日付を選ぶと、その日の意味がわかります。</p>
+      <div id="upcoming">
+        <p>一粒万倍日や天赦日、大安などの日付と意味は、くじ暦のカレンダーで確認できます。</p>
+      </div>
+      <p class="note">吉日・注意日は暦にまつわる慣習です。<br class="compact">宝くじの当選確率が上がるわけではありません。</p>
+    </section>
+    <section id="guide" aria-labelledby="guide-title">
+      <div class="crest"></div>
+      <h2 id="guide-title">くじ暦の使い方</h2>
+      <ol class="steps" role="list">
+          <li>
+            <div class="step-copy">
+              <h3><span>1</span>吉日から買う日を選ぶ</h3>
+              <p>一覧で直近の吉日を探せます。週末や連休に合わせたいときは、月表示で吉日と注意日を見比べてみましょう。</p>
+            </div>
+            <div class="examples">
+              <a href="ja/list.webp" aria-label="一覧の画面を拡大">
+                <span class="phone"><img src="ja/list.webp" width="780" height="1560" loading="lazy" alt="一覧の画面例"></span>
+                <span class="caption">一覧<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+              </a>
+              <a href="ja/month.webp" aria-label="月表示の画面を拡大">
+                <span class="phone"><img src="ja/month.webp" width="780" height="1560" loading="lazy" alt="月表示の画面例"></span>
+                <span class="caption">月表示<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+              </a>
+            </div>
+          </li>
+          <li>
+            <div class="step-copy">
+              <h3><span>2</span>予定を入れて、通知で思い出す</h3>
+              <p>くじの名前や口数、金額を入力。リマインダーをオンにすると、購入予定日の前日と当日、設定した時刻にお知らせします。</p>
+            </div>
+            <div class="examples">
+              <a href="ja/editor.webp" aria-label="予定の追加の画面を拡大">
+                <span class="phone"><img src="ja/editor.webp" width="780" height="1560" loading="lazy" alt="予定の追加の画面例"></span>
+                <span class="caption">予定の追加<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+              </a>
+              <a href="ja/reminder.webp" aria-label="通知設定の画面を拡大">
+                <span class="phone"><img src="ja/reminder.webp" width="780" height="1560" loading="lazy" alt="通知設定の画面例"></span>
+                <span class="caption">通知設定<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+              </a>
+            </div>
+          </li>
+          <li>
+            <div class="step-copy">
+              <h3><span>3</span>購入履歴と予算を振り返る</h3>
+              <p>買った日と金額を記録。ホームでは、これから買う予定の金額も差し引いて、今月あといくら使えるかを確認できます。</p>
+            </div>
+            <div class="examples">
+              <a href="ja/records.webp" aria-label="購入履歴の画面を拡大">
+                <span class="phone"><img src="ja/records.webp" width="780" height="1560" loading="lazy" alt="購入履歴の画面例"></span>
+                <span class="caption">購入履歴<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+              </a>
+              <a href="ja/home.webp" aria-label="ホームの画面を拡大">
+                <span class="phone"><img src="ja/home.webp" width="780" height="1560" loading="lazy" alt="ホームの画面例"></span>
+                <span class="caption">ホーム<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+              </a>
+            </div>
+          </li>
+      </ol>
+      <dialog id="zoom" aria-labelledby="zoom-title">
+        <div class="zoom-header">
+          <strong id="zoom-title"></strong>
+          <button type="button" aria-label="閉じる" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M19 5 5 19"/></svg></button>
+        </div>
+        <img width="780" height="1560" alt="">
+      </dialog>
+    </section>
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="crest"></div>
+      <h2 id="faq-title">よくある質問</h2>
+      <div class="questions">
+        <details><summary>どんな吉日がわかりますか？</summary>
+          <p>大安、一粒万倍日、天赦日、寅の日、巳の日、己巳の日、辰の日、甲子の日を確認できます。注意日とされる不成就日も、吉日と重なる場合を含めて表示します。</p></details>
+        <details><summary>吉日に買うと当たりやすくなりますか？</summary>
+          <p>いいえ。吉日は日取りを決めるときに親しまれてきた暦の目安です。購入日によって当選確率が変わることはありません。</p></details>
+        <details><summary>アプリで宝くじを買えますか？</summary>
+          <p>くじ暦は、購入予定や買ったくじを記録するアプリです。アプリ内で宝くじの販売や購入の代行は行っていません。</p></details>
+        <details><summary>いつ通知が届きますか？</summary>
+          <p>登録した購入予定の前日と当日に、日本時間で設定した時刻に届きます。アプリの通知設定でリマインダーをオンにし、端末でも通知を許可してください。</p></details>
+        <details><summary>無料で使えますか？</summary>
+          <p>はい。吉日の確認、購入予定の登録、通知、購入履歴や予算の管理は無料で使えます。広告を非表示にする有料オプションもあります。</p></details>
+      </div>
+    </section>
+    <section id="download" aria-label="ダウンロード">
+      <div>
+        <h2>次の吉日を、<em>くじ暦</em>で。</h2>
+        <a class="store" href="https://play.google.com/store/apps/details?id=jp.hinomarulabs.kujigoyomi&amp;hl=ja"><img src="ja/play.png" alt="Google Play で手に入れよう" width="646" height="250" loading="lazy"></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="#top" class="brand"><img src="ja/icon.png" alt="" width="40" height="40">くじ暦</a>
+    <nav aria-label="関連リンク">
+      <a href="https://hinomaru-labs.com/privacy.html">プライバシーポリシー</a>
+      <a href="https://hinomaru-labs.com/kujigoyomi/terms.html">利用規約</a>
+      <a href="https://hinomaru-labs.com/support.html">お問い合わせ</a>
+    </nav>
+    <a href="https://hinomaru-labs.com/" lang="en">© Hinomaru Labs</a>
+  </footer>
 </body>
 </html>

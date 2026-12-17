@@ -1,0 +1,46 @@
+:root {
+  --serif: Georgia, "Times New Roman", Koyomi, serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+header, .brand, h2, summary, .step-copy h3 { letter-spacing: -.025em; }
+header nav { gap: 1.6em; }
+.lang { white-space: nowrap; letter-spacing: 0; }
+h1 { font-size: 5.42em; line-height: 1.08; letter-spacing: -.045em; }
+h1 em { font-style: italic; font-size: 1.12em; }
+.copy p { text-wrap: balance; max-width: 23em; font: 500 max(17px, 1.52em)/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; letter-spacing: 0; margin: 1.1em 0 .9em; }
+.lead .phone { width: 22.65em; }
+h2 { line-height: 1.18; }
+.hint, .note, .step-copy p, .questions p { text-wrap: pretty; }
+dt { letter-spacing: -.02em; }
+dt small { display: inline-block; color: #574731; font-size: .59em; font-family: Koyomi, serif; margin-left: .3em; letter-spacing: .04em; }
+.choices span, time span { color: #605243; font-weight: 500; }
+.step-copy p { line-height: 1.7; }
+.step-copy h3 { line-height: 1.25; }
+.examples { align-items: end; }
+#download { padding-block: 5vw; }
+#download h2 { font-size: clamp(38px, 4vw, 64px); }
+#zoom { width: min(92vw, 460px, (100dvh - 88px) / 2.1); }
+@media (max-width: 999px) {
+  .copy p { font-size: 1.98em; max-width: 20em; }
+  header { gap: 2.35em; }
+}
+@media (max-width: 740px) {
+  header { gap: 12px; }
+  header .brand { font-size: clamp(19px, 6.1vw, 26px); }
+  .lang { font-size: 14px; }
+  .enhanced .lead { margin-top: 6vw; }
+  h1 { font-size: min(11.6vw, 66px); padding: 0; }
+  .copy p { font-size: clamp(15px,4vw,19px); margin: 1em auto .7em; max-width: 23em; }
+  .jump { font-size: 17px; }
+  .choices { font-size: clamp(16px, 4.8vw, 23px); }
+  time small { display: block; margin: 0; }
+  .step-copy h3 { font-size: 22px; }
+  .caption { font-size: 14px; }
+  .questions summary { font-size: 18px; }
+  #download { padding-block: 42px 56vw; }
+  #download h2 { font-size: clamp(32px,9vw,42px); padding: 0; }
+}
+@media (max-height: 570px) and (orientation: landscape) {
+  #zoom { width: min(92vw, 360px); }
+}
