@@ -27,7 +27,7 @@
 <meta name="twitter:title" content="Rilmio 日常计时器｜为健身、学习和工作分配时间">
 <meta name="twitter:description" content="Rilmio 是一款免费的日常计时器。为每个步骤设置时长，随时查看剩余时间和预计结束时间。试试 60 分钟健身、45 分钟英语学习或 90 分钟制作演示文稿，还能临时调整顺序或延长时间。">
 <meta name="twitter:image" content="https://hinomaru-labs.com/rilmio/zh-cn/lp-assets/share.jpg">
-<link rel="stylesheet" href="../ja-assets/page.css">
+<link rel="stylesheet" href="../ja-assets/page.css?v=20261220-play">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -58,19 +58,30 @@
       "url": "https://hinomaru-labs.com/rilmio/zh-cn/",
       "description": "Rilmio 是一款免费的日常计时器。为每个步骤设置时长，随时查看剩余时间和预计结束时间。试试 60 分钟健身、45 分钟英语学习或 90 分钟制作演示文稿，还能临时调整顺序或延长时间。",
       "applicationCategory": "ProductivityApplication",
-      "operatingSystem": "iOS, iPadOS",
-      "downloadUrl": "https://apps.apple.com/app/id6792490170",
+      "operatingSystem": "iOS, iPadOS, Android",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6792490170",
+        "https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"
+      ],
       "image": "https://hinomaru-labs.com/rilmio/zh-cn/lp-assets/share.jpg",
       "screenshot": "https://hinomaru-labs.com/rilmio/zh-cn/lp-assets/timer.webp",
       "publisher": {
         "@id": "https://hinomaru-labs.com/#organization"
       },
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "CNY",
-        "url": "https://apps.apple.com/app/id6792490170"
-      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "CNY",
+          "url": "https://apps.apple.com/app/id6792490170"
+        },
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "CNY",
+          "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"
+        }
+      ],
       "featureList": [
         "创建日程",
         "启动计时器",
@@ -153,8 +164,13 @@
     <div class="copy">
       <h1 id="headline">时间有限，<br><span>每一步都算数。<svg viewBox="0 0 428 31" preserveAspectRatio="none" aria-hidden="true"><path d="M4 23Q137 -5 421 15Q380 11 326 10" fill="none" stroke="#ffbe00" stroke-width="7" stroke-linecap="round"></path><path d="M129 7Q278 6 411 21" fill="none" stroke="#ffbe00" stroke-width="3" stroke-linecap="round"></path></svg></span></h1>
       <p>健身、学习、工作都能用的日常计时器。为每一步设好时间，专注眼前的事。</p>
-      <div class="actions"><a class="store" href="https://apps.apple.com/app/id6792490170"><img src="lp-assets/app-store.svg" width="164" height="60" alt="在 App Store 下载 Rilmio"></a><a href="#how-to">查看使用方法 <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></a></div>
-      <p class="pending">Android 版即将推出。</p>
+      <div class="actions">
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/app/id6792490170"><img src="lp-assets/app-store.svg" width="164" height="60" alt="在 App Store 下载 Rilmio"></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"><img src="lp-assets/google-play.svg" width="239" height="71" alt="在 Google Play 下载 Rilmio"></a>
+        </div>
+        <a href="#how-to">查看使用方法 <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></a>
+      </div>
     </div>
     <div class="visual">
       <div class="mint"></div>
@@ -294,7 +310,13 @@
   <section id="download" aria-labelledby="start">
     <div class="wrap call">
       <h2 id="start">下载 Rilmio</h2>
-      <div><a class="store" href="https://apps.apple.com/app/id6792490170"><img src="lp-assets/app-store.svg" width="164" height="60" alt="在 App Store 下载 Rilmio"></a><p>iPhone 和 iPad 可免费下载</p></div>
+      <div>
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/app/id6792490170"><img src="lp-assets/app-store.svg" width="164" height="60" alt="在 App Store 下载 Rilmio"></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"><img src="lp-assets/google-play.svg" width="239" height="71" alt="在 Google Play 下载 Rilmio"></a>
+        </div>
+        <p>iPhone、iPad 和 Android 均可免费下载</p>
+      </div>
     </div>
   </section>
 </main>

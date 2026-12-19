@@ -28,7 +28,7 @@
 <meta name="twitter:title" content="Rilmio（リルミオ）｜筋トレ・勉強・仕事のルーティンタイマー">
 <meta name="twitter:description" content="Rilmioは工程ごとに時間を設定できる無料のルーティンタイマーです。ジムの筋トレ60分、英語の勉強45分、資料作成90分などの時間配分を紹介。残り時間と終了予定を見ながら、今回だけ順番を変えたり、1分ずつ延長したりできます。">
 <meta name="twitter:image" content="https://hinomaru-labs.com/rilmio/ja-assets/share.jpg">
-<link rel="stylesheet" href="ja-assets/page.css">
+<link rel="stylesheet" href="ja-assets/page.css?v=20261220-play">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -60,19 +60,30 @@
       "url": "https://hinomaru-labs.com/rilmio/",
       "description": "Rilmioは工程ごとに時間を設定できる無料のルーティンタイマーです。ジムの筋トレ60分、英語の勉強45分、資料作成90分などの時間配分を紹介。残り時間と終了予定を見ながら、今回だけ順番を変えたり、1分ずつ延長したりできます。",
       "applicationCategory": "ProductivityApplication",
-      "operatingSystem": "iOS, iPadOS",
-      "downloadUrl": "https://apps.apple.com/jp/app/id6792490170",
+      "operatingSystem": "iOS, iPadOS, Android",
+      "downloadUrl": [
+        "https://apps.apple.com/jp/app/id6792490170",
+        "https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"
+      ],
       "image": "https://hinomaru-labs.com/rilmio/ja-assets/share.jpg",
       "screenshot": "https://hinomaru-labs.com/rilmio/ja-assets/timer.webp",
       "publisher": {
         "@id": "https://hinomaru-labs.com/#organization"
       },
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "JPY",
-        "url": "https://apps.apple.com/jp/app/id6792490170"
-      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "url": "https://apps.apple.com/jp/app/id6792490170"
+        },
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"
+        }
+      ],
       "featureList": [
         "ルーティンを作る",
         "タイマーをスタートする",
@@ -155,8 +166,13 @@
     <div class="copy">
       <h1 id="headline">決めた時間で、<br><span>やりたいことを。<svg viewBox="0 0 428 31" preserveAspectRatio="none" aria-hidden="true"><path d="M4 23Q137 -5 421 15Q380 11 326 10" fill="none" stroke="#ffbe00" stroke-width="7" stroke-linecap="round"/><path d="M129 7Q278 6 411 21" fill="none" stroke="#ffbe00" stroke-width="3" stroke-linecap="round"/></svg></span></h1>
       <p>筋トレも、勉強も、仕事も。<br>工程ごとに時間を決めて、今やることに<br class="wide">集中できるルーティンタイマー。</p>
-      <div class="actions"><a class="store" href="https://apps.apple.com/jp/app/id6792490170"><img src="ja-assets/app-store.svg" width="164" height="60" alt="RilmioをApp Storeからダウンロード"></a><a href="#how-to">使い方を見る <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></div>
-      <p class="pending">Android版は現在公開準備中です。</p>
+      <div class="actions">
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/jp/app/id6792490170"><img src="ja-assets/app-store.svg" width="164" height="60" alt="RilmioをApp Storeからダウンロード"></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"><img src="ja-assets/google-play.svg" width="239" height="71" alt="Google Play で Rilmio をダウンロード"></a>
+        </div>
+        <a href="#how-to">使い方を見る <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a>
+      </div>
     </div>
     <div class="visual">
       <div class="mint"></div>
@@ -296,7 +312,13 @@
   <section id="download" aria-labelledby="start">
     <div class="wrap call">
       <h2 id="start">今すぐ Rilmio を<br>ダウンロード</h2>
-      <div><a class="store" href="https://apps.apple.com/jp/app/id6792490170"><img src="ja-assets/app-store.svg" width="164" height="60" alt="RilmioをApp Storeからダウンロード"></a><p>iPhone・iPad対応　基本無料</p></div>
+      <div>
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/jp/app/id6792490170"><img src="ja-assets/app-store.svg" width="164" height="60" alt="RilmioをApp Storeからダウンロード"></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"><img src="ja-assets/google-play.svg" width="239" height="71" alt="Google Play で Rilmio をダウンロード"></a>
+        </div>
+        <p>iPhone・iPad・Android対応　基本無料</p>
+      </div>
     </div>
   </section>
 </main>

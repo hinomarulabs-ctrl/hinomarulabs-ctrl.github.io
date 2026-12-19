@@ -27,7 +27,7 @@
 <meta name="twitter:title" content="Rilmio | Routine Timer for Workouts, Study and Work">
 <meta name="twitter:description" content="Plan a workout, study session or workday with Rilmio’s free routine timer. Set a time for each step, see when you’ll finish and adjust your plan as you go.">
 <meta name="twitter:image" content="https://hinomaru-labs.com/rilmio/en/lp-assets/share.jpg">
-<link rel="stylesheet" href="../ja-assets/page.css">
+<link rel="stylesheet" href="../ja-assets/page.css?v=20261220-play">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -58,19 +58,30 @@
       "url": "https://hinomaru-labs.com/rilmio/en/",
       "description": "Plan a workout, study session or workday with Rilmio’s free routine timer. Set a time for each step, see when you’ll finish and adjust your plan as you go.",
       "applicationCategory": "ProductivityApplication",
-      "operatingSystem": "iOS, iPadOS",
-      "downloadUrl": "https://apps.apple.com/app/id6792490170",
+      "operatingSystem": "iOS, iPadOS, Android",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6792490170",
+        "https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"
+      ],
       "image": "https://hinomaru-labs.com/rilmio/en/lp-assets/share.jpg",
       "screenshot": "https://hinomaru-labs.com/rilmio/en/lp-assets/timer.webp",
       "publisher": {
         "@id": "https://hinomaru-labs.com/#organization"
       },
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "url": "https://apps.apple.com/app/id6792490170"
-      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://apps.apple.com/app/id6792490170"
+        },
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"
+        }
+      ],
       "featureList": [
         "Create a routine",
         "Start the timer",
@@ -153,8 +164,13 @@
     <div class="copy">
       <h1 id="headline">Make every<br><span>minute count.<svg viewBox="0 0 428 31" preserveAspectRatio="none" aria-hidden="true"><path d="M4 23Q137 -5 421 15Q380 11 326 10" fill="none" stroke="#ffbe00" stroke-width="7" stroke-linecap="round"></path><path d="M129 7Q278 6 411 21" fill="none" stroke="#ffbe00" stroke-width="3" stroke-linecap="round"></path></svg></span></h1>
       <p>A routine timer for workouts, study and work. Set a time for each step and focus on one thing at a time.</p>
-      <div class="actions"><a class="store" href="https://apps.apple.com/app/id6792490170"><img src="lp-assets/app-store.svg" width="180" height="60" alt="Download Rilmio on the App Store"></a><a href="#how-to">How it works <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></a></div>
-      <p class="pending">Android version coming soon.</p>
+      <div class="actions">
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/app/id6792490170"><img src="lp-assets/app-store.svg" width="180" height="60" alt="Download Rilmio on the App Store"></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"><img src="lp-assets/google-play.svg" width="239" height="71" alt="Get Rilmio on Google Play"></a>
+        </div>
+        <a href="#how-to">How it works <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg></a>
+      </div>
     </div>
     <div class="visual">
       <div class="mint"></div>
@@ -294,7 +310,13 @@
   <section id="download" aria-labelledby="start">
     <div class="wrap call">
       <h2 id="start">Download Rilmio</h2>
-      <div><a class="store" href="https://apps.apple.com/app/id6792490170"><img src="lp-assets/app-store.svg" width="180" height="60" alt="Download Rilmio on the App Store"></a><p>Free for iPhone and iPad</p></div>
+      <div>
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/app/id6792490170"><img src="lp-assets/app-store.svg" width="180" height="60" alt="Download Rilmio on the App Store"></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.rilmio.android"><img src="lp-assets/google-play.svg" width="239" height="71" alt="Get Rilmio on Google Play"></a>
+        </div>
+        <p>Free for iPhone, iPad and Android</p>
+      </div>
     </div>
   </section>
 </main>
