@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fff9ed">
+  <meta name="theme-color" content="#fffcf6">
   <title>PetaTodo｜依緊急度與重要度安排待辦順序</title>
   <meta name="description" content="PetaTodo 是一款適用於 iPhone、iPad 和 Android 的待辦管理 App。把事情寫成便利貼，依緊急度與重要度擺放，就能自動排出待辦順序。移動便利貼，清單也會跟著更新。">
   <meta name="robots" content="max-image-preview:large">
@@ -22,13 +22,13 @@
   <meta property="og:title" content="PetaTodo｜用便利貼排好待辦順序">
   <meta property="og:description" content="PetaTodo 是一款適用於 iPhone、iPad 和 Android 的待辦管理 App。把事情寫成便利貼，依緊急度與重要度擺放，就能自動排出待辦順序。移動便利貼，清單也會跟著更新。">
   <meta property="og:url" content="https://hinomaru-labs.com/petatodo/zh-tw/">
-  <meta property="og:image" content="https://hinomaru-labs.com/petatodo/zh-tw/assets/share.png">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="500">
+  <meta property="og:image" content="https://hinomaru-labs.com/petatodo/zh-tw/assets/share.png?v=19b3037d1e">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="PetaTodo 的便利貼看板與按優先順序排列的待辦清單">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/icon.webp" type="image/webp">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../style.css?v=ff1d59f210">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -49,10 +49,10 @@
       "https://apps.apple.com/tw/app/id6833959425",
       "https://play.google.com/store/apps/details?id=com.hinomarulabs.priorityboard"
     ],
-    "image": "https://hinomaru-labs.com/petatodo/zh-tw/assets/share.png",
+    "image": "https://hinomaru-labs.com/petatodo/zh-tw/assets/share.png?v=19b3037d1e",
     "screenshot": [
-      "https://hinomaru-labs.com/petatodo/zh-tw/assets/board.webp",
-      "https://hinomaru-labs.com/petatodo/zh-tw/assets/todo-closeup.webp"
+      "https://hinomaru-labs.com/petatodo/zh-tw/assets/board.webp?v=6d9558a078",
+      "https://hinomaru-labs.com/petatodo/zh-tw/assets/list.webp"
     ],
     "publisher": {
       "@type": "Organization",
@@ -75,43 +75,34 @@
     ]
   }
   </script>
+  <script src="../demo.js" defer></script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="shell header-row">
-      <a class="brand" href="#top" aria-label="PetaTodo，回到頁首">
+<body id="top">
+  <header class="shell topbar">
+    <a class="brand" href="#top" aria-label="PetaTodo，回到頁首">
         <img src="../assets/icon.webp" width="42" height="42" alt="">
         <span>PetaTodo</span>
       </a>
-      <nav aria-label="網站導覽">
-        <a class="nav-link" href="#how">使用方式</a>
-      </nav>
-      <nav class="language-nav" aria-label="選擇語言">
-        <a href="../" lang="ja" hreflang="ja">日本語</a>
+    <nav>
+      <a class="nav-link" href="#how">使用方式</a>
+      <a class="nav-link" href="#faq">常見問題</a>
+      <details class="languages">
+        <summary aria-label="選擇語言 · 繁體中文"><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM3 12h18M12 3C6.8 7 6.8 17 12 21M12 3c5.2 4 5.2 14 0 18"/></svg><span>繁體中文</span><svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div><a href="../" lang="ja" hreflang="ja">日本語</a>
         <a href="../en/" lang="en" hreflang="en">English</a>
         <a href="../zh-cn/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
-        <a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a>
-      </nav>
-      <details class="language-menu">
-        <summary aria-label="選擇語言 · 繁體中文">
-          <span class="language-globe" aria-hidden="true"></span>
-          繁體中文
-        </summary>
-        <nav class="language-nav" aria-label="選擇語言">
-          <a href="../" lang="ja" hreflang="ja">日本語</a>
-          <a href="../en/" lang="en" hreflang="en">English</a>
-          <a href="../zh-cn/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
-          <a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a>
-        </nav>
+        <a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a></div>
       </details>
-    </div>
+      <a class="download" href="#download"><svg class="down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></svg>下載 App</a>
+    </nav>
   </header>
-
-  <main id="top">
-    <section class="shell hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">事情太多。<br><span>先做哪一件？</span></h1>
-        <p class="hero-summary">急著辦的事、容易擱著的重要工作，都可以一件一件寫成便利貼。依緊急度和重要度貼到看板上，待辦清單就會自動排好順序。</p>
+  <main>
+    <section class="shell intro" aria-labelledby="headline">
+      <div class="copy">
+        <h1 id="headline">貼上便利貼，<br><mark>先做什麼</mark>一目了然。<svg class="rays" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 9 6 1m4 12 7-8m-2 15 8-3"/></svg></h1>
+        <p class="lead">急著做的事往右放，重要的事往上放。<br>待辦清單會依便利貼的位置自動排序。</p>
+      </div>
+      <div class="get">
         <div class="store-badges">
           <a class="store-badge" href="https://apps.apple.com/tw/app/id6833959425">
             <img src="assets/app-store.svg" width="109" height="40" alt="在 App Store 下載">
@@ -120,142 +111,116 @@
             <img src="assets/google-play.png" width="478" height="142" alt="在 Google Play 立即下載">
           </a>
         </div>
-        <p class="store-note">免費使用，不需註冊帳號</p>
+        <p class="offer">免費使用 · 無須註冊<span>iPhone · iPad · Android</span></p>
       </div>
-      <figure class="board-preview">
-        <img src="assets/board.webp" width="720" height="1107" alt="十字看板貼有彩色便利貼，越往右越緊急，越往上越重要" fetchpriority="high">
-      </figure>
+      <div class="demo" role="group" aria-label="拖曳便利貼，或選取便利貼後點一下新位置。也可以用方向鍵移動。">
+        <p id="instructions" class="sr-only">拖曳便利貼，或選取便利貼後點一下新位置。也可以用方向鍵移動。</p>
+        <div class="axis-y"><b>重要度</b></div>
+        <div class="axis-x"><b>緊急度</b></div>
+        <div class="surface">
+          <button type="button" class="note paper c0" data-note="0" style="--x:0.84;--y:0.9;--angle:6deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">1</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M10 17 70 18M15 18l-1 39 51 1 1-40M9 57l61 1M41 58 29 73m12-15 10 15M78 14l4-9m1 15 10-6m-8 13 9 1"/><path d="M26 47v-7m14 7V34m13 13V27" stroke-width="6" stroke-linecap="square"/></svg><span class="task">準備簡報</span>
+          </button>
+          <button type="button" class="note paper c1" data-note="1" style="--x:0.14;--y:0.875;--angle:3deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">2</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M8 18q15-9 32 0 15-10 32-1l-1 43q-17-9-31 0-16-7-31 1L8 18Zm32 0v42M16 30q8-3 16 0m-15 11q7-3 14 0m17-11q7-4 15-2m-15 13q8-4 15-2M78 11l3-8m2 14 9-5m-7 13 8 1"/></svg><span class="task">學英文</span>
+          </button>
+          <button type="button" class="note paper c2" data-note="2" style="--x:0.86;--y:0.13;--angle:-4deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">3</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M9 20q31-2 62-1l1 40-62 1-1-40Zm4 3q19 15 27 19 16-11 27-21M77 13l4-9m2 15 9-5m-7 13 9 1"/></svg><span class="task">回覆郵件</span>
+          </button>
+          <button type="button" class="note paper c3" data-note="3" style="--x:0.16;--y:0.09;--angle:5deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">4</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M16 24l48 1 5 41-57-1 4-41ZM28 33C27-3 53-1 53 34M75 16l4-9m2 15 9-5m-7 13 9 1"/></svg><span class="task">買菜</span>
+          </button>
+        </div>
+        <div class="hint" aria-hidden="true"><span>拖曳試試</span><svg class="curve" viewBox="0 0 110 70" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" aria-hidden="true"><path d="M104 5Q89 50 6 55m19-15L5 55l22 10"/></svg></div>
+        <span class="place" hidden>點選新位置</span>
+        <svg class="hand" viewBox="0 -5 102 106" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.6" aria-hidden="true"><path d="M58 90q-13-1-19-11L12 50c-6-8 4-15 11-10l9 7L15 15c-5-10 9-16 14-7l13 23c-2-7 9-10 13-3 1-7 10-7 13-1 3-5 10-4 13 2l7 14c8 17 3 23 4 27l3 7q-10 11-31 18l-6-5Z" fill="#fff"/><path d="m41 29 5 10m8-13 5 9m8-9 5 7M48 10l2-10m10 14 9-10m4 16 12-5"/></svg>
+      </div>
+      <div class="order">
+        <h2><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="m6 11 5 5L22 4M16 3H6a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-7"/></svg>待辦清單</h2>
+        <ol>
+          <li class="c0"><button type="button" data-task="0"><span class="num">1</span>準備簡報</button></li>
+          <li class="c1"><button type="button" data-task="1"><span class="num">2</span>學英文</button></li>
+          <li class="c2"><button type="button" data-task="2"><span class="num">3</span>回覆郵件</button></li>
+          <li class="c3"><button type="button" data-task="3"><span class="num">4</span>買菜</button></li>
+        </ol>
+        <button type="button" class="restart" title="還原位置" aria-label="還原位置"><svg class="reset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M20 4v6h-6M20 10a8.5 8.5 0 1 0-1.25 7.3"/></svg></button>
+        <output class="sr-only" aria-live="polite"></output>
+      </div>
     </section>
 
-    <section class="workflow" id="how" aria-labelledby="how-title">
-      <div class="shell workflow-inner">
-        <h2 id="how-title">貼上便利貼，決定下一步做什麼</h2>
+    <section id="how" aria-labelledby="guide">
+      <div class="shell guide">
+        <h2 id="guide">PetaTodo <mark>使用方式</mark></h2>
         <ol class="steps" role="list">
-          <li>
-            <div class="step-copy">
-              <span class="step-number" aria-hidden="true">1</span>
-              <div>
-                <h3>寫下要做的事</h3>
-                <p>例如「準備明天的資料」。腦中想到的事，一件寫在一張便利貼上。</p>
-              </div>
+          <li class="step">
+            <div>
+              <h3><span class="paper c0" aria-hidden="true">1</span>寫下待辦事項</h3>
+              <p>點一下看板空白處，輸入「準備簡報」，再點「貼在這裡」。</p>
             </div>
-            <img class="step-preview" src="assets/step-write.webp" width="720" height="629" alt="在新增便箋的標題欄輸入「準備明天的資料」" loading="lazy">
+            <div class="phone">
+              <img src="assets/write.webp" width="780" height="1648" loading="lazy" alt="寫著「準備簡報」的黃色便利貼，標籤為「工作」">
+              <svg class="loop" viewBox="0 0 139 96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" aria-hidden="true"><path d="M5 89C12 41 60 18 77 38 91 58 46 67 56 39 65 14 106 6 132 15m-18-12 18 12-18 10"/></svg>
+            </div>
           </li>
-          <li>
-            <div class="step-copy">
-              <span class="step-number" aria-hidden="true">2</span>
-              <div>
-                <h3>緊急的往右放，重要的往上放</h3>
-                <p>明天要用的資料可以放在右上方，下個月的重要企劃還有時間，可以放在左上方。把便利貼放在一起比較，再調整位置。</p>
-              </div>
+          <li class="step">
+            <div>
+              <h3><span class="paper c1" aria-hidden="true">2</span>移動便利貼</h3>
+              <p>越緊急的事越靠右，越重要的事越靠上。明天就要報告了，把便利貼拖曳到右上角。</p>
             </div>
-            <img class="step-preview" src="assets/step-board.webp" width="720" height="629" alt="看板左上方貼著下個月的企劃，右上方貼著緊急的明天要用的資料" loading="lazy">
+            <div class="phone">
+              <img src="assets/board.webp?v=6d9558a078" width="780" height="1648" loading="lazy" alt="右上角是準備簡報，左上角是學英文，右下角是回覆郵件，左下角是買菜。">
+              <svg class="loop" viewBox="0 0 139 96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" aria-hidden="true"><path d="M5 89C12 41 60 18 77 38 91 58 46 67 56 39 65 14 106 6 132 15m-18-12 18 12-18 10"/></svg>
+            </div>
           </li>
-          <li>
-            <div class="step-copy">
-              <span class="step-number" aria-hidden="true">3</span>
-              <div>
-                <h3>從清單最上面開始做</h3>
-                <p>打開待辦清單，就能看到依便利貼位置排好的順序。開始處理或做完時，可以直接更新進度。</p>
-              </div>
+          <li class="step">
+            <div>
+              <h3><span class="paper c2" aria-hidden="true">3</span>查看待辦清單</h3>
+              <p>打開「待辦」，待辦事項已按優先順序排好。「準備簡報」排在第一項。</p>
             </div>
-            <img class="step-preview" src="assets/todo-closeup.webp" width="660" height="577" alt="待辦清單按優先順序列出準備資料、規劃企劃、繳交文件與整理房間" loading="lazy">
+            <div class="phone">
+              <img src="assets/list.webp" width="780" height="1648" loading="lazy" alt="清單依序是準備簡報、學英文、回覆郵件和買菜。">
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <section class="shell reprioritize" aria-labelledby="change-title">
+    <section class="shell questions" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title"><mark aria-hidden="true">?<i>?</i></mark>常見問題</h2>
       <div>
-        <h2 id="change-title">移動便利貼，待辦順序也會更新</h2>
-        <p>如果簡報提前到明天，就把「完成簡報資料」的便利貼往看板右邊拖曳。緊急度提高後，這件事會在待辦清單裡<strong>從第 2 項升到第 1 項</strong>。</p>
-      </div>
-      <div class="rank-example">
-        <div>
-          <h3>移動前</h3>
-          <figure>
-            <figcaption>看板</figcaption>
-            <img src="assets/priority-before-board.webp" width="780" height="544" alt="綠色的「完成簡報資料」在看板左上方，黃色的「送出報價」在右側。" loading="lazy">
-          </figure>
-          <figure>
-            <figcaption>待辦清單</figcaption>
-            <img src="assets/priority-before-list.webp" width="780" height="370" alt="待辦清單中，「送出報價」排第 1，「完成簡報資料」排第 2。" loading="lazy">
-          </figure>
-        </div>
-        <div>
-          <h3>把便利貼往右移之後</h3>
-          <figure>
-            <figcaption>看板</figcaption>
-            <img src="assets/priority-after-board.webp" width="780" height="544" alt="綠色的「完成簡報資料」水平向右移，黃色的「送出報價」留在原位。" loading="lazy">
-          </figure>
-          <figure>
-            <figcaption>待辦清單</figcaption>
-            <img src="assets/priority-after-list.webp" width="780" height="370" alt="待辦清單中，「完成簡報資料」升到第 1，「送出報價」排第 2。" loading="lazy">
-          </figure>
-        </div>
+          <details><summary>PetaTodo 可以免費使用嗎？</summary><p>iPhone、iPad 和 Android 版都可免費使用，不需註冊帳號。App 內可能會顯示廣告。</p></details>
+          <details><summary>待辦事項的優先順序是怎麼排的？</summary><p>App 依便利貼的位置，把緊急度與重要度各換算成 1 到 5 分，再依總分從高到低排列。總分相同時先看重要度，重要度也相同就按建立時間排序。</p></details>
+          <details><summary>做完的便利貼會去哪裡？</summary><p>標記為已完成後，便利貼會從看板移到待辦清單的已完成區。把狀態改回未完成或進行中，便利貼會回到原本的位置。</p></details>
+          <details><summary>便利貼越來越多，怎麼整理？</summary><p>可以擴大看板，便利貼會維持原本的大小。也能用顏色和標籤分類、依標籤篩選。每張便利貼都支援有格式的備註與多個附件。</p></details>
+          <details><summary>可以分享看板和待辦清單嗎？</summary><p>看板可以儲存或分享為 PDF、PNG，待辦清單可以儲存或分享為 CSV、PDF、PNG。也可以將待辦清單複製成文字、CSV 或圖片。</p></details>
+          <details><summary>便利貼和附件儲存在哪裡？</summary><p>看板、便利貼和附件儲存在裝置內，PetaTodo 不會將這些內容上傳至外部伺服器。</p></details>
       </div>
     </section>
-
-    <section class="use-cases" aria-labelledby="uses-title">
-      <div class="shell use-cases-inner">
-        <h2 id="uses-title">工作、生活和學習都用得到</h2>
-        <ul role="list">
-          <li>
-            <h3>工作</h3>
-            <p>把快到期的簡報和想提早準備的企劃放在一起比較。</p>
-          </li>
-          <li>
-            <h3>生活</h3>
-            <p>排一排今天要辦的手續和週末的採買。</p>
-          </li>
-          <li>
-            <h3>學習</h3>
-            <p>把明天要交的作業和想留時間做的考試準備放在一起。</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="faq" aria-labelledby="faq-title">
-      <div class="shell faq-inner">
-        <h2 id="faq-title">常見問題</h2>
-        <div class="answers">
-          <details>
-            <summary>PetaTodo 可以免費使用嗎？</summary>
-            <p>iPhone、iPad 和 Android 版都可免費使用，不需註冊帳號。App 內可能會顯示廣告。</p>
-          </details>
-          <details>
-            <summary>待辦事項的優先順序是怎麼排的？</summary>
-            <p>App 依便利貼的位置，把緊急度與重要度各換算成 1 到 5 分，再依總分從高到低排列。總分相同時先看重要度，重要度也相同就按建立時間排序。</p>
-          </details>
-          <details>
-            <summary>做完的便利貼會去哪裡？</summary>
-            <p>標記為已完成後，便利貼會從看板移到待辦清單的已完成區。把狀態改回未完成或進行中，便利貼會回到原本的位置。</p>
-          </details>
-          <details>
-            <summary>便利貼越來越多，怎麼整理？</summary>
-            <p>可以擴大看板，便利貼會維持原本的大小。也能用顏色和標籤分類、依標籤篩選。每張便利貼都支援有格式的備註與多個附件。</p>
-          </details>
-          <details>
-            <summary>可以分享看板和待辦清單嗎？</summary>
-            <p>看板可以儲存或分享為 PDF、PNG，待辦清單可以儲存或分享為 CSV、PDF、PNG。也可以將待辦清單複製成文字、CSV 或圖片。</p>
-          </details>
-          <details>
-            <summary>便利貼和附件儲存在哪裡？</summary>
-            <p>看板、便利貼和附件儲存在裝置內，PetaTodo 不會將這些內容上傳至外部伺服器。</p>
-          </details>
+    <section class="closing" id="download">
+      <div class="shell">
+        <span class="paper c0"><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 12q3 4 6 9Q14 10 22 3"/></svg></span>
+        <h2>今天，<br>貼上第一張便利貼吧。<svg class="rays" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 9 6 1m4 12 7-8m-2 15 8-3"/></svg></h2>
+        <div class="store-badges">
+          <a class="store-badge" href="https://apps.apple.com/tw/app/id6833959425">
+            <img src="assets/app-store.svg" width="109" height="40" alt="在 App Store 下載">
+          </a>
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.priorityboard&amp;hl=zh-TW">
+            <img src="assets/google-play.png" width="478" height="142" alt="在 Google Play 立即下載">
+          </a>
         </div>
+        <span class="paper c2"><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" aria-hidden="true"><path d="M12 2Q10 6 5 22L23 9 1 8q11 7 17 14L12 2Z"/></svg></span>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="shell footer-row">
+  <footer>
+    <div class="shell foot">
+      <a class="brand" href="#top" aria-label="PetaTodo，回到頁首">
+        <img src="../assets/icon.webp" width="42" height="42" alt="">
+        <span>PetaTodo</span>
+      </a>
+      <small>© Hinomaru Labs</small>
       <a class="footer-link" href="https://hinomaru-labs.com/privacy.html">隱私權政策</a>
-      <div class="footer-downloads">
-        <a class="footer-link" href="https://apps.apple.com/tw/app/id6833959425">免費取得 iPhone 和 iPad 版</a>
-        <a class="footer-link" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.priorityboard&amp;hl=zh-TW">免費取得 Android 版</a>
-      </div>
+      <a href="#top" aria-label="PetaTodo，回到頁首"><svg class="up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
     </div>
     <p class="shell trademark-credit">Apple、Apple 標誌、iPhone 和 iPad 是 Apple Inc. 在美國及其他國家或地區註冊的商標。App Store 是 Apple Inc. 的服務標誌。</p>
   </footer>

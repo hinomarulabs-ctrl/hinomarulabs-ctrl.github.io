@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fff9ed">
+  <meta name="theme-color" content="#fffcf6">
   <title>ペタTODO｜緊急度と重要度で優先順位を決めるタスク管理アプリ</title>
   <meta name="description" content="ペタTODOは、やることを付箋に書き、緊急度と重要度で整理するタスク管理アプリ。貼った位置から優先順のTODO一覧ができ、付箋を動かすと順番も変わります。iPhone・iPad・Android対応。">
   <meta name="robots" content="max-image-preview:large">
@@ -22,13 +22,13 @@
   <meta property="og:title" content="ペタTODO｜付箋で優先順位を決めるタスク管理アプリ">
   <meta property="og:description" content="ペタTODOは、やることを付箋に書き、緊急度と重要度で整理するタスク管理アプリ。貼った位置から優先順のTODO一覧ができ、付箋を動かすと順番も変わります。iPhone・iPad・Android対応。">
   <meta property="og:url" content="https://hinomaru-labs.com/petatodo/">
-  <meta property="og:image" content="https://hinomaru-labs.com/petatodo/assets/share.png">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="500">
+  <meta property="og:image" content="https://hinomaru-labs.com/petatodo/assets/share.png?v=f8951e35c0">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="ペタTODOの付箋ボードと優先順のTODO一覧">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/icon.webp" type="image/webp">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=ff1d59f210">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -49,10 +49,10 @@
       "https://apps.apple.com/jp/app/id6833959425",
       "https://play.google.com/store/apps/details?id=com.hinomarulabs.priorityboard"
     ],
-    "image": "https://hinomaru-labs.com/petatodo/assets/share.png",
+    "image": "https://hinomaru-labs.com/petatodo/assets/share.png?v=f8951e35c0",
     "screenshot": [
-      "https://hinomaru-labs.com/petatodo/assets/board.webp",
-      "https://hinomaru-labs.com/petatodo/assets/todo-closeup.webp"
+      "https://hinomaru-labs.com/petatodo/assets/board.webp?v=22e1baea72",
+      "https://hinomaru-labs.com/petatodo/assets/list.webp"
     ],
     "publisher": {
       "@type": "Organization",
@@ -75,43 +75,34 @@
     ]
   }
   </script>
+  <script src="demo.js" defer></script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="shell header-row">
-      <a class="brand" href="#top" aria-label="ペタTODO、ページの先頭">
+<body id="top">
+  <header class="shell topbar">
+    <a class="brand" href="#top" aria-label="ペタTODO、ページの先頭">
         <img src="assets/icon.webp" width="42" height="42" alt="">
         <span>ペタTODO</span>
       </a>
-      <nav aria-label="サイト内ナビゲーション">
-        <a class="nav-link" href="#how">使い方</a>
-      </nav>
-      <nav class="language-nav" aria-label="言語を選択">
-        <a href="./" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+    <nav>
+      <a class="nav-link" href="#how">使い方</a>
+      <a class="nav-link" href="#faq">よくある質問</a>
+      <details class="languages">
+        <summary aria-label="言語を選択 · 日本語"><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM3 12h18M12 3C6.8 7 6.8 17 12 21M12 3c5.2 4 5.2 14 0 18"/></svg><span>日本語</span><svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div><a href="./" lang="ja" hreflang="ja" aria-current="page">日本語</a>
         <a href="./en/" lang="en" hreflang="en">English</a>
         <a href="./zh-cn/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
-        <a href="./zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
-      </nav>
-      <details class="language-menu">
-        <summary aria-label="言語を選択 · 日本語">
-          <span class="language-globe" aria-hidden="true"></span>
-          日本語
-        </summary>
-        <nav class="language-nav" aria-label="言語を選択">
-          <a href="./" lang="ja" hreflang="ja" aria-current="page">日本語</a>
-          <a href="./en/" lang="en" hreflang="en">English</a>
-          <a href="./zh-cn/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
-          <a href="./zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
-        </nav>
+        <a href="./zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div>
       </details>
-    </div>
+      <a class="download" href="#download"><svg class="down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></svg>ダウンロード</a>
+    </nav>
   </header>
-
-  <main id="top">
-    <section class="shell hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">やることが多い。<br><span>何から始める？</span></h1>
-        <p class="hero-summary">急ぎの用事も、大事な仕事も付箋に。緊急度と重要度に合わせてボードに貼ると、優先順のTODO一覧が自動でできます。</p>
+  <main>
+    <section class="shell intro" aria-labelledby="headline">
+      <div class="copy">
+        <h1 id="headline">付箋を貼ると、<br><mark>順番</mark>が決まる。<svg class="rays" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 9 6 1m4 12 7-8m-2 15 8-3"/></svg></h1>
+        <p class="lead">急ぎのことは右へ、大事なことは上へ。<br>貼った位置から、TODOが優先順に並びます。</p>
+      </div>
+      <div class="get">
         <div class="store-badges">
           <a class="store-badge" href="https://apps.apple.com/jp/app/id6833959425">
             <img src="assets/app-store.svg" width="109" height="40" alt="App Storeでダウンロード">
@@ -120,142 +111,116 @@
             <img src="assets/google-play-ja.png" width="270" height="80" alt="Google Playで手に入れよう">
           </a>
         </div>
-        <p class="store-note">無料・アカウント登録不要</p>
+        <p class="offer">無料・登録不要<span>iPhone · iPad · Android</span></p>
       </div>
-      <figure class="board-preview">
-        <img src="assets/board.webp" width="720" height="1107" alt="緊急度が右へ、重要度が上へ高くなる十字ボードに、色付きの付箋を置いた画面" fetchpriority="high">
-      </figure>
+      <div class="demo" role="group" aria-label="付箋をドラッグするか、付箋を選んで移動先をタップしてください。矢印キーでも動かせます。">
+        <p id="instructions" class="sr-only">付箋をドラッグするか、付箋を選んで移動先をタップしてください。矢印キーでも動かせます。</p>
+        <div class="axis-y"><b>重要度</b></div>
+        <div class="axis-x"><b>緊急度</b></div>
+        <div class="surface">
+          <button type="button" class="note paper c0" data-note="0" style="--x:0.84;--y:0.9;--angle:6deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">1</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M10 17 70 18M15 18l-1 39 51 1 1-40M9 57l61 1M41 58 29 73m12-15 10 15M78 14l4-9m1 15 10-6m-8 13 9 1"/><path d="M26 47v-7m14 7V34m13 13V27" stroke-width="6" stroke-linecap="square"/></svg><span class="task">発表の準備</span>
+          </button>
+          <button type="button" class="note paper c1" data-note="1" style="--x:0.14;--y:0.875;--angle:3deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">2</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M8 18q15-9 32 0 15-10 32-1l-1 43q-17-9-31 0-16-7-31 1L8 18Zm32 0v42M16 30q8-3 16 0m-15 11q7-3 14 0m17-11q7-4 15-2m-15 13q8-4 15-2M78 11l3-8m2 14 9-5m-7 13 8 1"/></svg><span class="task">英語の勉強</span>
+          </button>
+          <button type="button" class="note paper c2" data-note="2" style="--x:0.86;--y:0.13;--angle:-4deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">3</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M9 20q31-2 62-1l1 40-62 1-1-40Zm4 3q19 15 27 19 16-11 27-21M77 13l4-9m2 15 9-5m-7 13 9 1"/></svg><span class="task">メール返信</span>
+          </button>
+          <button type="button" class="note paper c3" data-note="3" style="--x:0.16;--y:0.09;--angle:5deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">4</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M16 24l48 1 5 41-57-1 4-41ZM28 33C27-3 53-1 53 34M75 16l4-9m2 15 9-5m-7 13 9 1"/></svg><span class="task">買い出し</span>
+          </button>
+        </div>
+        <div class="hint" aria-hidden="true"><span>動かしてみよう</span><svg class="curve" viewBox="0 0 110 70" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" aria-hidden="true"><path d="M104 5Q89 50 6 55m19-15L5 55l22 10"/></svg></div>
+        <span class="place" hidden>移動先をタップ</span>
+        <svg class="hand" viewBox="0 -5 102 106" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.6" aria-hidden="true"><path d="M58 90q-13-1-19-11L12 50c-6-8 4-15 11-10l9 7L15 15c-5-10 9-16 14-7l13 23c-2-7 9-10 13-3 1-7 10-7 13-1 3-5 10-4 13 2l7 14c8 17 3 23 4 27l3 7q-10 11-31 18l-6-5Z" fill="#fff"/><path d="m41 29 5 10m8-13 5 9m8-9 5 7M48 10l2-10m10 14 9-10m4 16 12-5"/></svg>
+      </div>
+      <div class="order">
+        <h2><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="m6 11 5 5L22 4M16 3H6a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-7"/></svg>TODO一覧</h2>
+        <ol>
+          <li class="c0"><button type="button" data-task="0"><span class="num">1</span>発表の準備</button></li>
+          <li class="c1"><button type="button" data-task="1"><span class="num">2</span>英語の勉強</button></li>
+          <li class="c2"><button type="button" data-task="2"><span class="num">3</span>メール返信</button></li>
+          <li class="c3"><button type="button" data-task="3"><span class="num">4</span>買い出し</button></li>
+        </ol>
+        <button type="button" class="restart" title="元の位置に戻す" aria-label="元の位置に戻す"><svg class="reset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M20 4v6h-6M20 10a8.5 8.5 0 1 0-1.25 7.3"/></svg></button>
+        <output class="sr-only" aria-live="polite"></output>
+      </div>
     </section>
 
-    <section class="workflow" id="how" aria-labelledby="how-title">
-      <div class="shell workflow-inner">
-        <h2 id="how-title">付箋を貼って、次にやることを決める</h2>
+    <section id="how" aria-labelledby="guide">
+      <div class="shell guide">
+        <h2 id="guide">ペタTODOの<mark>使い方</mark></h2>
         <ol class="steps" role="list">
-          <li>
-            <div class="step-copy">
-              <span class="step-number" aria-hidden="true">1</span>
-              <div>
-                <h3>やることを書き出す</h3>
-                <p>「明日の資料を仕上げる」など、気になっていることを一件ずつ付箋に書きます。</p>
-              </div>
+          <li class="step">
+            <div>
+              <h3><span class="paper c0" aria-hidden="true">1</span>付箋に書く</h3>
+              <p>ボードの空いているところをタップ。付箋に「発表の準備」と書いて貼ります。</p>
             </div>
-            <img class="step-preview" src="assets/step-write.webp" width="720" height="629" alt="タイトルに「明日の資料を仕上げる」と入力した付箋の作成画面" loading="lazy">
+            <div class="phone">
+              <img src="assets/write.webp" width="780" height="1648" loading="lazy" alt="黄色い付箋に「発表の準備」と入力し、ラベルに「仕事」を選んだ画面">
+              <svg class="loop" viewBox="0 0 139 96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" aria-hidden="true"><path d="M5 89C12 41 60 18 77 38 91 58 46 67 56 39 65 14 106 6 132 15m-18-12 18 12-18 10"/></svg>
+            </div>
           </li>
-          <li>
-            <div class="step-copy">
-              <span class="step-number" aria-hidden="true">2</span>
-              <div>
-                <h3>急ぐことは右へ。大事なことは上へ。</h3>
-                <p>明日使う資料は右上。大事だけれどまだ時間のある来月の企画は左上。ほかの付箋と見比べながら、しっくりくる位置に置きます。</p>
-              </div>
+          <li class="step">
+            <div>
+              <h3><span class="paper c1" aria-hidden="true">2</span>場所を決める</h3>
+              <p>急ぐものは右へ、大事なものは上へ。明日の発表の準備は、右上に動かします。</p>
             </div>
-            <img class="step-preview" src="assets/step-board.webp" width="720" height="629" alt="来月の企画を左上、急ぎの明日の資料を右上に貼ったボード" loading="lazy">
+            <div class="phone">
+              <img src="assets/board.webp?v=22e1baea72" width="780" height="1648" loading="lazy" alt="右上に発表の準備、左上に英語の勉強、右下にメール返信、左下に買い出しを置いたボード">
+              <svg class="loop" viewBox="0 0 139 96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" aria-hidden="true"><path d="M5 89C12 41 60 18 77 38 91 58 46 67 56 39 65 14 106 6 132 15m-18-12 18 12-18 10"/></svg>
+            </div>
           </li>
-          <li>
-            <div class="step-copy">
-              <span class="step-number" aria-hidden="true">3</span>
-              <div>
-                <h3>一覧の上から取りかかる</h3>
-                <p>「TODO一覧」を開くと、貼った位置から優先順に並んでいます。その場で「着手」や「完了」を記録できます。</p>
-              </div>
+          <li class="step">
+            <div>
+              <h3><span class="paper c2" aria-hidden="true">3</span>一覧で確認する</h3>
+              <p>「TODO一覧」を開くと、優先度の高い順に並びます。まずは「発表の準備」から。</p>
             </div>
-            <img class="step-preview" src="assets/todo-closeup.webp" width="660" height="577" alt="明日の資料、来月の企画、役所への書類、部屋の片づけが優先順に並ぶTODO一覧" loading="lazy">
+            <div class="phone">
+              <img src="assets/list.webp" width="780" height="1648" loading="lazy" alt="発表の準備、英語の勉強、メール返信、買い出しの順に並んだTODO一覧">
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <section class="shell reprioritize" aria-labelledby="change-title">
+    <section class="shell questions" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title"><mark aria-hidden="true">?<i>?</i></mark>よくある質問</h2>
       <div>
-        <h2 id="change-title">付箋を動かすと、TODOの順番も変わる</h2>
-        <p>発表が明日に早まったら、ボードで「発表資料を作る」の付箋を右に動かします。緊急度が上がり、TODO一覧では<strong>2位から1位</strong>になります。</p>
-      </div>
-      <div class="rank-example">
-        <div>
-          <h3>移動前</h3>
-          <figure>
-            <figcaption>ボード</figcaption>
-            <img src="assets/priority-before-board.webp" width="780" height="544" alt="ボードの左上に緑の「発表資料を作る」、右側に黄色の「見積もりを出す」がある。" loading="lazy">
-          </figure>
-          <figure>
-            <figcaption>TODO一覧</figcaption>
-            <img src="assets/priority-before-list.webp" width="780" height="370" alt="TODO一覧では「見積もりを出す」が1位、「発表資料を作る」が2位。" loading="lazy">
-          </figure>
-        </div>
-        <div>
-          <h3>付箋を右へ動かした後</h3>
-          <figure>
-            <figcaption>ボード</figcaption>
-            <img src="assets/priority-after-board.webp" width="780" height="544" alt="緑の「発表資料を作る」を同じ高さのままボードの右へ移動。黄色の「見積もりを出す」は同じ位置。" loading="lazy">
-          </figure>
-          <figure>
-            <figcaption>TODO一覧</figcaption>
-            <img src="assets/priority-after-list.webp" width="780" height="370" alt="TODO一覧では「発表資料を作る」が1位、「見積もりを出す」が2位。" loading="lazy">
-          </figure>
-        </div>
+          <details><summary>無料で使えますか？</summary><p>iPhone・iPad・Androidで無料で使えます。登録は不要です。アプリ内に広告が表示されることがあります。</p></details>
+          <details><summary>優先順位はどう決まりますか？</summary><p>付箋の位置をもとに、緊急度と重要度をそれぞれ1～5で数値化します。合計が高い順に並び、同点なら重要度が高い方、さらに同点なら先に作成した付箋が先です。</p></details>
+          <details><summary>完了した付箋はどうなりますか？</summary><p>完了にするとボードから消え、TODO一覧の「完了」欄に残ります。「未完了」や「着手」に戻すと、元の位置に再表示されます。</p></details>
+          <details><summary>付箋が増えたらどう整理できますか？</summary><p>ボードを広げても付箋の大きさは変わりません。色やラベルで見分けたり、ラベルで絞り込んだりできます。書式付きのメモや複数のファイルも付箋に添えられます。</p></details>
+          <details><summary>ボードや一覧を共有できますか？</summary><p>ボードはPDF・PNG、TODO一覧はCSV・PDF・PNGで保存・共有できます。TODO一覧はテキスト・CSV・画像としてコピーできます。</p></details>
+          <details><summary>データはどこに保存されますか？</summary><p>ボード・付箋・添付ファイルは端末内に保存され、ペタTODOがこれらを外部サーバーに送信することはありません。</p></details>
       </div>
     </section>
-
-    <section class="use-cases" aria-labelledby="uses-title">
-      <div class="shell use-cases-inner">
-        <h2 id="uses-title">仕事も、暮らしも、学びも</h2>
-        <ul role="list">
-          <li>
-            <h3>仕事</h3>
-            <p>締切の近い資料と、早めに進めたい企画を見比べる。</p>
-          </li>
-          <li>
-            <h3>暮らし</h3>
-            <p>今日中の手続きと、週末の買い出しを整理する。</p>
-          </li>
-          <li>
-            <h3>学び</h3>
-            <p>明日提出する課題と、時間をかけたい試験対策を並べる。</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="faq" aria-labelledby="faq-title">
-      <div class="shell faq-inner">
-        <h2 id="faq-title">よくある質問</h2>
-        <div class="answers">
-          <details>
-            <summary>無料で使えますか？</summary>
-            <p>iPhone・iPad・Androidで無料で使えます。登録は不要です。アプリ内に広告が表示されることがあります。</p>
-          </details>
-          <details>
-            <summary>TODOの優先順位はどう決まりますか？</summary>
-            <p>付箋の位置をもとに、緊急度と重要度をそれぞれ1～5で数値化します。合計が高い順に並び、同点なら重要度が高い方、さらに同点なら先に作成した付箋が先です。</p>
-          </details>
-          <details>
-            <summary>完了した付箋はどうなりますか？</summary>
-            <p>完了にするとボードから消え、TODO一覧の「完了」欄に残ります。「未完了」や「着手」に戻すと、元の位置に再表示されます。</p>
-          </details>
-          <details>
-            <summary>付箋が増えたら、どう整理できますか？</summary>
-            <p>ボードを広げても付箋の大きさは変わりません。色やラベルで見分けたり、ラベルで絞り込んだりできます。書式付きのメモや複数のファイルも付箋に添えられます。</p>
-          </details>
-          <details>
-            <summary>ボードやTODO一覧を共有できますか？</summary>
-            <p>ボードはPDF・PNG、TODO一覧はCSV・PDF・PNGで保存・共有できます。TODO一覧はテキスト・CSV・画像としてコピーできます。</p>
-          </details>
-          <details>
-            <summary>付箋や添付ファイルはどこに保存されますか？</summary>
-            <p>ボード・付箋・添付ファイルは端末内に保存され、ペタTODOがこれらを外部サーバーに送信することはありません。</p>
-          </details>
+    <section class="closing" id="download">
+      <div class="shell">
+        <span class="paper c0"><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 12q3 4 6 9Q14 10 22 3"/></svg></span>
+        <h2>今日の一枚を、<br>貼ってみよう。<svg class="rays" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 9 6 1m4 12 7-8m-2 15 8-3"/></svg></h2>
+        <div class="store-badges">
+          <a class="store-badge" href="https://apps.apple.com/jp/app/id6833959425">
+            <img src="assets/app-store.svg" width="109" height="40" alt="App Storeでダウンロード">
+          </a>
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.priorityboard">
+            <img src="assets/google-play-ja.png" width="270" height="80" alt="Google Playで手に入れよう">
+          </a>
         </div>
+        <span class="paper c2"><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" aria-hidden="true"><path d="M12 2Q10 6 5 22L23 9 1 8q11 7 17 14L12 2Z"/></svg></span>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="shell footer-row">
+  <footer>
+    <div class="shell foot">
+      <a class="brand" href="#top" aria-label="ペタTODO、ページの先頭">
+        <img src="assets/icon.webp" width="42" height="42" alt="">
+        <span>ペタTODO</span>
+      </a>
+      <small>© Hinomaru Labs</small>
       <a class="footer-link" href="https://hinomaru-labs.com/privacy.html">プライバシーポリシー</a>
-      <div class="footer-downloads">
-        <a class="footer-link" href="https://apps.apple.com/jp/app/id6833959425">iPhone・iPad版を無料で入手</a>
-        <a class="footer-link" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.priorityboard">Android版を無料で入手</a>
-      </div>
+      <a href="#top" aria-label="ペタTODO、ページの先頭"><svg class="up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
     </div>
     <p class="shell trademark-credit">Apple、Appleロゴ、iPhone、iPadは米国およびその他の国で登録されたApple Inc.の商標です。App StoreはApple Inc.のサービスマークです。</p>
   </footer>

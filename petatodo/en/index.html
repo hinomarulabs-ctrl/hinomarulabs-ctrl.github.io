@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fff9ed">
+  <meta name="theme-color" content="#fffcf6">
   <title>PetaTodo | Prioritize Tasks by Urgency and Importance</title>
   <meta name="description" content="PetaTodo is a task planner for iPhone, iPad, and Android. Place sticky notes by urgency and importance to get a ranked to-do list. Move a note to update the order.">
   <meta name="robots" content="max-image-preview:large">
@@ -22,13 +22,13 @@
   <meta property="og:title" content="PetaTodo | Sticky Note Task Planner">
   <meta property="og:description" content="PetaTodo is a task planner for iPhone, iPad, and Android. Place sticky notes by urgency and importance to get a ranked to-do list. Move a note to update the order.">
   <meta property="og:url" content="https://hinomaru-labs.com/petatodo/en/">
-  <meta property="og:image" content="https://hinomaru-labs.com/petatodo/en/assets/share.png">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="500">
+  <meta property="og:image" content="https://hinomaru-labs.com/petatodo/en/assets/share.png?v=bd369882c3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The PetaTodo sticky note board and ranked to-do list">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/icon.webp" type="image/webp">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../style.css?v=ff1d59f210">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -49,10 +49,10 @@
       "https://apps.apple.com/us/app/petatodo-sticky-note-planner/id6833959425",
       "https://play.google.com/store/apps/details?id=com.hinomarulabs.priorityboard"
     ],
-    "image": "https://hinomaru-labs.com/petatodo/en/assets/share.png",
+    "image": "https://hinomaru-labs.com/petatodo/en/assets/share.png?v=bd369882c3",
     "screenshot": [
-      "https://hinomaru-labs.com/petatodo/en/assets/board.webp",
-      "https://hinomaru-labs.com/petatodo/en/assets/todo-closeup.webp"
+      "https://hinomaru-labs.com/petatodo/en/assets/board.webp?v=63b8844395",
+      "https://hinomaru-labs.com/petatodo/en/assets/list.webp"
     ],
     "publisher": {
       "@type": "Organization",
@@ -75,43 +75,34 @@
     ]
   }
   </script>
+  <script src="../demo.js" defer></script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="shell header-row">
-      <a class="brand" href="#top" aria-label="PetaTodo, back to top">
+<body id="top">
+  <header class="shell topbar">
+    <a class="brand" href="#top" aria-label="PetaTodo, back to top">
         <img src="../assets/icon.webp" width="42" height="42" alt="">
         <span>PetaTodo</span>
       </a>
-      <nav aria-label="Site navigation">
-        <a class="nav-link" href="#how">How it works</a>
-      </nav>
-      <nav class="language-nav" aria-label="Choose language">
-        <a href="../" lang="ja" hreflang="ja">日本語</a>
+    <nav>
+      <a class="nav-link" href="#how">How it works</a>
+      <a class="nav-link" href="#faq">FAQ</a>
+      <details class="languages">
+        <summary aria-label="Choose language · English"><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM3 12h18M12 3C6.8 7 6.8 17 12 21M12 3c5.2 4 5.2 14 0 18"/></svg><span>English</span><svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div><a href="../" lang="ja" hreflang="ja">日本語</a>
         <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
         <a href="../zh-cn/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
-        <a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
-      </nav>
-      <details class="language-menu">
-        <summary aria-label="Choose language · English">
-          <span class="language-globe" aria-hidden="true"></span>
-          English
-        </summary>
-        <nav class="language-nav" aria-label="Choose language">
-          <a href="../" lang="ja" hreflang="ja">日本語</a>
-          <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
-          <a href="../zh-cn/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
-          <a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
-        </nav>
+        <a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div>
       </details>
-    </div>
+      <a class="download" href="#download"><svg class="down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></svg>Download</a>
+    </nav>
   </header>
-
-  <main id="top">
-    <section class="shell hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">So much to do.<br><span>Where to start?</span></h1>
-        <p class="hero-summary">Give urgent errands and important work their own sticky notes. Place them on the board by urgency and importance, and PetaTodo puts them in order automatically.</p>
+  <main>
+    <section class="shell intro" aria-labelledby="headline">
+      <div class="copy">
+        <h1 id="headline">Place a note.<br><mark>See</mark> what’s next.<svg class="rays" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 9 6 1m4 12 7-8m-2 15 8-3"/></svg></h1>
+        <p class="lead">Move urgent tasks right and important ones up.<br>Your to-do list sorts itself as you go.</p>
+      </div>
+      <div class="get">
         <div class="store-badges">
           <a class="store-badge" href="https://apps.apple.com/us/app/petatodo-sticky-note-planner/id6833959425">
             <img src="assets/app-store.svg" width="120" height="40" alt="Download on the App Store">
@@ -120,142 +111,116 @@
             <img src="assets/google-play.png" width="478" height="142" alt="Get it on Google Play">
           </a>
         </div>
-        <p class="store-note">Free to use. No account required.</p>
+        <p class="offer">Free · No sign-up<span>iPhone · iPad · Android</span></p>
       </div>
-      <figure class="board-preview">
-        <img src="assets/board.webp" width="720" height="1107" alt="Sticky notes on a board where urgency increases to the right and importance increases toward the top" fetchpriority="high">
-      </figure>
+      <div class="demo" role="group" aria-label="Drag a note, or select it and tap a new spot. You can also use the arrow keys.">
+        <p id="instructions" class="sr-only">Drag a note, or select it and tap a new spot. You can also use the arrow keys.</p>
+        <div class="axis-y"><b>Importance</b></div>
+        <div class="axis-x"><b>Urgency</b></div>
+        <div class="surface">
+          <button type="button" class="note paper c0" data-note="0" style="--x:0.84;--y:0.9;--angle:6deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">1</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M10 17 70 18M15 18l-1 39 51 1 1-40M9 57l61 1M41 58 29 73m12-15 10 15M78 14l4-9m1 15 10-6m-8 13 9 1"/><path d="M26 47v-7m14 7V34m13 13V27" stroke-width="6" stroke-linecap="square"/></svg><span class="task">Prep slides</span>
+          </button>
+          <button type="button" class="note paper c1" data-note="1" style="--x:0.14;--y:0.875;--angle:3deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">2</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M8 18q15-9 32 0 15-10 32-1l-1 43q-17-9-31 0-16-7-31 1L8 18Zm32 0v42M16 30q8-3 16 0m-15 11q7-3 14 0m17-11q7-4 15-2m-15 13q8-4 15-2M78 11l3-8m2 14 9-5m-7 13 8 1"/></svg><span class="task">Study English</span>
+          </button>
+          <button type="button" class="note paper c2" data-note="2" style="--x:0.86;--y:0.13;--angle:-4deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">3</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M9 20q31-2 62-1l1 40-62 1-1-40Zm4 3q19 15 27 19 16-11 27-21M77 13l4-9m2 15 9-5m-7 13 9 1"/></svg><span class="task">Reply to email</span>
+          </button>
+          <button type="button" class="note paper c3" data-note="3" style="--x:0.16;--y:0.09;--angle:5deg" aria-pressed="false" aria-describedby="instructions">
+            <span class="rank">4</span><svg class="sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" aria-hidden="true"><path d="M16 24l48 1 5 41-57-1 4-41ZM28 33C27-3 53-1 53 34M75 16l4-9m2 15 9-5m-7 13 9 1"/></svg><span class="task">Buy groceries</span>
+          </button>
+        </div>
+        <div class="hint" aria-hidden="true"><span>Drag a note</span><svg class="curve" viewBox="0 0 110 70" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" aria-hidden="true"><path d="M104 5Q89 50 6 55m19-15L5 55l22 10"/></svg></div>
+        <span class="place" hidden>Tap a new spot</span>
+        <svg class="hand" viewBox="0 -5 102 106" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.6" aria-hidden="true"><path d="M58 90q-13-1-19-11L12 50c-6-8 4-15 11-10l9 7L15 15c-5-10 9-16 14-7l13 23c-2-7 9-10 13-3 1-7 10-7 13-1 3-5 10-4 13 2l7 14c8 17 3 23 4 27l3 7q-10 11-31 18l-6-5Z" fill="#fff"/><path d="m41 29 5 10m8-13 5 9m8-9 5 7M48 10l2-10m10 14 9-10m4 16 12-5"/></svg>
+      </div>
+      <div class="order">
+        <h2><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="m6 11 5 5L22 4M16 3H6a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-7"/></svg>To-do list</h2>
+        <ol>
+          <li class="c0"><button type="button" data-task="0"><span class="num">1</span>Prep slides</button></li>
+          <li class="c1"><button type="button" data-task="1"><span class="num">2</span>Study English</button></li>
+          <li class="c2"><button type="button" data-task="2"><span class="num">3</span>Reply to email</button></li>
+          <li class="c3"><button type="button" data-task="3"><span class="num">4</span>Buy groceries</button></li>
+        </ol>
+        <button type="button" class="restart" title="Reset positions" aria-label="Reset positions"><svg class="reset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M20 4v6h-6M20 10a8.5 8.5 0 1 0-1.25 7.3"/></svg></button>
+        <output class="sr-only" aria-live="polite"></output>
+      </div>
     </section>
 
-    <section class="workflow" id="how" aria-labelledby="how-title">
-      <div class="shell workflow-inner">
-        <h2 id="how-title">Use sticky notes to decide what to do next</h2>
+    <section id="how" aria-labelledby="guide">
+      <div class="shell guide">
+        <h2 id="guide">How to use <mark>PetaTodo</mark></h2>
         <ol class="steps" role="list">
-          <li>
-            <div class="step-copy">
-              <span class="step-number" aria-hidden="true">1</span>
-              <div>
-                <h3>Write down what needs doing</h3>
-                <p>Give each task its own sticky note, like “Finish slides for tomorrow.”</p>
-              </div>
+          <li class="step">
+            <div>
+              <h3><span class="paper c0" aria-hidden="true">1</span>Write a note</h3>
+              <p>Tap an empty spot on the board. Type “Prep slides” and tap “Place here”.</p>
             </div>
-            <img class="step-preview" src="assets/step-write.webp" width="720" height="629" alt="Note editor with “Finish slides for tomorrow” in the title field" loading="lazy">
+            <div class="phone">
+              <img src="assets/write.webp" width="780" height="1648" loading="lazy" alt="A yellow note labeled Work with “Prep slides” entered.">
+              <svg class="loop" viewBox="0 0 139 96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" aria-hidden="true"><path d="M5 89C12 41 60 18 77 38 91 58 46 67 56 39 65 14 106 6 132 15m-18-12 18 12-18 10"/></svg>
+            </div>
           </li>
-          <li>
-            <div class="step-copy">
-              <span class="step-number" aria-hidden="true">2</span>
-              <div>
-                <h3>Move urgent tasks right and important tasks up</h3>
-                <p>Tomorrow’s slides might go in the upper right. An important project for next month can go in the upper left. Compare your notes as you place them.</p>
-              </div>
+          <li class="step">
+            <div>
+              <h3><span class="paper c1" aria-hidden="true">2</span>Move it into place</h3>
+              <p>Move urgent tasks right and important ones up. Drag “Prep slides” to the top right for tomorrow’s talk.</p>
             </div>
-            <img class="step-preview" src="assets/step-board.webp" width="720" height="629" alt="The board shows next month’s project at the upper left and tomorrow’s slides at the upper right" loading="lazy">
+            <div class="phone">
+              <img src="assets/board.webp?v=63b8844395" width="780" height="1648" loading="lazy" alt="Prep slides in the top right, Study English in the top left, Reply to email in the bottom right and Buy groceries in the bottom left.">
+              <svg class="loop" viewBox="0 0 139 96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" aria-hidden="true"><path d="M5 89C12 41 60 18 77 38 91 58 46 67 56 39 65 14 106 6 132 15m-18-12 18 12-18 10"/></svg>
+            </div>
           </li>
-          <li>
-            <div class="step-copy">
-              <span class="step-number" aria-hidden="true">3</span>
-              <div>
-                <h3>Start at the top of your list</h3>
-                <p>Open To-do to see tasks ranked by their position on the board. Mark them In progress or Done as you work through the list.</p>
-              </div>
+          <li class="step">
+            <div>
+              <h3><span class="paper c2" aria-hidden="true">3</span>Check your list</h3>
+              <p>Open “To-do” to see your tasks in priority order. “Prep slides” comes first.</p>
             </div>
-            <img class="step-preview" src="assets/todo-closeup.webp" width="660" height="577" alt="A ranked to-do list showing slides, project planning, paperwork, and tidying up" loading="lazy">
+            <div class="phone">
+              <img src="assets/list.webp" width="780" height="1648" loading="lazy" alt="“Prep slides” is first, followed by “Study English”, “Reply to email” and “Buy groceries”.">
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <section class="shell reprioritize" aria-labelledby="change-title">
+    <section class="shell questions" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title"><mark aria-hidden="true">?<i>?</i></mark>FAQ</h2>
       <div>
-        <h2 id="change-title">Move a sticky note to change your to-do order</h2>
-        <p>Say a presentation gets moved up to tomorrow. Drag the “Finish slides” note to the right on the board to reflect the tighter deadline. In the to-do list, it goes <strong>from second to first</strong>.</p>
-      </div>
-      <div class="rank-example">
-        <div>
-          <h3>Before the move</h3>
-          <figure>
-            <figcaption>Board</figcaption>
-            <img src="assets/priority-before-board.webp" width="780" height="544" alt="The green Finish slides note is at the upper left. The yellow Send quote note is on the right." loading="lazy">
-          </figure>
-          <figure>
-            <figcaption>To-do list</figcaption>
-            <img src="assets/priority-before-list.webp" width="780" height="370" alt="The to-do list shows Send quote first and Finish slides second." loading="lazy">
-          </figure>
-        </div>
-        <div>
-          <h3>After moving the note right</h3>
-          <figure>
-            <figcaption>Board</figcaption>
-            <img src="assets/priority-after-board.webp" width="780" height="544" alt="The green Finish slides note has moved straight to the right. The yellow Send quote note stays in place." loading="lazy">
-          </figure>
-          <figure>
-            <figcaption>To-do list</figcaption>
-            <img src="assets/priority-after-list.webp" width="780" height="370" alt="The to-do list now shows Finish slides first and Send quote second." loading="lazy">
-          </figure>
-        </div>
+          <details><summary>Is PetaTodo free?</summary><p>PetaTodo is free on iPhone, iPad, and Android. You can start without an account. The app may display ads.</p></details>
+          <details><summary>How does PetaTodo rank tasks?</summary><p>A note’s position gives it an urgency score and an importance score, each from 1 to 5. Higher totals come first. If there’s a tie, the more important task comes first, followed by the one created earlier if both importance scores match.</p></details>
+          <details><summary>What happens when I complete a task?</summary><p>Marking it Done clears it from the board and keeps it in the Done section of your to-do list. Switching it back to To do or In progress returns it to its previous spot.</p></details>
+          <details><summary>How do I organize a crowded board?</summary><p>Make the board bigger and keep the notes the same size. Use colors to tell them apart and labels to filter them. A note can also hold formatted text and multiple attachments.</p></details>
+          <details><summary>Can I share my board or to-do list?</summary><p>Save or share the board as PDF or PNG, or the to-do list as CSV, PDF, or PNG. You can also copy the to-do list as text, CSV, or an image.</p></details>
+          <details><summary>Where are my notes and attachments stored?</summary><p>PetaTodo stores your board, notes, and attachments on your device and never uploads this content to its servers.</p></details>
       </div>
     </section>
-
-    <section class="use-cases" aria-labelledby="uses-title">
-      <div class="shell use-cases-inner">
-        <h2 id="uses-title">For work, home, and study</h2>
-        <ul role="list">
-          <li>
-            <h3>Work</h3>
-            <p>Compare a presentation deadline with a project you want to get ahead on.</p>
-          </li>
-          <li>
-            <h3>Home</h3>
-            <p>See a form due today alongside the weekend grocery run.</p>
-          </li>
-          <li>
-            <h3>Study</h3>
-            <p>Plan tomorrow’s assignment and the exam prep you want to make time for.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="faq" aria-labelledby="faq-title">
-      <div class="shell faq-inner">
-        <h2 id="faq-title">Frequently asked questions</h2>
-        <div class="answers">
-          <details>
-            <summary>Is PetaTodo free?</summary>
-            <p>PetaTodo is free on iPhone, iPad, and Android. You can start without an account. The app may display ads.</p>
-          </details>
-          <details>
-            <summary>How does PetaTodo rank tasks?</summary>
-            <p>A note’s position gives it an urgency score and an importance score, each from 1 to 5. Higher totals come first. If there’s a tie, the more important task comes first, followed by the one created earlier if both importance scores match.</p>
-          </details>
-          <details>
-            <summary>What happens when I complete a task?</summary>
-            <p>Marking it Done clears it from the board and keeps it in the Done section of your to-do list. Switching it back to To do or In progress returns it to its previous spot.</p>
-          </details>
-          <details>
-            <summary>How do I organize a crowded board?</summary>
-            <p>Make the board bigger and keep the notes the same size. Use colors to tell them apart and labels to filter them. A note can also hold formatted text and multiple attachments.</p>
-          </details>
-          <details>
-            <summary>Can I share my board or to-do list?</summary>
-            <p>Save or share the board as PDF or PNG, or the to-do list as CSV, PDF, or PNG. You can also copy the to-do list as text, CSV, or an image.</p>
-          </details>
-          <details>
-            <summary>Where are my notes and attachments stored?</summary>
-            <p>PetaTodo stores your board, notes, and attachments on your device and never uploads this content to its servers.</p>
-          </details>
+    <section class="closing" id="download">
+      <div class="shell">
+        <span class="paper c0"><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 12q3 4 6 9Q14 10 22 3"/></svg></span>
+        <h2>What’s on your<br>first note?<svg class="rays" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 9 6 1m4 12 7-8m-2 15 8-3"/></svg></h2>
+        <div class="store-badges">
+          <a class="store-badge" href="https://apps.apple.com/us/app/petatodo-sticky-note-planner/id6833959425">
+            <img src="assets/app-store.svg" width="120" height="40" alt="Download on the App Store">
+          </a>
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.priorityboard&amp;hl=en">
+            <img src="assets/google-play.png" width="478" height="142" alt="Get it on Google Play">
+          </a>
         </div>
+        <span class="paper c2"><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" aria-hidden="true"><path d="M12 2Q10 6 5 22L23 9 1 8q11 7 17 14L12 2Z"/></svg></span>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="shell footer-row">
+  <footer>
+    <div class="shell foot">
+      <a class="brand" href="#top" aria-label="PetaTodo, back to top">
+        <img src="../assets/icon.webp" width="42" height="42" alt="">
+        <span>PetaTodo</span>
+      </a>
+      <small>© Hinomaru Labs</small>
       <a class="footer-link" href="https://hinomaru-labs.com/privacy.html">Privacy Policy</a>
-      <div class="footer-downloads">
-        <a class="footer-link" href="https://apps.apple.com/us/app/petatodo-sticky-note-planner/id6833959425">Get the free iPhone and iPad app</a>
-        <a class="footer-link" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.priorityboard&amp;hl=en">Get the free Android app</a>
-      </div>
+      <a href="#top" aria-label="PetaTodo, back to top"><svg class="up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
     </div>
     <p class="shell trademark-credit">Apple, the Apple logo, iPhone, and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
   </footer>
