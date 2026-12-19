@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 122" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#52d3c3"/><stop offset="1" stop-color="#d9faed"/></linearGradient>
+    <linearGradient id="plant" x2="0" y2="1"><stop stop-color="#e0f570"/><stop offset="1" stop-color="#449759"/></linearGradient>
+    <circle id="dot" r="4" fill="#56c8e4" stroke="#145864" stroke-width="2"/>
+  </defs>
+  <ellipse cx="87" cy="108" rx="77" ry="6" fill="#b6ded3"/>
+  <g stroke="#145452" stroke-width="2.3">
+    <rect x="10" y="20" width="122" height="78" rx="8" fill="#fffef2"/>
+    <path d="M21 39H122M21 56H122M21 73H122M33 29V88M61 29V88M89 29V88M117 29V88" stroke="#b7dbd2" stroke-width="1.2"/>
+    <path d="M21 78 52 55 79 64 111 37V88H21Z" fill="url(#blue)" stroke="none"/>
+    <path d="M21 78 52 55 79 64 111 37" stroke="#117989" stroke-width="3"/>
+    <use href="#dot" x="21" y="78"/><use href="#dot" x="52" y="55"/><use href="#dot" x="79" y="64"/><use href="#dot" x="111" y="37"/>
+    <path d="m139 16 4-9m3 17 11-4" stroke="#008a77" stroke-width="3"/>
+    <path d="M131 101Q107 63 104 62Q126 63 131 101Q116 54 137 35Q141 57 131 101Q141 53 162 53Q152 79 131 101Z" stroke="#2c7552" stroke-width="1.8" fill="url(#plant)"/>
+    <path d="M132 103Q101 107 93 86Q116 82 132 103Q143 77 164 77Q165 100 132 103Z" fill="#70ba61" stroke="#307555" stroke-width="1.8"/>
+    <path d="M105 109Q108 97 122 101Q135 85 145 100Q157 95 162 109Z" fill="#84a785"/>
+    <path d="M129 101Q136 95 141 102" stroke="#cce1a8"/>
+  </g>
+</svg>

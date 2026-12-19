@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 122" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs><linearGradient id="p" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff7d9"/></linearGradient>
+    <linearGradient id="b"><stop stop-color="#77c4cc"/><stop offset=".4" stop-color="#c3eff1"/><stop offset="1" stop-color="#54a5b1"/></linearGradient>
+    <rect id="d" width="15" height="13" rx="2.5" fill="#cbece2"/>
+    <path id="tick" d="m0 3 5 5 9-10" stroke="#00876b" stroke-width="3.4"/>
+  </defs>
+  <ellipse cx="91" cy="110" rx="76" ry="5" fill="#b6dfd5"/>
+  <g stroke="#125055" stroke-width="2.1">
+    <path d="M40 21H138L150 99H119Z" fill="#e7bc65"/>
+    <path d="M19 101H121L137 24H36Z" fill="#ddd9ad"/>
+    <path d="M16 97H118L135 24Q136 19 130 19H39Q33 19 32 25Z" fill="url(#p)"/>
+    <path d="M30 33H132L135 23Q135 19 129 19H37Q33 19 32 24Z" fill="#67d4ae"/>
+    <path d="M46 24 48 12M70 24 72 12M94 24 96 12M118 24 120 12" stroke-width="5"/>
+    <g transform="matrix(1 0 -.21 1 40 40)" stroke="none">
+      <use href="#d"/><use href="#d" x="22"/><use href="#d" x="44"/><use href="#d" x="66"/>
+      <use href="#d" y="18"/><use href="#d" x="22" y="18"/><use href="#d" x="44" y="18"/><use href="#d" x="66" y="18"/>
+      <use href="#d" y="36"/><use href="#d" x="22" y="36"/><use href="#d" x="44" y="36"/>
+      <use href="#tick" x="1" y="2"/><use href="#tick" x="23" y="20"/><use href="#tick" x="45" y="2"/><use href="#tick" x="1" y="38"/>
+    </g>
+    <path d="m99 76 6 29q17 9 36 0l7-29" fill="url(#b)"/>
+    <ellipse cx="123.5" cy="76" rx="24" ry="7" fill="#d8f7ff"/>
+    <ellipse cx="123.5" cy="77" rx="20" ry="4" fill="#33b8da" stroke="none"/>
+    <path d="M102 82Q116 110 147 83M111 87 114 101" stroke-width="1.7"/>
+    <path d="M155 42Q138 61 155 64Q171 61 155 42Z" fill="#4cd0dd"/>
+  </g>
+</svg>
