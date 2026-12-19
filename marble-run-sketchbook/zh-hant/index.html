@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f0df">
-  <title>Marble Run Sketchbook | 用指尖畫出 3D 彈珠軌道</title>
-  <meta name="description" content="用手指畫一條線，放開後就會變成有機關的 3D 彈珠軌道。在玩具工坊推倒骨牌，再到水族館搭乘鬼蝠魟渡船。Android 版可免費下載。">
+  <meta name="theme-color" content="#c7edff">
+  <title>Marble Run Sketchbook｜動手畫出專屬的3D彈珠軌道</title>
+  <meta name="description" content="用手指畫出路線，軌道和機關就會沿著線條排好。跟著彈珠暢遊5個舞台，玩遍70多種機關。Marble Run Sketchbook Android 版可免費下載。">
+  <meta name="robots" content="max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://hinomaru-labs.com/marble-run-sketchbook/zh-hant/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/marble-run-sketchbook/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/marble-run-sketchbook/en/">
@@ -16,58 +17,122 @@
   <link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/marble-run-sketchbook/pt-br/">
   <link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/marble-run-sketchbook/hi/">
   <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/marble-run-sketchbook/en/">
-  <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_TW">
-  <meta property="og:title" content="Marble Run Sketchbook | 用指尖畫出 3D 彈珠軌道">
-  <meta property="og:description" content="用手指畫一條線，放開後就會變成有機關的 3D 彈珠軌道。在玩具工坊推倒骨牌，再到水族館搭乘鬼蝠魟渡船。Android 版可免費下載。">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://hinomaru-labs.com/marble-run-sketchbook/zh-hant/">
-  <meta property="og:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/zh-hant/share.jpg">
-  <meta property="og:image:alt" content="帶著條紋的彈珠沿玩具工坊的木製軌道滾動">
+  <meta property="og:site_name" content="Hinomaru Labs">
+  <meta property="og:title" content="畫出軌道，展開冒險！ | Marble Run Sketchbook">
+  <meta property="og:description" content="用手指畫出路線，軌道和機關就會沿著線條排好。跟著彈珠暢遊5個舞台，玩遍70多種機關。Marble Run Sketchbook Android 版可免費下載。">
+  <meta property="og:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-zh-hant.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="紅色彈珠在連接空中小島的木製軌道上滾動">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-zh-hant.jpg">
   <link rel="icon" href="../assets/app-icon.png" type="image/png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="../assets/adventure/notosanstc.woff2" as="font" crossorigin type="font/woff2">
+  <link rel="stylesheet" href="../adventure.css">
+  <link rel="stylesheet" href="../adventure-intl.css">
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "url": "https://hinomaru-labs.com/marble-run-sketchbook/zh-hant/",
-  "name": "Marble Run Sketchbook | 用指尖畫出 3D 彈珠軌道",
-  "inLanguage": "zh-Hant",
-  "mainEntity": {
-    "@type": "MobileApplication",
-    "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android",
-    "name": "Marble Run Sketchbook",
-    "applicationCategory": "GameApplication",
-    "operatingSystem": "Android 8.0+",
-    "description": "用手指畫一條線，放開後就會變成有機關的 3D 彈珠軌道。在玩具工坊推倒骨牌，再到水族館搭乘鬼蝠魟渡船。Android 版可免費下載。",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Hinomaru Labs",
-      "url": "https://hinomaru-labs.com/en/"
-    },
-    "image": "https://hinomaru-labs.com/marble-run-sketchbook/assets/app-icon.png",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=zh_TW",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "TWD",
-      "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=zh_TW"
-    }
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://hinomaru-labs.com/#publisher",
+        "name": "Hinomaru Labs",
+        "url": "https://hinomaru-labs.com/"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://hinomaru-labs.com/marble-run-sketchbook/zh-hant/#page",
+        "url": "https://hinomaru-labs.com/marble-run-sketchbook/zh-hant/",
+        "name": "Marble Run Sketchbook｜動手畫出專屬的3D彈珠軌道",
+        "inLanguage": "zh-Hant",
+        "description": "用手指畫出路線，軌道和機關就會沿著線條排好。跟著彈珠暢遊5個舞台，玩遍70多種機關。Marble Run Sketchbook Android 版可免費下載。",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-zh-hant.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "mainEntity": {
+          "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android"
+        },
+        "publisher": {
+          "@id": "https://hinomaru-labs.com/#publisher"
+        }
+      },
+      {
+        "@type": [
+          "MobileApplication",
+          "VideoGame"
+        ],
+        "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android",
+        "name": "Marble Run Sketchbook",
+        "url": "https://hinomaru-labs.com/marble-run-sketchbook/zh-hant/",
+        "description": "用手指畫出路線，軌道和機關就會沿著線條排好。跟著彈珠暢遊5個舞台，玩遍70多種機關。Marble Run Sketchbook Android 版可免費下載。",
+        "image": "https://hinomaru-labs.com/marble-run-sketchbook/assets/app-icon.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Android",
+        "gamePlatform": "Android",
+        "inLanguage": [
+          "ja",
+          "en",
+          "zh-Hans",
+          "zh-Hant",
+          "ko",
+          "id",
+          "pt-BR",
+          "hi"
+        ],
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=zh_TW",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TWD",
+          "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=zh_TW"
+        },
+        "publisher": {
+          "@id": "https://hinomaru-labs.com/#publisher"
+        },
+        "screenshot": [
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/workshop.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/aquarium.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/sky.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/harbor.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/dragon.webp"
+        ],
+        "featureList": [
+          "用手指畫軌道",
+          "更換軌道上的機關",
+          "在裝置上儲存軌道",
+          "切換跟隨與俯瞰視角",
+          "玩具工坊",
+          "水族館",
+          "雲上遊樂園",
+          "機關港的燈塔",
+          "瞌睡龍山谷"
+        ]
+      }
+    ]
   }
-}
   </script>
-  <script src="../stage.js" defer></script>
+  <script src="../adventure.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳至主要內容</a>
-  <header class="masthead">
-    <a class="brand" href="#top" aria-label="Marble Run Sketchbook 首頁">
-      <img src="../assets/app-icon.png" width="44" height="44" alt=""><span>Marble Run <i>Sketchbook</i></span>
-    </a>
-    <nav aria-label="頁面導覽"><a href="#draw">玩法</a><a href="#worlds">場景</a>
-        <details class="languages">
-          <summary aria-label="語言 · 繁體中文"><span lang="zh-Hant" translate="no">繁體中文</span></summary>
-          <ul>
+  <header>
+    <a class="brand" href="#top"><img src="../assets/app-icon.png" width="54" height="54" alt=""><span lang="en">Marble Run Sketchbook</span></a>
+    <nav aria-label="主選單">
+      <div class="links" id="links">
+        <a href="#draw">遊戲玩法</a>
+        <a href="#worlds">5個舞台</a>
+        <a href="#tips">常見問題</a>
+      </div>
+      <details class="languages">
+        <summary aria-label="選擇語言 · 繁體中文"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>繁體中文</span></summary>
+        <ul>
               <li><a lang="ja" hreflang="ja" href="../">日本語</a></li>
               <li><a lang="en" hreflang="en" href="../en/">English</a></li>
               <li><a lang="zh-Hans" hreflang="zh-Hans" href="../zh-hans/">简体中文</a></li>
@@ -77,114 +142,144 @@
               <li><a lang="pt-BR" hreflang="pt-BR" href="../pt-br/">Português (Brasil)</a></li>
               <li><a lang="hi" hreflang="hi" href="../hi/">हिन्दी</a></li>
           </ul>
-        </details>
+      </details>
+      <button id="toggle" aria-label="選單" aria-controls="links" aria-expanded="false" hidden><span></span></button>
     </nav>
   </header>
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="headline">
+      <picture>
+        <source media="(max-width: 700px)" srcset="../assets/adventure/skyline-small.webp">
+        <img src="../assets/adventure/skyline.webp" alt="" width="1862" height="845" fetchpriority="high">
+      </picture>
       <div class="intro">
-        <p class="genre">用手指搭出 3D 彈珠軌道</p>
-        <h1 id="hero-title"><span>畫一條軌道，</span><span>跟著<em>彈珠</em>出發。</span></h1>
-      </div>
-      <div class="exhibit">
-        <figure class="viewfinder">
-          <div class="lens" id="game-view">
-            <div class="film" id="view-workshop">
-              <video controls muted playsinline preload="none" width="960" height="576" poster="../assets/workshop-ride.webp" aria-label="玩具工坊遊玩實錄，無聲" aria-describedby="workshop-story" src="../assets/zh-hant/workshop-run.mp4"></video>
-              <button class="watch" type="button" hidden><span class="triangle" aria-hidden="true"></span>播放影片 <small>11 秒</small></button>
-              <span class="visually-hidden" id="workshop-story">手指畫出 S 形，放開後軌道出現。點選「開始滾動」，骨牌依序倒下，吊橋落下，彈珠滾過橋面。</span>
-            </div>
-            <div class="film" id="view-aquarium" hidden>
-              <video controls muted playsinline preload="none" width="960" height="576" poster="../assets/aquarium-ride.webp" aria-label="水族館遊玩實錄，無聲" aria-describedby="aquarium-story" src="../assets/zh-hant/aquarium-run.mp4"></video>
-              <button class="watch" type="button" hidden><span class="triangle" aria-hidden="true"></span>播放影片 <small>12 秒</small></button>
-              <span class="visually-hidden" id="aquarium-story">在水缸裡畫一道弧線，兩段軌道之間出現一隻鬼蝠魟。點選「開始滾動」，牠會載著彈珠游向下一段軌道。</span>
-            </div>
-          </div>
-          <figcaption class="caption">
-            <div id="stage-story" aria-live="polite">
-              <span id="intro-workshop" class="film-detail"><img src="../assets/drawbridge.webp" width="222" height="162" alt="">骨牌吊橋</span>
-              <span id="intro-aquarium" class="film-detail" hidden><img src="../assets/manta-ferry.webp" width="400" height="292" alt="">鬼蝠魟渡船</span>
-            </div>
-            <div class="switch" role="group" aria-label="選擇想看的場景" hidden>
-              <button type="button" aria-controls="game-view stage-story" aria-pressed="true" data-view="workshop">玩具工坊</button>
-              <button type="button" aria-controls="game-view stage-story" aria-pressed="false" data-view="aquarium">水族館</button>
-            </div>
-          </figcaption>
-        </figure>
-      </div>
-      <div class="get-app">
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=zh_TW"><img src="../assets/zh-hant/google-play.png" alt="在 Google Play 下載" width="194" height="75"></a>
-        <span>Android 版免費</span>
-      </div>
-    </section>
-    <section class="draw-section" id="draw" aria-labelledby="draw-title">
-      <div class="wrap">
-        <div class="section-intro">
-          <h2 id="draw-title">手一放，機關就排好了。</h2>
-        </div>
-        <div class="comparison">
-          <figure class="stroke"><img src="../assets/draw-line.webp" width="960" height="434" loading="lazy" alt="手指在木製工作檯上畫出的黃色 S 形線條"><figcaption>用指尖畫一筆。</figcaption></figure>
-          <figure class="built">
-            <div class="course-photo">
-              <img src="../assets/draw-course.webp" width="960" height="434" loading="lazy" alt="同一條 S 形彎道上出現了骨牌吊橋和帶有星星圖案的彈跳鼓">
-              <span class="part-label bridge-label" aria-hidden="true">骨牌吊橋</span>
-              <span class="part-label drum-label" aria-hidden="true">彈跳鼓</span>
-            </div>
-            <figcaption>準備好了，就點「開始滾動」。</figcaption>
-          </figure>
+        <h1 id="headline"><span>畫出軌道，</span><br><em>展開冒險！<svg preserveAspectRatio="none" viewBox="0 0 284 38" aria-hidden="true"><path d="M5 29Q60 6 92 11Q101 12 83 29Q155 2 176 12Q179 14 163 28Q230 6 277 12"/></svg></em></h1>
+        <p>手指一放，機關排排站。<br>跟著彈珠暢遊5個舞台。</p>
+        <div class="actions"><a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=zh_TW"><img src="../assets/zh-hant/google-play.png" alt="在 Google Play 下載" width="194" height="75"></a>
+          <a href="#worlds" class="watch"><span aria-hidden="true"></span>看玩法</a>
         </div>
       </div>
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
     </section>
-    <section class="worlds" id="worlds" aria-labelledby="worlds-title">
-      <h2 id="worlds-title" class="visually-hidden">兩個場景</h2>
-      <div class="world-grid">
-        <article class="workshop">
-          <div class="spread wrap">
-            <h3>玩具工坊</h3>
-            <figure class="scene"><img src="../assets/workshop-curve.webp" width="1000" height="492" alt="帶著條紋的彈珠沿著藍綠色螺旋碗的邊緣打轉" loading="lazy"><figcaption><span>螺旋碗</span><span class="playing-caption">骨牌吊橋</span></figcaption></figure>
-            <div class="stage-notes">
-              <p>最後一塊骨牌倒下，吊橋跟著落下。</p>
-              <a href="../assets/zh-hant/workshop-run.mp4" class="scene-link" data-film="workshop">看骨牌吊橋怎麼動</a>
-              <figure class="specimen"><img src="../assets/bucket.webp" width="222" height="162" loading="lazy" alt=""><figcaption>吊桶升降機</figcaption></figure>
-            </div>
+    <section class="worlds" id="worlds" aria-labelledby="world-title">
+      <h2 class="section-title" id="world-title">想去哪裡冒險？</h2>
+      <nav class="choices" aria-label="各舞台的遊戲影片">
+        <a href="#workshop" aria-controls="workshop" aria-label="玩具工坊"><i aria-hidden="true"></i><span>玩具工坊</span></a>
+        <a href="#aquarium" aria-controls="aquarium" aria-label="水族館"><i aria-hidden="true"></i><span>水族館</span></a>
+        <a href="#sky" aria-controls="sky" aria-label="雲上遊樂園"><i aria-hidden="true"></i><span>雲上遊樂園</span></a>
+        <a href="#harbor" aria-controls="harbor" aria-label="機關港的燈塔"><i aria-hidden="true"></i><span>機關港的燈塔</span></a>
+        <a href="#dragon" aria-controls="dragon" aria-label="瞌睡龍山谷"><i aria-hidden="true"></i><span>瞌睡龍山谷</span></a>
+      </nav>
+      <div class="theater">
+        <article id="workshop" aria-labelledby="workshop-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/workshop.webp" src="../assets/adventure/workshop.mp4" aria-label="遊戲實錄（無聲） · 玩具工坊" aria-describedby="workshop-story"></video>
+          <div class="scene">
+            <h3 id="workshop-title"><span>玩具工坊</span></h3>
+            <p>最後一張骨牌倒下，吊橋就放下來了！</p>
+            <span class="sr-only" id="workshop-story">畫好的線變成軌道。彈珠滾過吊橋，搭上小車，再從鼓面上彈起來。</span>
+            <ul aria-label="精選機關 · 玩具工坊">
+              <li><img width="200" height="146" src="../assets/adventure/parts/drawbridge.webp" alt="" loading="lazy"><span>骨牌吊橋</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/cart.webp" alt="" loading="lazy"><span>發條小車</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/drum.webp" alt="" loading="lazy"><span>彈跳鼓</span></li>
+            </ul>
           </div>
         </article>
-        <article class="aquarium">
-          <div class="spread wrap">
-            <h3>水族館</h3>
-            <figure class="scene"><img src="../assets/aquarium-manta.webp" width="1000" height="496" alt="鬼蝠魟載著藍色彈珠，游向水缸另一側的軌道" loading="lazy"></figure>
-            <div class="stage-notes">
-              <p>軌道到了盡頭，就搭上鬼蝠魟的背。</p>
-              <a href="../assets/zh-hant/aquarium-run.mp4" class="scene-link" data-film="aquarium">看鬼蝠魟渡船怎麼游</a>
-              <figure class="specimen"><img src="../assets/bubble-wheel.webp" width="400" height="292" loading="lazy" alt=""><figcaption>氣泡水車</figcaption></figure>
-            </div>
+        <article id="aquarium" aria-labelledby="aquarium-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/aquarium.webp" src="../assets/adventure/aquarium.mp4" aria-label="遊戲實錄（無聲） · 水族館" aria-describedby="aquarium-story"></video>
+          <div class="scene">
+            <h3 id="aquarium-title"><span>水族館</span></h3>
+            <p>穿過透明隧道，跟魚群一起前進。</p>
+            <span class="sr-only" id="aquarium-story">氣泡帶動水車，藍色彈珠沿著透明隧道跟魚群一起前進。</span>
+            <ul aria-label="精選機關 · 水族館">
+              <li><img width="200" height="146" src="../assets/adventure/parts/tunnel.webp" alt="" loading="lazy"><span>水底隧道</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/manta-ferry.webp" alt="" loading="lazy"><span>鬼蝠魟渡船</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/jellyBounce.webp" alt="" loading="lazy"><span>水母彈跳</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="sky" aria-labelledby="sky-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/sky.webp" src="../assets/adventure/sky.mp4" aria-label="遊戲實錄（無聲） · 雲上遊樂園" aria-describedby="sky-story"></video>
+          <div class="scene">
+            <h3 id="sky-title"><span>雲上遊樂園</span></h3>
+            <p>飛上雲端，撐開降落傘慢慢飄下來。</p>
+            <span class="sr-only" id="sky-story">彈珠搭著風箏飛越山谷，再撐開降落傘落地。</span>
+            <ul aria-label="精選機關 · 雲上遊樂園">
+              <li><img width="200" height="146" src="../assets/adventure/parts/skyKite.webp" alt="" loading="lazy"><span>風箏渡運</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/skyChute.webp" alt="" loading="lazy"><span>降落傘</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/skySpiral.webp" alt="" loading="lazy"><span>彩虹螺旋</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="harbor" aria-labelledby="harbor-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/harbor.webp" src="../assets/adventure/harbor.mp4" aria-label="遊戲實錄（無聲） · 機關港的燈塔" aria-describedby="harbor-story"></video>
+          <div class="scene">
+            <h3 id="harbor-title"><span>機關港的燈塔</span></h3>
+            <p>小船先出發了，彈珠跳得上去嗎？</p>
+            <span class="sr-only" id="harbor-story">彈珠滾過浮橋，跳上已經離開碼頭的小船。</span>
+            <ul aria-label="精選機關 · 機關港的燈塔">
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborPier.webp" alt="" loading="lazy"><span>水閘浮橋</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborBoat.webp" alt="" loading="lazy"><span>先行的小船</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborDock.webp" alt="" loading="lazy"><span>排水船塢</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="dragon" aria-labelledby="dragon-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/dragon.webp" src="../assets/adventure/dragon.mp4" aria-label="遊戲實錄（無聲） · 瞌睡龍山谷" aria-describedby="dragon-story"></video>
+          <div class="scene">
+            <h3 id="dragon-title"><span>瞌睡龍山谷</span></h3>
+            <p>小松鼠把彈珠當成橡實抱走了！</p>
+            <span class="sr-only" id="dragon-story">小松鼠從龍背上抱走彈珠，一旁的青蛙又把彈珠吞了下去。</span>
+            <ul aria-label="精選機關 · 瞌睡龍山谷">
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonSeeds.webp" alt="" loading="lazy"><span>松鼠認錯了</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonHatch.webp" alt="" loading="lazy"><span>青蛙與神奇的蛋</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonPeel.webp" alt="" loading="lazy"><span>崩塌的鱗片橋</span></li>
+            </ul>
           </div>
         </article>
       </div>
     </section>
-    <section class="tips wrap" id="tips" aria-labelledby="tips-title">
-      <h2 id="tips-title">遊玩小提示</h2>
-      <div>
+    <section id="draw" aria-labelledby="how-title">
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+      <h2 class="section-title" id="how-title">遊戲玩法</h2>
+      <ol>
+        <li><span aria-hidden="true">1</span>畫出路線<img src="../assets/adventure/draw.webp" width="760" height="428" loading="lazy" alt="手指在工作檯上畫出一道弧線"></li>
+        <li><span aria-hidden="true">2</span>放開手指<img src="../assets/adventure/built.webp" width="760" height="428" loading="lazy" alt="骨牌吊橋和發條小車沿著弧線出現"></li>
+        <li><span aria-hidden="true">3</span>點「開始滾動」<img src="../assets/adventure/roll.webp" width="760" height="428" loading="lazy" alt="跟在彈珠後面看它滾過吊橋"></li>
+      </ol>
+      <p class="hint">一共有70多種機關。輕點軌道，就能換上喜歡的機關。</p>
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+    </section>
+    <section id="tips" aria-labelledby="faq-title">
+      <h2 class="section-title" id="faq-title">常見問題</h2>
+      <div class="answers">
         <details>
-          <summary>修改軌道</summary>
-          <p>從終點接著畫就能延長軌道。輕點軌道，可以換上適合該處的機關。</p>
+          <summary>Marble Run Sketchbook 是什麼遊戲？</summary>
+          <p>這是一款可以自己設計軌道的3D彈珠遊戲。5個舞台共有70多種機關，畫出來的路線長度和彎度都會影響出現的機關。</p>
         </details>
         <details>
-          <summary>邊滾邊看風景</summary>
-          <p>在「從彈珠後面看」視角拖曳畫面就能環顧四周。切換到「從上方看」可看見整條軌道。</p>
+          <summary>可以自己選機關嗎？</summary>
+          <p>可以。輕點一段軌道，就會看到適合放在這裡的機關。選好後點「開始滾動」，看看彈珠怎麼跑。</p>
         </details>
         <details>
-          <summary>儲存軌道</summary>
-          <p>選擇「儲存目前的軌道」即可儲存在這部裝置。回到同一場景，開啟「已儲存的軌道」就能再玩一次。</p>
+          <summary>看得到整條軌道嗎？</summary>
+          <p>滾動時切換到「從上方看」，就能一眼看清整條軌道。選擇「從彈珠後面看」時，拖曳畫面還能欣賞兩旁的風景。</p>
+        </details>
+        <details>
+          <summary>畫好的軌道可以儲存嗎？</summary>
+          <p>點選「儲存目前的軌道」就能存到裝置上。回到同一個舞台，打開「已儲存的軌道」就能再玩，也可以從終點接著畫。</p>
+        </details>
+        <details>
+          <summary>在哪裡下載？</summary>
+          <p>到 <a href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=zh_TW">Google Play</a> 即可免費下載 Android 版。遊戲支援繁體中文等8種語言。</p>
         </details>
       </div>
     </section>
-    <section class="closing wrap" id="android" aria-labelledby="end-title">
-      <img class="end-icon" src="../assets/app-icon.png" width="76" height="76" alt="" loading="lazy">
-      <h2 id="end-title" lang="en">Marble Run <i>Sketchbook</i></h2>
-      <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=zh_TW"><img src="../assets/zh-hant/google-play.png" alt="在 Google Play 下載" width="194" height="75" loading="lazy"></a>
+    <section id="android" aria-label="下載遊戲">
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+      <h2><img src="../assets/app-icon.png" width="86" height="86" alt="" loading="lazy"><span lang="en">Marble Run<br>Sketchbook</span></h2>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=zh_TW"><img src="../assets/zh-hant/google-play.png" alt="在 Google Play 下載" width="194" height="75"></a>
     </section>
   </main>
-  <footer><div class="wrap"><a href="https://hinomaru-labs.com/en/">開發者 Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html">隱私權政策</a></div></footer>
+  <footer><a href="https://hinomaru-labs.com/en/">開發者 Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html">隱私權政策</a></footer>
 </body>
 </html>

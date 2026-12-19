@@ -1,0 +1,80 @@
+/* Subsets only load for the current writing system. */
+@font-face{font-family:Round;src:url(assets/adventure/baloo2.woff2) format('woff2');font-weight:400 800;font-display:swap}
+@font-face{font-family:SC;src:url(assets/adventure/notosanssc.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:TC;src:url(assets/adventure/notosanstc.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Han;src:url(assets/adventure/blackhansans.woff2) format('woff2');font-display:swap}
+
+:root{
+  --pop:Round,system-ui,sans-serif;
+  --heavy:800;
+  --headline:6.7vw;
+  --leading:1.06;
+  --tracking:-.035em;
+  font-weight:700;
+}
+:root:lang(en){--headline:5.7vw}
+:root:lang(zh-Hans){--pop:SC,system-ui,sans-serif}
+:root:lang(zh-Hant){--pop:TC,system-ui,sans-serif}
+:root:lang(zh){--heavy:900;--headline:5.82vw;--leading:1.27}
+:root:lang(ko){
+  --pop:Han,system-ui,sans-serif;
+  --heavy:400;
+  --headline:5.7vw;
+  --leading:1.26;
+  font-weight:400;
+  word-break:keep-all;
+}
+:root:lang(hi){--headline:5.85vw;--leading:1.23;--tracking:0em}
+h1,h2,h3{font-weight:var(--heavy)}
+h1{
+  font-size:var(--headline);
+  line-height:var(--leading);
+  letter-spacing:var(--tracking);
+  -webkit-text-stroke:0;
+}
+h1 em{font-size:1.07em;line-height:inherit}
+h1 em svg{width:102%;height:.26em;left:-1%;bottom:-.15em}
+h1 span:after{right:-.56em;top:-.28em}
+h1:lang(ko) span:after{right:-.71em}
+.intro p{font-size:min(1.68vw,28px);letter-spacing:0;line-height:1.38;margin:1.65em 0 1em .1em}
+.actions{font-size:min(1.52vw,25px);gap:.7em}
+.section-title,.scene h3,#dragon h3{letter-spacing:var(--tracking)}
+.section-title{max-width:calc(100% - 3.2em);line-height:1.24;text-wrap:balance}
+.section-title:before,.section-title:after{top:calc(50% - .58em)}
+.choices a{display:flex;flex-direction:column}
+.choices a[aria-current]:after{top:.45em}
+.choices i{width:100%}
+.choices span{
+  flex:1;
+  display:grid;
+  place-content:center;
+  padding:.35em .3em;
+  text-wrap:balance;
+  line-height:1.22;
+  letter-spacing:0;
+}
+.scene h3 span{display:inline-block;max-width:94%;line-height:1.14;text-wrap:balance}
+.scene h3 span:before{bottom:-.2em}
+.scene p{text-wrap:pretty;line-height:1.48}
+.scene li{letter-spacing:0;line-height:1.3;overflow-wrap:anywhere}
+.scene li span{max-width:100%}
+#draw li{line-height:1.25}
+.hint{width:min(91%,960px)}
+.hint:lang(zh){word-break:normal}
+@media(min-width:701px) and (max-width:980px){
+  header nav,.links{gap:1.7vw}
+  .languages summary span{display:none}
+}
+@media(max-width:700px){
+  h1{font-size:min(calc(var(--headline) * 2.23),76px);margin:0}
+  h1 span:after{right:-.5em;top:-.24em}
+  .intro p{font-size:clamp(15px,4.38vw,21px);margin:1.4em 0 .72em}
+  .actions{font-size:clamp(14px,4.2vw,20px)}
+  .choices a{font-size:clamp(11px,3.24vw,16px)}
+  .choices span{padding:.4em .24em;min-height:3.1em}
+  .scene h3 span{max-width:89%}
+  .scene p{font-size:clamp(15px,4vw,19px);text-wrap:balance}
+  .scene li{font-size:clamp(11px,3.15vw,15px)}
+  #draw li{font-size:clamp(17px,5vw,21px)}
+  .answers{font-size:clamp(15px,4vw,18px)}
+}

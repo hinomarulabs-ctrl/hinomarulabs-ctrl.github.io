@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f0df">
-  <title>Marble Run Sketchbook | Draw your own 3D marble run</title>
-  <meta name="description" content="Draw a line and watch it turn into a 3D marble run. Tip the dominoes in the toy workshop or ride a manta ray through the aquarium. Free on Android.">
+  <meta name="theme-color" content="#c7edff">
+  <title>Marble Run Sketchbook | Draw and ride your own 3D marble run</title>
+  <meta name="description" content="Draw a path with your finger, then ride behind your marble. Build 3D marble runs with over 70 contraptions across 5 worlds. Free on Android.">
+  <meta name="robots" content="max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://hinomaru-labs.com/marble-run-sketchbook/en/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/marble-run-sketchbook/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/marble-run-sketchbook/en/">
@@ -16,65 +17,122 @@
   <link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/marble-run-sketchbook/pt-br/">
   <link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/marble-run-sketchbook/hi/">
   <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/marble-run-sketchbook/en/">
-  <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="Marble Run Sketchbook | Build a 3D marble run">
-  <meta property="og:description" content="Draw tracks with your finger, then roll a marble along the route you built. Play in a toy workshop or an aquarium.">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://hinomaru-labs.com/marble-run-sketchbook/en/">
-  <meta property="og:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/en/share.jpg">
-  <meta property="og:image:alt" content="A striped marble rolling along a wooden track in the toy workshop">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="500">
+  <meta property="og:site_name" content="Hinomaru Labs">
+  <meta property="og:title" content="Draw a track. Ride it! | Marble Run Sketchbook">
+  <meta property="og:description" content="Draw a path with your finger, then ride behind your marble. Build 3D marble runs with over 70 contraptions across 5 worlds. Free on Android.">
+  <meta property="og:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A red marble on a wooden track between floating islands">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Marble Run Sketchbook | Build a 3D marble run">
-  <meta name="twitter:description" content="Draw tracks with your finger, then roll a marble along the route you built. Play in a toy workshop or an aquarium.">
-  <meta name="twitter:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/en/share.jpg">
-  <meta name="twitter:image:alt" content="A striped marble rolling along a wooden track in the toy workshop">
+  <meta name="twitter:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-en.jpg">
   <link rel="icon" href="../assets/app-icon.png" type="image/png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="../assets/adventure/baloo2.woff2" as="font" crossorigin type="font/woff2">
+  <link rel="stylesheet" href="../adventure.css">
+  <link rel="stylesheet" href="../adventure-intl.css">
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "url": "https://hinomaru-labs.com/marble-run-sketchbook/en/",
-  "name": "Marble Run Sketchbook | Draw your own 3D marble run",
-  "inLanguage": "en",
-  "mainEntity": {
-    "@type": "MobileApplication",
-    "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android",
-    "name": "Marble Run Sketchbook",
-    "applicationCategory": "GameApplication",
-    "operatingSystem": "Android 8.0+",
-    "description": "Draw a line and watch it turn into a 3D marble run. Tip the dominoes in the toy workshop or ride a manta ray through the aquarium. Free on Android.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Hinomaru Labs",
-      "url": "https://hinomaru-labs.com/en/"
-    },
-    "image": "https://hinomaru-labs.com/marble-run-sketchbook/assets/app-icon.png",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=en",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD",
-      "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=en"
-    }
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://hinomaru-labs.com/#publisher",
+        "name": "Hinomaru Labs",
+        "url": "https://hinomaru-labs.com/"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://hinomaru-labs.com/marble-run-sketchbook/en/#page",
+        "url": "https://hinomaru-labs.com/marble-run-sketchbook/en/",
+        "name": "Marble Run Sketchbook | Draw and ride your own 3D marble run",
+        "inLanguage": "en",
+        "description": "Draw a path with your finger, then ride behind your marble. Build 3D marble runs with over 70 contraptions across 5 worlds. Free on Android.",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-en.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "mainEntity": {
+          "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android"
+        },
+        "publisher": {
+          "@id": "https://hinomaru-labs.com/#publisher"
+        }
+      },
+      {
+        "@type": [
+          "MobileApplication",
+          "VideoGame"
+        ],
+        "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android",
+        "name": "Marble Run Sketchbook",
+        "url": "https://hinomaru-labs.com/marble-run-sketchbook/en/",
+        "description": "Draw a path with your finger, then ride behind your marble. Build 3D marble runs with over 70 contraptions across 5 worlds. Free on Android.",
+        "image": "https://hinomaru-labs.com/marble-run-sketchbook/assets/app-icon.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Android",
+        "gamePlatform": "Android",
+        "inLanguage": [
+          "ja",
+          "en",
+          "zh-Hans",
+          "zh-Hant",
+          "ko",
+          "id",
+          "pt-BR",
+          "hi"
+        ],
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=en",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=en"
+        },
+        "publisher": {
+          "@id": "https://hinomaru-labs.com/#publisher"
+        },
+        "screenshot": [
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/workshop.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/aquarium.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/sky.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/harbor.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/dragon.webp"
+        ],
+        "featureList": [
+          "Draw a track with your finger",
+          "Swap track pieces",
+          "Save courses on your device",
+          "Switch between a chase view and an overhead view",
+          "Toy workshop",
+          "Aquarium",
+          "Cloudtop Park",
+          "Clockwork Harbor",
+          "Sleepy Dragon Valley"
+        ]
+      }
+    ]
   }
-}
   </script>
-  <script src="../stage.js" defer></script>
+  <script src="../adventure.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
-    <a class="brand" href="#top" aria-label="Marble Run Sketchbook home">
-      <img src="../assets/app-icon.png" width="44" height="44" alt=""><span>Marble Run <i>Sketchbook</i></span>
-    </a>
-    <nav aria-label="On this page"><a href="#draw">How to play</a><a href="#worlds">Stages</a>
-        <details class="languages">
-          <summary aria-label="Language · English"><span class="lang-full" lang="en" translate="no">English</span><span class="lang-short" aria-hidden="true" translate="no">EN</span></summary>
-          <ul>
+  <header>
+    <a class="brand" href="#top"><img src="../assets/app-icon.png" width="54" height="54" alt=""><span lang="en">Marble Run Sketchbook</span></a>
+    <nav aria-label="Main navigation">
+      <div class="links" id="links">
+        <a href="#draw">How to play</a>
+        <a href="#worlds">5 worlds</a>
+        <a href="#tips">FAQ</a>
+      </div>
+      <details class="languages">
+        <summary aria-label="Choose language · English"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>English</span></summary>
+        <ul>
               <li><a lang="ja" hreflang="ja" href="../">日本語</a></li>
               <li><a lang="en" hreflang="en" href="../en/" aria-current="page">English</a></li>
               <li><a lang="zh-Hans" hreflang="zh-Hans" href="../zh-hans/">简体中文</a></li>
@@ -84,114 +142,144 @@
               <li><a lang="pt-BR" hreflang="pt-BR" href="../pt-br/">Português (Brasil)</a></li>
               <li><a lang="hi" hreflang="hi" href="../hi/">हिन्दी</a></li>
           </ul>
-        </details>
+      </details>
+      <button id="toggle" aria-label="Menu" aria-controls="links" aria-expanded="false" hidden><span></span></button>
     </nav>
   </header>
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="headline">
+      <picture>
+        <source media="(max-width: 700px)" srcset="../assets/adventure/skyline-small.webp">
+        <img src="../assets/adventure/skyline.webp" alt="" width="1862" height="845" fetchpriority="high">
+      </picture>
       <div class="intro">
-        <p class="genre">Build a 3D marble run with your finger</p>
-        <h1 id="hero-title"><span>Draw a track.</span> <span><em>Ride</em> along.</span></h1>
-      </div>
-      <div class="exhibit">
-        <figure class="viewfinder">
-          <div class="lens" id="game-view">
-            <div class="film" id="view-workshop">
-              <video controls muted playsinline preload="none" width="960" height="576" poster="../assets/workshop-ride.webp" aria-label="Toy workshop gameplay, no sound" aria-describedby="workshop-story" src="../assets/en/workshop-run.mp4"></video>
-              <button class="watch" type="button" hidden><span class="triangle" aria-hidden="true"></span>Play video <small>11 sec</small></button>
-              <span class="visually-hidden" id="workshop-story">A finger traces an S. A track takes shape. Tap “Roll” and watch the dominoes topple, the bridge drop and the marble roll across.</span>
-            </div>
-            <div class="film" id="view-aquarium" hidden>
-              <video controls muted playsinline preload="none" width="960" height="576" poster="../assets/aquarium-ride.webp" aria-label="Aquarium gameplay, no sound" aria-describedby="aquarium-story" src="../assets/en/aquarium-run.mp4"></video>
-              <button class="watch" type="button" hidden><span class="triangle" aria-hidden="true"></span>Play video <small>12 sec</small></button>
-              <span class="visually-hidden" id="aquarium-story">A curve across the tank leaves a gap between two rails. Tap “Roll” and a manta ray carries the marble across on its back.</span>
-            </div>
-          </div>
-          <figcaption class="caption">
-            <div id="stage-story" aria-live="polite">
-              <span id="intro-workshop" class="film-detail"><img src="../assets/drawbridge.webp" width="222" height="162" alt="">Domino drawbridge</span>
-              <span id="intro-aquarium" class="film-detail" hidden><img src="../assets/manta-ferry.webp" width="400" height="292" alt="">Manta ferry</span>
-            </div>
-            <div class="switch" role="group" aria-label="Choose a stage to watch" hidden>
-              <button type="button" aria-controls="game-view stage-story" aria-pressed="true" data-view="workshop">Toy workshop</button>
-              <button type="button" aria-controls="game-view stage-story" aria-pressed="false" data-view="aquarium">Aquarium</button>
-            </div>
-          </figcaption>
-        </figure>
-      </div>
-      <div class="get-app">
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=en"><img src="../assets/en/google-play.png" alt="Get it on Google Play" width="194" height="75"></a>
-        <span>Free on Android</span>
-      </div>
-    </section>
-    <section class="draw-section" id="draw" aria-labelledby="draw-title">
-      <div class="wrap">
-        <div class="section-intro">
-          <h2 id="draw-title">Lift your finger. Out pops a track.</h2>
-        </div>
-        <div class="comparison">
-          <figure class="stroke"><img src="../assets/draw-line.webp" width="960" height="434" loading="lazy" alt="A yellow S traced across the wooden workbench"><figcaption>One sweep of your finger.</figcaption></figure>
-          <figure class="built">
-            <div class="course-photo">
-              <img src="../assets/draw-course.webp" width="960" height="434" loading="lazy" alt="The same S lined with a domino drawbridge and a star-topped drum">
-              <span class="part-label bridge-label" aria-hidden="true">Domino drawbridge</span>
-              <span class="part-label drum-label" aria-hidden="true">Bouncy drum</span>
-            </div>
-            <figcaption>Ready? Tap “Roll”.</figcaption>
-          </figure>
+        <h1 id="headline"><span>Draw a track.</span><br><em>Ride it!<svg preserveAspectRatio="none" viewBox="0 0 284 38" aria-hidden="true"><path d="M5 29Q60 6 92 11Q101 12 83 29Q155 2 176 12Q179 14 163 28Q230 6 277 12"/></svg></em></h1>
+        <p>Trace a line with your finger.<br>Follow your marble through 5 worlds.</p>
+        <div class="actions"><a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=en"><img src="../assets/en/google-play.png" alt="Get it on Google Play" width="194" height="75"></a>
+          <a href="#worlds" class="watch"><span aria-hidden="true"></span>Watch it roll</a>
         </div>
       </div>
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
     </section>
-    <section class="worlds" id="worlds" aria-labelledby="worlds-title">
-      <h2 id="worlds-title" class="visually-hidden">Two stages</h2>
-      <div class="world-grid">
-        <article class="workshop">
-          <div class="spread wrap">
-            <h3>Toy workshop</h3>
-            <figure class="scene"><img src="../assets/workshop-curve.webp" width="1000" height="492" alt="A striped marble circles the rim of a turquoise spiral bowl" loading="lazy"><figcaption><span>Spiral bowl</span><span class="playing-caption">Domino drawbridge</span></figcaption></figure>
-            <div class="stage-notes">
-              <p>The last domino drops the drawbridge.</p>
-              <a href="../assets/en/workshop-run.mp4" class="scene-link" data-film="workshop">Watch the domino drawbridge</a>
-              <figure class="specimen"><img src="../assets/bucket.webp" width="222" height="162" loading="lazy" alt=""><figcaption>Bucket lift</figcaption></figure>
-            </div>
+    <section class="worlds" id="worlds" aria-labelledby="world-title">
+      <h2 class="section-title" id="world-title">Where will you roll?</h2>
+      <nav class="choices" aria-label="Gameplay by world">
+        <a href="#workshop" aria-controls="workshop" aria-label="Toy workshop"><i aria-hidden="true"></i><span>Toy workshop</span></a>
+        <a href="#aquarium" aria-controls="aquarium" aria-label="Aquarium"><i aria-hidden="true"></i><span>Aquarium</span></a>
+        <a href="#sky" aria-controls="sky" aria-label="Cloudtop Park"><i aria-hidden="true"></i><span>Cloudtop Park</span></a>
+        <a href="#harbor" aria-controls="harbor" aria-label="Clockwork Harbor"><i aria-hidden="true"></i><span>Clockwork Harbor</span></a>
+        <a href="#dragon" aria-controls="dragon" aria-label="Sleepy Dragon Valley"><i aria-hidden="true"></i><span>Sleepy Dragon Valley</span></a>
+      </nav>
+      <div class="theater">
+        <article id="workshop" aria-labelledby="workshop-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/workshop.webp" src="../assets/adventure/workshop.mp4" aria-label="Gameplay without sound · Toy workshop" aria-describedby="workshop-story"></video>
+          <div class="scene">
+            <h3 id="workshop-title"><span>Toy workshop</span></h3>
+            <p>The last domino falls. Down comes the bridge!</p>
+            <span class="sr-only" id="workshop-story">A line becomes a track. The marble crosses a domino drawbridge, rides a cart and bounces off a drum.</span>
+            <ul aria-label="Featured parts · Toy workshop">
+              <li><img width="200" height="146" src="../assets/adventure/parts/drawbridge.webp" alt="" loading="lazy"><span>Domino drawbridge</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/cart.webp" alt="" loading="lazy"><span>Clockwork cart</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/drum.webp" alt="" loading="lazy"><span>Bouncy drum</span></li>
+            </ul>
           </div>
         </article>
-        <article class="aquarium">
-          <div class="spread wrap">
-            <h3>Aquarium</h3>
-            <figure class="scene"><img src="../assets/aquarium-manta.webp" width="1000" height="496" alt="A manta ray carries a blue marble toward the next rail" loading="lazy"></figure>
-            <div class="stage-notes">
-              <p>Where the track ends, a manta ray takes over.</p>
-              <a href="../assets/en/aquarium-run.mp4" class="scene-link" data-film="aquarium">Watch the manta ferry</a>
-              <figure class="specimen"><img src="../assets/bubble-wheel.webp" width="400" height="292" loading="lazy" alt=""><figcaption>Bubble wheel</figcaption></figure>
-            </div>
+        <article id="aquarium" aria-labelledby="aquarium-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/aquarium.webp" src="../assets/adventure/aquarium.mp4" aria-label="Gameplay without sound · Aquarium" aria-describedby="aquarium-story"></video>
+          <div class="scene">
+            <h3 id="aquarium-title"><span>Aquarium</span></h3>
+            <p>Roll alongside the fish in a clear tunnel.</p>
+            <span class="sr-only" id="aquarium-story">Bubbles turn a wheel. A blue marble rolls through a tunnel with fish swimming beside it.</span>
+            <ul aria-label="Featured parts · Aquarium">
+              <li><img width="200" height="146" src="../assets/adventure/parts/tunnel.webp" alt="" loading="lazy"><span>Underwater tunnel</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/manta-ferry.webp" alt="" loading="lazy"><span>Manta ferry</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/jellyBounce.webp" alt="" loading="lazy"><span>Jellyfish Bounce</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="sky" aria-labelledby="sky-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/sky.webp" src="../assets/adventure/sky.mp4" aria-label="Gameplay without sound · Cloudtop Park" aria-describedby="sky-story"></video>
+          <div class="scene">
+            <h3 id="sky-title"><span>Cloudtop Park</span></h3>
+            <p>Soar above the clouds, then float gently down.</p>
+            <span class="sr-only" id="sky-story">A kite carries the marble across a gap. A parachute brings it back down.</span>
+            <ul aria-label="Featured parts · Cloudtop Park">
+              <li><img width="200" height="146" src="../assets/adventure/parts/skyKite.webp" alt="" loading="lazy"><span>Kite Crossing</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/skyChute.webp" alt="" loading="lazy"><span>Parachute Drop</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/skySpiral.webp" alt="" loading="lazy"><span>Rainbow Spiral</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="harbor" aria-labelledby="harbor-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/harbor.webp" src="../assets/adventure/harbor.mp4" aria-label="Gameplay without sound · Clockwork Harbor" aria-describedby="harbor-story"></video>
+          <div class="scene">
+            <h3 id="harbor-title"><span>Clockwork Harbor</span></h3>
+            <p>The boat left without you. Can you land on deck?</p>
+            <span class="sr-only" id="harbor-story">The marble crosses a floating pier and jumps into a moving boat.</span>
+            <ul aria-label="Featured parts · Clockwork Harbor">
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborPier.webp" alt="" loading="lazy"><span>Floating Pier</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborBoat.webp" alt="" loading="lazy"><span>Runaway Skiff</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborDock.webp" alt="" loading="lazy"><span>Draining Dock</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="dragon" aria-labelledby="dragon-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/dragon.webp" src="../assets/adventure/dragon.mp4" aria-label="Gameplay without sound · Sleepy Dragon Valley" aria-describedby="dragon-story"></video>
+          <div class="scene">
+            <h3 id="dragon-title"><span>Sleepy Dragon Valley</span></h3>
+            <p>That squirrel thinks your marble is an acorn!</p>
+            <span class="sr-only" id="dragon-story">A squirrel grabs the marble on a dragon’s back. A frog gulps it down.</span>
+            <ul aria-label="Featured parts · Sleepy Dragon Valley">
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonSeeds.webp" alt="" loading="lazy"><span>Nut thief</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonHatch.webp" alt="" loading="lazy"><span>Frog and egg</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonPeel.webp" alt="" loading="lazy"><span>Crumbling scales</span></li>
+            </ul>
           </div>
         </article>
       </div>
     </section>
-    <section class="tips wrap" id="tips" aria-labelledby="tips-title">
-      <h2 id="tips-title">Playing tips</h2>
-      <div>
+    <section id="draw" aria-labelledby="how-title">
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+      <h2 class="section-title" id="how-title">How to play</h2>
+      <ol>
+        <li><span aria-hidden="true">1</span>Draw a path<img src="../assets/adventure/draw.webp" width="760" height="428" loading="lazy" alt="A curve traced across the workbench"></li>
+        <li><span aria-hidden="true">2</span>Lift your finger<img src="../assets/adventure/built.webp" width="760" height="428" loading="lazy" alt="Rails, a drawbridge and a cart appear along the line"></li>
+        <li><span aria-hidden="true">3</span>Tap Roll<img src="../assets/adventure/roll.webp" width="760" height="428" loading="lazy" alt="The view from behind the marble as it crosses the bridge"></li>
+      </ol>
+      <p class="hint">Over 70 contraptions to discover. Tap a rail to swap in a different one.</p>
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+    </section>
+    <section id="tips" aria-labelledby="faq-title">
+      <h2 class="section-title" id="faq-title">Frequently asked questions</h2>
+      <div class="answers">
         <details>
-          <summary>Change your track</summary>
-          <p>Draw on from the finish to extend your track. Tap a rail to swap in another piece that fits.</p>
+          <summary>What is Marble Run Sketchbook?</summary>
+          <p>It’s a 3D marble run game where you draw the track and ride along with your marble. There are over 70 contraptions across 5 worlds. The length and shape of your line determine which ones appear.</p>
         </details>
         <details>
-          <summary>Look around as you roll</summary>
-          <p>Drag in “Behind the marble” to look around. Switch to “View from above” to see the whole track.</p>
+          <summary>Can I choose the parts myself?</summary>
+          <p>Yes. Tap a rail to see the parts that fit that stretch of track. Pick one, then tap “Roll” to see what changes.</p>
         </details>
         <details>
-          <summary>Save a track</summary>
-          <p>Choose “Save current course” to keep it on this device. Open “Saved courses” in the same stage to ride it again.</p>
+          <summary>Can I see the whole track?</summary>
+          <p>Choose “View from above” during a run to see the whole course. In “Behind the marble” view, drag across the screen to look around.</p>
+        </details>
+        <details>
+          <summary>Can I save my tracks?</summary>
+          <p>Choose “Save current course” to keep it on your device. Open “Saved courses” in the same world to play again or draw on from the finish.</p>
+        </details>
+        <details>
+          <summary>Where can I download it?</summary>
+          <p>Download the Android game for free on <a href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=en">Google Play</a>. It’s available in 8 languages, including English.</p>
         </details>
       </div>
     </section>
-    <section class="closing wrap" id="android" aria-labelledby="end-title">
-      <img class="end-icon" src="../assets/app-icon.png" width="76" height="76" alt="" loading="lazy">
-      <h2 id="end-title" lang="en">Marble Run <i>Sketchbook</i></h2>
-      <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=en"><img src="../assets/en/google-play.png" alt="Get it on Google Play" width="194" height="75" loading="lazy"></a>
+    <section id="android" aria-label="Download">
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+      <h2><img src="../assets/app-icon.png" width="86" height="86" alt="" loading="lazy"><span lang="en">Marble Run<br>Sketchbook</span></h2>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=en"><img src="../assets/en/google-play.png" alt="Get it on Google Play" width="194" height="75"></a>
     </section>
   </main>
-  <footer><div class="wrap"><a href="https://hinomaru-labs.com/en/">By Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html">Privacy policy</a></div></footer>
+  <footer><a href="https://hinomaru-labs.com/en/">By Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html">Privacy policy</a></footer>
 </body>
 </html>

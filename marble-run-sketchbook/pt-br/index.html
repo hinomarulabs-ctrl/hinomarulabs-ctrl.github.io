@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f0df">
-  <title>Marble Run Sketchbook | Desenhe pistas de bolinha de gude em 3D</title>
-  <meta name="description" content="Desenhe uma linha com o dedo e veja surgir uma pista de bolinha de gude em 3D. Derrube dominós na oficina de brinquedos ou atravesse o aquário nas costas de uma arraia. Grátis para Android.">
+  <meta name="theme-color" content="#c7edff">
+  <title>Marble Run Sketchbook | Crie pistas de bolinha de gude em 3D</title>
+  <meta name="description" content="Desenhe uma pista de bolinha de gude em 3D com o dedo. Acompanhe a bolinha por 5 mundos com mais de 70 engenhocas. Grátis para Android.">
+  <meta name="robots" content="max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://hinomaru-labs.com/marble-run-sketchbook/pt-br/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/marble-run-sketchbook/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/marble-run-sketchbook/en/">
@@ -16,58 +17,122 @@
   <link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/marble-run-sketchbook/pt-br/">
   <link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/marble-run-sketchbook/hi/">
   <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/marble-run-sketchbook/en/">
-  <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Marble Run Sketchbook | Desenhe pistas de bolinha de gude em 3D">
-  <meta property="og:description" content="Desenhe uma linha com o dedo e veja surgir uma pista de bolinha de gude em 3D. Derrube dominós na oficina de brinquedos ou atravesse o aquário nas costas de uma arraia. Grátis para Android.">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://hinomaru-labs.com/marble-run-sketchbook/pt-br/">
-  <meta property="og:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/pt-br/share.jpg">
-  <meta property="og:image:alt" content="Uma bolinha de gude listrada rola sobre os trilhos de madeira da oficina de brinquedos">
+  <meta property="og:site_name" content="Hinomaru Labs">
+  <meta property="og:title" content="Seu traço vira pista! | Marble Run Sketchbook">
+  <meta property="og:description" content="Desenhe uma pista de bolinha de gude em 3D com o dedo. Acompanhe a bolinha por 5 mundos com mais de 70 engenhocas. Grátis para Android.">
+  <meta property="og:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-pt-br.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Uma bolinha vermelha em uma pista de madeira que liga ilhas flutuantes">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-pt-br.jpg">
   <link rel="icon" href="../assets/app-icon.png" type="image/png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="../assets/adventure/baloo2.woff2" as="font" crossorigin type="font/woff2">
+  <link rel="stylesheet" href="../adventure.css">
+  <link rel="stylesheet" href="../adventure-intl.css">
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "url": "https://hinomaru-labs.com/marble-run-sketchbook/pt-br/",
-  "name": "Marble Run Sketchbook | Desenhe pistas de bolinha de gude em 3D",
-  "inLanguage": "pt-BR",
-  "mainEntity": {
-    "@type": "MobileApplication",
-    "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android",
-    "name": "Marble Run Sketchbook",
-    "applicationCategory": "GameApplication",
-    "operatingSystem": "Android 8.0+",
-    "description": "Desenhe uma linha com o dedo e veja surgir uma pista de bolinha de gude em 3D. Derrube dominós na oficina de brinquedos ou atravesse o aquário nas costas de uma arraia. Grátis para Android.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Hinomaru Labs",
-      "url": "https://hinomaru-labs.com/en/"
-    },
-    "image": "https://hinomaru-labs.com/marble-run-sketchbook/assets/app-icon.png",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=pt_BR",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "BRL",
-      "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=pt_BR"
-    }
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://hinomaru-labs.com/#publisher",
+        "name": "Hinomaru Labs",
+        "url": "https://hinomaru-labs.com/"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://hinomaru-labs.com/marble-run-sketchbook/pt-br/#page",
+        "url": "https://hinomaru-labs.com/marble-run-sketchbook/pt-br/",
+        "name": "Marble Run Sketchbook | Crie pistas de bolinha de gude em 3D",
+        "inLanguage": "pt-BR",
+        "description": "Desenhe uma pista de bolinha de gude em 3D com o dedo. Acompanhe a bolinha por 5 mundos com mais de 70 engenhocas. Grátis para Android.",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-pt-br.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "mainEntity": {
+          "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android"
+        },
+        "publisher": {
+          "@id": "https://hinomaru-labs.com/#publisher"
+        }
+      },
+      {
+        "@type": [
+          "MobileApplication",
+          "VideoGame"
+        ],
+        "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android",
+        "name": "Marble Run Sketchbook",
+        "url": "https://hinomaru-labs.com/marble-run-sketchbook/pt-br/",
+        "description": "Desenhe uma pista de bolinha de gude em 3D com o dedo. Acompanhe a bolinha por 5 mundos com mais de 70 engenhocas. Grátis para Android.",
+        "image": "https://hinomaru-labs.com/marble-run-sketchbook/assets/app-icon.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Android",
+        "gamePlatform": "Android",
+        "inLanguage": [
+          "ja",
+          "en",
+          "zh-Hans",
+          "zh-Hant",
+          "ko",
+          "id",
+          "pt-BR",
+          "hi"
+        ],
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=pt_BR",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL",
+          "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=pt_BR"
+        },
+        "publisher": {
+          "@id": "https://hinomaru-labs.com/#publisher"
+        },
+        "screenshot": [
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/workshop.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/aquarium.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/sky.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/harbor.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/dragon.webp"
+        ],
+        "featureList": [
+          "Desenhe pistas com o dedo",
+          "Troque as peças da pista",
+          "Salve pistas no dispositivo",
+          "Alterne entre a vista de cima e a câmera atrás da bolinha",
+          "Oficina de brinquedos",
+          "Aquário",
+          "Parque nas Nuvens",
+          "Farol do Porto",
+          "Vale do Dragão Sonolento"
+        ]
+      }
+    ]
   }
-}
   </script>
-  <script src="../stage.js" defer></script>
+  <script src="../adventure.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Pular para o conteúdo</a>
-  <header class="masthead">
-    <a class="brand" href="#top" aria-label="Página inicial de Marble Run Sketchbook">
-      <img src="../assets/app-icon.png" width="44" height="44" alt=""><span>Marble Run <i>Sketchbook</i></span>
-    </a>
-    <nav aria-label="Menu da página"><a href="#draw">Como jogar</a><a href="#worlds">Cenários</a>
-        <details class="languages">
-          <summary aria-label="Idioma · Português (Brasil)"><span class="lang-full" lang="pt-BR" translate="no">Português (Brasil)</span><span class="lang-short" aria-hidden="true" translate="no">PT</span></summary>
-          <ul>
+  <header>
+    <a class="brand" href="#top"><img src="../assets/app-icon.png" width="54" height="54" alt=""><span lang="en">Marble Run Sketchbook</span></a>
+    <nav aria-label="Navegação principal">
+      <div class="links" id="links">
+        <a href="#draw">Como jogar</a>
+        <a href="#worlds">5 mundos</a>
+        <a href="#tips">Dúvidas</a>
+      </div>
+      <details class="languages">
+        <summary aria-label="Escolher idioma · Português (Brasil)"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>Português (Brasil)</span></summary>
+        <ul>
               <li><a lang="ja" hreflang="ja" href="../">日本語</a></li>
               <li><a lang="en" hreflang="en" href="../en/">English</a></li>
               <li><a lang="zh-Hans" hreflang="zh-Hans" href="../zh-hans/">简体中文</a></li>
@@ -77,114 +142,144 @@
               <li><a lang="pt-BR" hreflang="pt-BR" href="../pt-br/" aria-current="page">Português (Brasil)</a></li>
               <li><a lang="hi" hreflang="hi" href="../hi/">हिन्दी</a></li>
           </ul>
-        </details>
+      </details>
+      <button id="toggle" aria-label="Menu" aria-controls="links" aria-expanded="false" hidden><span></span></button>
     </nav>
   </header>
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="headline">
+      <picture>
+        <source media="(max-width: 700px)" srcset="../assets/adventure/skyline-small.webp">
+        <img src="../assets/adventure/skyline.webp" alt="" width="1862" height="845" fetchpriority="high">
+      </picture>
       <div class="intro">
-        <p class="genre">Crie pistas de bolinha de gude em 3D</p>
-        <h1 id="hero-title"><span>Desenhe a pista.</span> <span>Siga a <em>bolinha.</em></span></h1>
-      </div>
-      <div class="exhibit">
-        <figure class="viewfinder">
-          <div class="lens" id="game-view">
-            <div class="film" id="view-workshop">
-              <video controls muted playsinline preload="none" width="960" height="576" poster="../assets/workshop-ride.webp" aria-label="Vídeo do jogo na oficina de brinquedos, sem áudio" aria-describedby="workshop-story" src="../assets/pt-br/workshop-run.mp4"></video>
-              <button class="watch" type="button" hidden><span class="triangle" aria-hidden="true"></span>Reproduzir vídeo <small>11 s</small></button>
-              <span class="visually-hidden" id="workshop-story">Um dedo desenha um S. Ao levantar o dedo, os trilhos aparecem. Toque em “Rolar”. Os dominós caem, a ponte desce e a bolinha atravessa.</span>
-            </div>
-            <div class="film" id="view-aquarium" hidden>
-              <video controls muted playsinline preload="none" width="960" height="576" poster="../assets/aquarium-ride.webp" aria-label="Vídeo do jogo no aquário, sem áudio" aria-describedby="aquarium-story" src="../assets/pt-br/aquarium-run.mp4"></video>
-              <button class="watch" type="button" hidden><span class="triangle" aria-hidden="true"></span>Reproduzir vídeo <small>12 s</small></button>
-              <span class="visually-hidden" id="aquarium-story">Desenhe uma curva no aquário. Uma arraia aparece entre os trilhos. Toque em “Rolar” e ela leva a bolinha nas costas até o outro lado.</span>
-            </div>
-          </div>
-          <figcaption class="caption">
-            <div id="stage-story" aria-live="polite">
-              <span id="intro-workshop" class="film-detail"><img src="../assets/drawbridge.webp" width="222" height="162" alt="">Ponte levadiça de dominós</span>
-              <span id="intro-aquarium" class="film-detail" hidden><img src="../assets/manta-ferry.webp" width="400" height="292" alt="">Balsa de arraia</span>
-            </div>
-            <div class="switch" role="group" aria-label="Escolha um cenário para assistir" hidden>
-              <button type="button" aria-controls="game-view stage-story" aria-pressed="true" data-view="workshop">Oficina de brinquedos</button>
-              <button type="button" aria-controls="game-view stage-story" aria-pressed="false" data-view="aquarium">Aquário</button>
-            </div>
-          </figcaption>
-        </figure>
-      </div>
-      <div class="get-app">
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=pt_BR"><img src="../assets/pt-br/google-play.png" alt="Disponível no Google Play" width="194" height="75"></a>
-        <span>Grátis para Android</span>
-      </div>
-    </section>
-    <section class="draw-section" id="draw" aria-labelledby="draw-title">
-      <div class="wrap">
-        <div class="section-intro">
-          <h2 id="draw-title">Tire o dedo e a pista ganha forma.</h2>
-        </div>
-        <div class="comparison">
-          <figure class="stroke"><img src="../assets/draw-line.webp" width="960" height="434" loading="lazy" alt="Uma linha amarela em forma de S desenhada na bancada de madeira"><figcaption>Um traço com o dedo.</figcaption></figure>
-          <figure class="built">
-            <div class="course-photo">
-              <img src="../assets/draw-course.webp" width="960" height="434" loading="lazy" alt="Na mesma curva aparecem uma ponte de dominós e um tambor com uma estrela">
-              <span class="part-label bridge-label" aria-hidden="true">Ponte levadiça de dominós</span>
-              <span class="part-label drum-label" aria-hidden="true">Tambor de salto</span>
-            </div>
-            <figcaption>Tudo pronto? Toque em “Rolar”.</figcaption>
-          </figure>
+        <h1 id="headline"><span>Seu traço</span><br><em>vira pista!<svg preserveAspectRatio="none" viewBox="0 0 284 38" aria-hidden="true"><path d="M5 29Q60 6 92 11Q101 12 83 29Q155 2 176 12Q179 14 163 28Q230 6 277 12"/></svg></em></h1>
+        <p>Desenhe o caminho com o dedo.<br>Siga a bolinha bem de perto.</p>
+        <div class="actions"><a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=pt_BR"><img src="../assets/pt-br/google-play.png" alt="Disponível no Google Play" width="194" height="75"></a>
+          <a href="#worlds" class="watch"><span aria-hidden="true"></span>Ver vídeo</a>
         </div>
       </div>
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
     </section>
-    <section class="worlds" id="worlds" aria-labelledby="worlds-title">
-      <h2 id="worlds-title" class="visually-hidden">Dois cenários</h2>
-      <div class="world-grid">
-        <article class="workshop">
-          <div class="spread wrap">
-            <h3>Oficina de brinquedos</h3>
-            <figure class="scene"><img src="../assets/workshop-curve.webp" width="1000" height="492" alt="Uma bolinha listrada gira na borda de um funil em espiral verde-água" loading="lazy"><figcaption><span>Funil espiral</span><span class="playing-caption">Ponte levadiça de dominós</span></figcaption></figure>
-            <div class="stage-notes">
-              <p>O último dominó cai e a ponte desce.</p>
-              <a href="../assets/pt-br/workshop-run.mp4" class="scene-link" data-film="workshop">Ver a ponte de dominós em ação</a>
-              <figure class="specimen"><img src="../assets/bucket.webp" width="222" height="162" loading="lazy" alt=""><figcaption>Elevador de balde</figcaption></figure>
-            </div>
+    <section class="worlds" id="worlds" aria-labelledby="world-title">
+      <h2 class="section-title" id="world-title">Aonde vamos?</h2>
+      <nav class="choices" aria-label="Vídeos de cada cenário">
+        <a href="#workshop" aria-controls="workshop" aria-label="Oficina de brinquedos"><i aria-hidden="true"></i><span>Oficina de brinquedos</span></a>
+        <a href="#aquarium" aria-controls="aquarium" aria-label="Aquário"><i aria-hidden="true"></i><span>Aquário</span></a>
+        <a href="#sky" aria-controls="sky" aria-label="Parque nas Nuvens"><i aria-hidden="true"></i><span>Parque nas Nuvens</span></a>
+        <a href="#harbor" aria-controls="harbor" aria-label="Farol do Porto"><i aria-hidden="true"></i><span>Farol do Porto</span></a>
+        <a href="#dragon" aria-controls="dragon" aria-label="Vale do Dragão Sonolento"><i aria-hidden="true"></i><span>Vale do Dragão Sonolento</span></a>
+      </nav>
+      <div class="theater">
+        <article id="workshop" aria-labelledby="workshop-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/workshop.webp" src="../assets/adventure/workshop.mp4" aria-label="Vídeo do jogo sem som · Oficina de brinquedos" aria-describedby="workshop-story"></video>
+          <div class="scene">
+            <h3 id="workshop-title"><span>Oficina de brinquedos</span></h3>
+            <p>Cai o último dominó e a ponte desce!</p>
+            <span class="sr-only" id="workshop-story">O traço vira pista. A bolinha cruza a ponte, pega carona no vagonete e quica no tambor.</span>
+            <ul aria-label="Algumas engenhocas · Oficina de brinquedos">
+              <li><img width="200" height="146" src="../assets/adventure/parts/drawbridge.webp" alt="" loading="lazy"><span>Ponte levadiça de dominós</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/cart.webp" alt="" loading="lazy"><span>Vagonete de corda</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/drum.webp" alt="" loading="lazy"><span>Tambor de salto</span></li>
+            </ul>
           </div>
         </article>
-        <article class="aquarium">
-          <div class="spread wrap">
-            <h3>Aquário</h3>
-            <figure class="scene"><img src="../assets/aquarium-manta.webp" width="1000" height="496" alt="Uma arraia leva uma bolinha azul nas costas até o próximo trilho" loading="lazy"></figure>
-            <div class="stage-notes">
-              <p>O trilho acaba. A arraia dá carona.</p>
-              <a href="../assets/pt-br/aquarium-run.mp4" class="scene-link" data-film="aquarium">Ver a balsa de arraia em ação</a>
-              <figure class="specimen"><img src="../assets/bubble-wheel.webp" width="400" height="292" loading="lazy" alt=""><figcaption>Roda de bolhas</figcaption></figure>
-            </div>
+        <article id="aquarium" aria-labelledby="aquarium-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/aquarium.webp" src="../assets/adventure/aquarium.mp4" aria-label="Vídeo do jogo sem som · Aquário" aria-describedby="aquarium-story"></video>
+          <div class="scene">
+            <h3 id="aquarium-title"><span>Aquário</span></h3>
+            <p>Passe pelo túnel lado a lado com os peixes.</p>
+            <span class="sr-only" id="aquarium-story">Bolhas giram uma roda. A bolinha azul cruza o túnel ao lado dos peixes.</span>
+            <ul aria-label="Algumas engenhocas · Aquário">
+              <li><img width="200" height="146" src="../assets/adventure/parts/tunnel.webp" alt="" loading="lazy"><span>Túnel subaquático</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/manta-ferry.webp" alt="" loading="lazy"><span>Balsa de arraia</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/jellyBounce.webp" alt="" loading="lazy"><span>Salto na Água-Viva</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="sky" aria-labelledby="sky-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/sky.webp" src="../assets/adventure/sky.mp4" aria-label="Vídeo do jogo sem som · Parque nas Nuvens" aria-describedby="sky-story"></video>
+          <div class="scene">
+            <h3 id="sky-title"><span>Parque nas Nuvens</span></h3>
+            <p>Abra o paraquedas e desça entre as nuvens.</p>
+            <span class="sr-only" id="sky-story">Uma pipa leva a bolinha pelo vale. O paraquedas se abre e ela desce devagar.</span>
+            <ul aria-label="Algumas engenhocas · Parque nas Nuvens">
+              <li><img width="200" height="146" src="../assets/adventure/parts/skyKite.webp" alt="" loading="lazy"><span>Travessia de Pipa</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/skyChute.webp" alt="" loading="lazy"><span>Paraquedas</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/skySpiral.webp" alt="" loading="lazy"><span>Espiral do Arco-Íris</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="harbor" aria-labelledby="harbor-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/harbor.webp" src="../assets/adventure/harbor.mp4" aria-label="Vídeo do jogo sem som · Farol do Porto" aria-describedby="harbor-story"></video>
+          <div class="scene">
+            <h3 id="harbor-title"><span>Farol do Porto</span></h3>
+            <p>O barco já partiu. Será que a bolinha acerta o salto?</p>
+            <span class="sr-only" id="harbor-story">A bolinha passa pelo cais flutuante e salta para dentro do barco em movimento.</span>
+            <ul aria-label="Algumas engenhocas · Farol do Porto">
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborPier.webp" alt="" loading="lazy"><span>Cais flutuante</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborBoat.webp" alt="" loading="lazy"><span>Barquinho adiantado</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborDock.webp" alt="" loading="lazy"><span>Doca de drenagem</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="dragon" aria-labelledby="dragon-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/dragon.webp" src="../assets/adventure/dragon.mp4" aria-label="Vídeo do jogo sem som · Vale do Dragão Sonolento" aria-describedby="dragon-story"></video>
+          <div class="scene">
+            <h3 id="dragon-title"><span>Vale do Dragão Sonolento</span></h3>
+            <p>O esquilo achou que a bolinha era uma noz!</p>
+            <span class="sr-only" id="dragon-story">Um esquilo pega a bolinha nas costas do dragão. Depois, um sapo engole a bolinha.</span>
+            <ul aria-label="Algumas engenhocas · Vale do Dragão Sonolento">
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonSeeds.webp" alt="" loading="lazy"><span>Esquilo distraído</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonHatch.webp" alt="" loading="lazy"><span>Sapo e ovo mágico</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonPeel.webp" alt="" loading="lazy"><span>Ponte desabando</span></li>
+            </ul>
           </div>
         </article>
       </div>
     </section>
-    <section class="tips wrap" id="tips" aria-labelledby="tips-title">
-      <h2 id="tips-title">Dicas para jogar</h2>
-      <div>
+    <section id="draw" aria-labelledby="how-title">
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+      <h2 class="section-title" id="how-title">Como jogar</h2>
+      <ol>
+        <li><span aria-hidden="true">1</span>Desenhe a pista<img src="../assets/adventure/draw.webp" width="760" height="428" loading="lazy" alt="Uma curva desenhada com o dedo na bancada"></li>
+        <li><span aria-hidden="true">2</span>Levante o dedo<img src="../assets/adventure/built.webp" width="760" height="428" loading="lazy" alt="Uma ponte levadiça e um vagonete aparecem ao longo da curva"></li>
+        <li><span aria-hidden="true">3</span>Toque em “Rolar”<img src="../assets/adventure/roll.webp" width="760" height="428" loading="lazy" alt="A travessia da ponte vista logo atrás da bolinha"></li>
+      </ol>
+      <p class="hint">São mais de 70 engenhocas. Toque no trilho para trocar uma por outra.</p>
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+    </section>
+    <section id="tips" aria-labelledby="faq-title">
+      <h2 class="section-title" id="faq-title">Perguntas frequentes</h2>
+      <div class="answers">
         <details>
-          <summary>Mudar a pista</summary>
-          <p>Desenhe a partir da chegada para alongar a pista. Toque no trilho para escolher outra peça que caiba ali.</p>
+          <summary>Como funciona o Marble Run Sketchbook?</summary>
+          <p>É um jogo de bolinha de gude em 3D em que você desenha a pista e acompanha o percurso. São 5 mundos com mais de 70 engenhocas. O comprimento e as curvas do traço mudam as peças que aparecem.</p>
         </details>
         <details>
-          <summary>Olhar ao redor</summary>
-          <p>Na visão “Atrás da bolinha”, arraste o dedo para olhar ao redor. Escolha “Ver de cima” para ver a pista inteira.</p>
+          <summary>Posso escolher as engenhocas?</summary>
+          <p>Sim. Toque no trilho para ver quais peças cabem naquele trecho. Escolha uma e toque em “Rolar” para ver o resultado.</p>
         </details>
         <details>
-          <summary>Salvar uma pista</summary>
-          <p>Toque em “Salvar pista atual” para guardá-la no aparelho. Abra “Pistas salvas” no mesmo cenário para jogar de novo.</p>
+          <summary>Como faço para ver a pista inteira?</summary>
+          <p>Durante o percurso, escolha “Ver de cima”. Com a câmera em “Atrás da bolinha”, arraste o dedo na tela para olhar ao redor.</p>
+        </details>
+        <details>
+          <summary>Posso salvar minhas pistas?</summary>
+          <p>Toque em “Salvar pista atual” para guardar o desenho no dispositivo. No mesmo cenário, abra “Pistas salvas” para jogar de novo ou continuar o desenho a partir da chegada.</p>
+        </details>
+        <details>
+          <summary>Onde posso baixar o jogo?</summary>
+          <p>Baixe a versão para Android de graça no <a href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=pt_BR">Google Play</a>. O jogo está disponível em 8 idiomas, incluindo português do Brasil.</p>
         </details>
       </div>
     </section>
-    <section class="closing wrap" id="android" aria-labelledby="end-title">
-      <img class="end-icon" src="../assets/app-icon.png" width="76" height="76" alt="" loading="lazy">
-      <h2 id="end-title" lang="en">Marble Run <i>Sketchbook</i></h2>
-      <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=pt_BR"><img src="../assets/pt-br/google-play.png" alt="Disponível no Google Play" width="194" height="75" loading="lazy"></a>
+    <section id="android" aria-label="Baixar">
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+      <h2><img src="../assets/app-icon.png" width="86" height="86" alt="" loading="lazy"><span lang="en">Marble Run<br>Sketchbook</span></h2>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=pt_BR"><img src="../assets/pt-br/google-play.png" alt="Disponível no Google Play" width="194" height="75"></a>
     </section>
   </main>
-  <footer><div class="wrap"><a href="https://hinomaru-labs.com/en/">Por Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html">Política de privacidade</a></div></footer>
+  <footer><a href="https://hinomaru-labs.com/en/">Por Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html">Política de privacidade</a></footer>
 </body>
 </html>

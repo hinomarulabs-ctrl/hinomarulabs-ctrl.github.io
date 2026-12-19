@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f0df">
-  <title>Marble Run Sketchbook | 指尖绘制的 3D 弹珠轨道游戏</title>
-  <meta name="description" content="用手指画一条线，松手后就变成带机关的 3D 弹珠轨道。在玩具工坊推倒多米诺骨牌，到水族馆搭上蝠鲼渡船。Android 版免费下载。">
+  <meta name="theme-color" content="#c7edff">
+  <title>Marble Run Sketchbook｜用手指画出自己的3D弹珠轨道</title>
+  <meta name="description" content="在屏幕上画一条线，轨道和机关就会沿着线条出现。紧跟弹珠出发，在5个舞台体验70多种机关。Marble Run Sketchbook 安卓版可免费下载。">
+  <meta name="robots" content="max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://hinomaru-labs.com/marble-run-sketchbook/zh-hans/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/marble-run-sketchbook/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/marble-run-sketchbook/en/">
@@ -16,58 +17,122 @@
   <link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/marble-run-sketchbook/pt-br/">
   <link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/marble-run-sketchbook/hi/">
   <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/marble-run-sketchbook/en/">
-  <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="Marble Run Sketchbook | 指尖绘制的 3D 弹珠轨道游戏">
-  <meta property="og:description" content="用手指画一条线，松手后就变成带机关的 3D 弹珠轨道。在玩具工坊推倒多米诺骨牌，到水族馆搭上蝠鲼渡船。Android 版免费下载。">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://hinomaru-labs.com/marble-run-sketchbook/zh-hans/">
-  <meta property="og:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/zh-hans/share.jpg">
-  <meta property="og:image:alt" content="一颗带条纹的弹珠沿着玩具工坊的木制轨道滚动">
+  <meta property="og:site_name" content="Hinomaru Labs">
+  <meta property="og:title" content="画出轨道，开始冒险！ | Marble Run Sketchbook">
+  <meta property="og:description" content="在屏幕上画一条线，轨道和机关就会沿着线条出现。紧跟弹珠出发，在5个舞台体验70多种机关。Marble Run Sketchbook 安卓版可免费下载。">
+  <meta property="og:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-zh-hans.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="红色弹珠沿着连接空中小岛的木制轨道滚动">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-zh-hans.jpg">
   <link rel="icon" href="../assets/app-icon.png" type="image/png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="../assets/adventure/notosanssc.woff2" as="font" crossorigin type="font/woff2">
+  <link rel="stylesheet" href="../adventure.css">
+  <link rel="stylesheet" href="../adventure-intl.css">
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "url": "https://hinomaru-labs.com/marble-run-sketchbook/zh-hans/",
-  "name": "Marble Run Sketchbook | 指尖绘制的 3D 弹珠轨道游戏",
-  "inLanguage": "zh-Hans",
-  "mainEntity": {
-    "@type": "MobileApplication",
-    "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android",
-    "name": "Marble Run Sketchbook",
-    "applicationCategory": "GameApplication",
-    "operatingSystem": "Android 8.0+",
-    "description": "用手指画一条线，松手后就变成带机关的 3D 弹珠轨道。在玩具工坊推倒多米诺骨牌，到水族馆搭上蝠鲼渡船。Android 版免费下载。",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Hinomaru Labs",
-      "url": "https://hinomaru-labs.com/en/"
-    },
-    "image": "https://hinomaru-labs.com/marble-run-sketchbook/assets/app-icon.png",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=zh_CN",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "CNY",
-      "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=zh_CN"
-    }
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://hinomaru-labs.com/#publisher",
+        "name": "Hinomaru Labs",
+        "url": "https://hinomaru-labs.com/"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://hinomaru-labs.com/marble-run-sketchbook/zh-hans/#page",
+        "url": "https://hinomaru-labs.com/marble-run-sketchbook/zh-hans/",
+        "name": "Marble Run Sketchbook｜用手指画出自己的3D弹珠轨道",
+        "inLanguage": "zh-Hans",
+        "description": "在屏幕上画一条线，轨道和机关就会沿着线条出现。紧跟弹珠出发，在5个舞台体验70多种机关。Marble Run Sketchbook 安卓版可免费下载。",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-zh-hans.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "mainEntity": {
+          "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android"
+        },
+        "publisher": {
+          "@id": "https://hinomaru-labs.com/#publisher"
+        }
+      },
+      {
+        "@type": [
+          "MobileApplication",
+          "VideoGame"
+        ],
+        "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android",
+        "name": "Marble Run Sketchbook",
+        "url": "https://hinomaru-labs.com/marble-run-sketchbook/zh-hans/",
+        "description": "在屏幕上画一条线，轨道和机关就会沿着线条出现。紧跟弹珠出发，在5个舞台体验70多种机关。Marble Run Sketchbook 安卓版可免费下载。",
+        "image": "https://hinomaru-labs.com/marble-run-sketchbook/assets/app-icon.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Android",
+        "gamePlatform": "Android",
+        "inLanguage": [
+          "ja",
+          "en",
+          "zh-Hans",
+          "zh-Hant",
+          "ko",
+          "id",
+          "pt-BR",
+          "hi"
+        ],
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=zh_CN",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "CNY",
+          "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=zh_CN"
+        },
+        "publisher": {
+          "@id": "https://hinomaru-labs.com/#publisher"
+        },
+        "screenshot": [
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/workshop.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/aquarium.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/sky.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/harbor.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/dragon.webp"
+        ],
+        "featureList": [
+          "用手指画轨道",
+          "更换轨道上的机关",
+          "在设备上保存轨道",
+          "在跟随视角和俯视视角之间切换",
+          "玩具工坊",
+          "水族馆",
+          "云上游乐园",
+          "机关港的灯塔",
+          "瞌睡龙山谷"
+        ]
+      }
+    ]
   }
-}
   </script>
-  <script src="../stage.js" defer></script>
+  <script src="../adventure.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
-  <header class="masthead">
-    <a class="brand" href="#top" aria-label="Marble Run Sketchbook 首页">
-      <img src="../assets/app-icon.png" width="44" height="44" alt=""><span>Marble Run <i>Sketchbook</i></span>
-    </a>
-    <nav aria-label="页面导航"><a href="#draw">玩法</a><a href="#worlds">场景</a>
-        <details class="languages">
-          <summary aria-label="语言 · 简体中文"><span lang="zh-Hans" translate="no">简体中文</span></summary>
-          <ul>
+  <header>
+    <a class="brand" href="#top"><img src="../assets/app-icon.png" width="54" height="54" alt=""><span lang="en">Marble Run Sketchbook</span></a>
+    <nav aria-label="主菜单">
+      <div class="links" id="links">
+        <a href="#draw">玩法介绍</a>
+        <a href="#worlds">5个舞台</a>
+        <a href="#tips">常见问题</a>
+      </div>
+      <details class="languages">
+        <summary aria-label="选择语言 · 简体中文"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>简体中文</span></summary>
+        <ul>
               <li><a lang="ja" hreflang="ja" href="../">日本語</a></li>
               <li><a lang="en" hreflang="en" href="../en/">English</a></li>
               <li><a lang="zh-Hans" hreflang="zh-Hans" href="../zh-hans/" aria-current="page">简体中文</a></li>
@@ -77,114 +142,144 @@
               <li><a lang="pt-BR" hreflang="pt-BR" href="../pt-br/">Português (Brasil)</a></li>
               <li><a lang="hi" hreflang="hi" href="../hi/">हिन्दी</a></li>
           </ul>
-        </details>
+      </details>
+      <button id="toggle" aria-label="菜单" aria-controls="links" aria-expanded="false" hidden><span></span></button>
     </nav>
   </header>
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="headline">
+      <picture>
+        <source media="(max-width: 700px)" srcset="../assets/adventure/skyline-small.webp">
+        <img src="../assets/adventure/skyline.webp" alt="" width="1862" height="845" fetchpriority="high">
+      </picture>
       <div class="intro">
-        <p class="genre">用手指搭建 3D 弹珠轨道</p>
-        <h1 id="hero-title"><span>画一条轨道，</span><span>跟着<em>弹珠</em>出发。</span></h1>
-      </div>
-      <div class="exhibit">
-        <figure class="viewfinder">
-          <div class="lens" id="game-view">
-            <div class="film" id="view-workshop">
-              <video controls muted playsinline preload="none" width="960" height="576" poster="../assets/workshop-ride.webp" aria-label="玩具工坊实机演示，无声" aria-describedby="workshop-story" src="../assets/zh-hans/workshop-run.mp4"></video>
-              <button class="watch" type="button" hidden><span class="triangle" aria-hidden="true"></span>播放视频 <small>11 秒</small></button>
-              <span class="visually-hidden" id="workshop-story">手指画出 S 形，松手后轨道出现。点按“开始滚动”，骨牌依次倒下，吊桥落下，弹珠滚过桥面。</span>
-            </div>
-            <div class="film" id="view-aquarium" hidden>
-              <video controls muted playsinline preload="none" width="960" height="576" poster="../assets/aquarium-ride.webp" aria-label="水族馆实机演示，无声" aria-describedby="aquarium-story" src="../assets/zh-hans/aquarium-run.mp4"></video>
-              <button class="watch" type="button" hidden><span class="triangle" aria-hidden="true"></span>播放视频 <small>12 秒</small></button>
-              <span class="visually-hidden" id="aquarium-story">在水缸里画一道弧线，两段轨道之间出现一只蝠鲼。点按“开始滚动”，它会驮着弹珠游向下一段轨道。</span>
-            </div>
-          </div>
-          <figcaption class="caption">
-            <div id="stage-story" aria-live="polite">
-              <span id="intro-workshop" class="film-detail"><img src="../assets/drawbridge.webp" width="222" height="162" alt="">多米诺吊桥</span>
-              <span id="intro-aquarium" class="film-detail" hidden><img src="../assets/manta-ferry.webp" width="400" height="292" alt="">蝠鲼渡船</span>
-            </div>
-            <div class="switch" role="group" aria-label="选择要观看的场景" hidden>
-              <button type="button" aria-controls="game-view stage-story" aria-pressed="true" data-view="workshop">玩具工坊</button>
-              <button type="button" aria-controls="game-view stage-story" aria-pressed="false" data-view="aquarium">水族馆</button>
-            </div>
-          </figcaption>
-        </figure>
-      </div>
-      <div class="get-app">
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=zh_CN"><img src="../assets/zh-hans/google-play.png" alt="在 Google Play 下载" width="194" height="75"></a>
-        <span>Android 版免费</span>
-      </div>
-    </section>
-    <section class="draw-section" id="draw" aria-labelledby="draw-title">
-      <div class="wrap">
-        <div class="section-intro">
-          <h2 id="draw-title">一松手，机关就排好了。</h2>
-        </div>
-        <div class="comparison">
-          <figure class="stroke"><img src="../assets/draw-line.webp" width="960" height="434" loading="lazy" alt="手指在木制工作台上画出的黄色 S 形线条"><figcaption>用手指画一笔。</figcaption></figure>
-          <figure class="built">
-            <div class="course-photo">
-              <img src="../assets/draw-course.webp" width="960" height="434" loading="lazy" alt="同一道 S 形弯道上出现了多米诺吊桥和带星形图案的弹跳鼓">
-              <span class="part-label bridge-label" aria-hidden="true">多米诺吊桥</span>
-              <span class="part-label drum-label" aria-hidden="true">弹跳鼓</span>
-            </div>
-            <figcaption>准备好了，就点“开始滚动”。</figcaption>
-          </figure>
+        <h1 id="headline"><span>画出轨道，</span><br><em>开始冒险！<svg preserveAspectRatio="none" viewBox="0 0 284 38" aria-hidden="true"><path d="M5 29Q60 6 92 11Q101 12 83 29Q155 2 176 12Q179 14 163 28Q230 6 277 12"/></svg></em></h1>
+        <p>手指一抬，机关就位。<br>跟着弹珠，玩遍5个舞台。</p>
+        <div class="actions"><a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=zh_CN"><img src="../assets/zh-hans/google-play.png" alt="在 Google Play 下载" width="194" height="75"></a>
+          <a href="#worlds" class="watch"><span aria-hidden="true"></span>看玩法</a>
         </div>
       </div>
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
     </section>
-    <section class="worlds" id="worlds" aria-labelledby="worlds-title">
-      <h2 id="worlds-title" class="visually-hidden">两个场景</h2>
-      <div class="world-grid">
-        <article class="workshop">
-          <div class="spread wrap">
-            <h3>玩具工坊</h3>
-            <figure class="scene"><img src="../assets/workshop-curve.webp" width="1000" height="492" alt="带条纹的弹珠沿着蓝绿色螺旋碗的边缘打转" loading="lazy"><figcaption><span>螺旋碗</span><span class="playing-caption">多米诺吊桥</span></figcaption></figure>
-            <div class="stage-notes">
-              <p>最后一块骨牌倒下，吊桥随之落下。</p>
-              <a href="../assets/zh-hans/workshop-run.mp4" class="scene-link" data-film="workshop">观看多米诺吊桥演示</a>
-              <figure class="specimen"><img src="../assets/bucket.webp" width="222" height="162" loading="lazy" alt=""><figcaption>吊桶升降机</figcaption></figure>
-            </div>
+    <section class="worlds" id="worlds" aria-labelledby="world-title">
+      <h2 class="section-title" id="world-title">想去哪里冒险？</h2>
+      <nav class="choices" aria-label="各舞台的游戏视频">
+        <a href="#workshop" aria-controls="workshop" aria-label="玩具工坊"><i aria-hidden="true"></i><span>玩具工坊</span></a>
+        <a href="#aquarium" aria-controls="aquarium" aria-label="水族馆"><i aria-hidden="true"></i><span>水族馆</span></a>
+        <a href="#sky" aria-controls="sky" aria-label="云上游乐园"><i aria-hidden="true"></i><span>云上游乐园</span></a>
+        <a href="#harbor" aria-controls="harbor" aria-label="机关港的灯塔"><i aria-hidden="true"></i><span>机关港的灯塔</span></a>
+        <a href="#dragon" aria-controls="dragon" aria-label="瞌睡龙山谷"><i aria-hidden="true"></i><span>瞌睡龙山谷</span></a>
+      </nav>
+      <div class="theater">
+        <article id="workshop" aria-labelledby="workshop-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/workshop.webp" src="../assets/adventure/workshop.mp4" aria-label="游戏实录（无声） · 玩具工坊" aria-describedby="workshop-story"></video>
+          <div class="scene">
+            <h3 id="workshop-title"><span>玩具工坊</span></h3>
+            <p>最后一块多米诺骨牌倒下，吊桥放下来了！</p>
+            <span class="sr-only" id="workshop-story">画出的线变成了轨道。弹珠过了吊桥，搭上小车，再从鼓面上弹起。</span>
+            <ul aria-label="部分机关 · 玩具工坊">
+              <li><img width="200" height="146" src="../assets/adventure/parts/drawbridge.webp" alt="" loading="lazy"><span>多米诺吊桥</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/cart.webp" alt="" loading="lazy"><span>发条小车</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/drum.webp" alt="" loading="lazy"><span>弹跳鼓</span></li>
+            </ul>
           </div>
         </article>
-        <article class="aquarium">
-          <div class="spread wrap">
-            <h3>水族馆</h3>
-            <figure class="scene"><img src="../assets/aquarium-manta.webp" width="1000" height="496" alt="蝠鲼驮着蓝色弹珠，向水缸另一侧的轨道游去" loading="lazy"></figure>
-            <div class="stage-notes">
-              <p>轨道尽头，蝠鲼接你一程。</p>
-              <a href="../assets/zh-hans/aquarium-run.mp4" class="scene-link" data-film="aquarium">观看蝠鲼渡船演示</a>
-              <figure class="specimen"><img src="../assets/bubble-wheel.webp" width="400" height="292" loading="lazy" alt=""><figcaption>气泡水车</figcaption></figure>
-            </div>
+        <article id="aquarium" aria-labelledby="aquarium-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/aquarium.webp" src="../assets/adventure/aquarium.mp4" aria-label="游戏实录（无声） · 水族馆" aria-describedby="aquarium-story"></video>
+          <div class="scene">
+            <h3 id="aquarium-title"><span>水族馆</span></h3>
+            <p>在透明的水下隧道里和小鱼并肩前进。</p>
+            <span class="sr-only" id="aquarium-story">气泡带动水车，蓝色弹珠在水下隧道里跟着鱼群前进。</span>
+            <ul aria-label="部分机关 · 水族馆">
+              <li><img width="200" height="146" src="../assets/adventure/parts/tunnel.webp" alt="" loading="lazy"><span>水下隧道</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/manta-ferry.webp" alt="" loading="lazy"><span>蝠鲼渡船</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/jellyBounce.webp" alt="" loading="lazy"><span>水母弹跳</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="sky" aria-labelledby="sky-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/sky.webp" src="../assets/adventure/sky.mp4" aria-label="游戏实录（无声） · 云上游乐园" aria-describedby="sky-story"></video>
+          <div class="scene">
+            <h3 id="sky-title"><span>云上游乐园</span></h3>
+            <p>飞上云端，撑开降落伞慢慢飘下来。</p>
+            <span class="sr-only" id="sky-story">弹珠坐着风筝飞过山谷，打开降落伞缓缓落地。</span>
+            <ul aria-label="部分机关 · 云上游乐园">
+              <li><img width="200" height="146" src="../assets/adventure/parts/skyKite.webp" alt="" loading="lazy"><span>风筝渡运</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/skyChute.webp" alt="" loading="lazy"><span>降落伞</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/skySpiral.webp" alt="" loading="lazy"><span>彩虹螺旋</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="harbor" aria-labelledby="harbor-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/harbor.webp" src="../assets/adventure/harbor.mp4" aria-label="游戏实录（无声） · 机关港的灯塔" aria-describedby="harbor-story"></video>
+          <div class="scene">
+            <h3 id="harbor-title"><span>机关港的灯塔</span></h3>
+            <p>小船先出发了，弹珠能跳上去吗？</p>
+            <span class="sr-only" id="harbor-story">弹珠滚过浮桥，跳上已经离岸的小船。</span>
+            <ul aria-label="部分机关 · 机关港的灯塔">
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborPier.webp" alt="" loading="lazy"><span>水闸浮桥</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborBoat.webp" alt="" loading="lazy"><span>先行的小船</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborDock.webp" alt="" loading="lazy"><span>排水船坞</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="dragon" aria-labelledby="dragon-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/dragon.webp" src="../assets/adventure/dragon.mp4" aria-label="游戏实录（无声） · 瞌睡龙山谷" aria-describedby="dragon-story"></video>
+          <div class="scene">
+            <h3 id="dragon-title"><span>瞌睡龙山谷</span></h3>
+            <p>小松鼠把弹珠当成橡果抱走了！</p>
+            <span class="sr-only" id="dragon-story">小松鼠从龙背上抱走了弹珠，一旁的青蛙又把弹珠吞了下去。</span>
+            <ul aria-label="部分机关 · 瞌睡龙山谷">
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonSeeds.webp" alt="" loading="lazy"><span>松鼠认错了</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonHatch.webp" alt="" loading="lazy"><span>青蛙与神奇的蛋</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonPeel.webp" alt="" loading="lazy"><span>崩塌的鳞片桥</span></li>
+            </ul>
           </div>
         </article>
       </div>
     </section>
-    <section class="tips wrap" id="tips" aria-labelledby="tips-title">
-      <h2 id="tips-title">玩法提示</h2>
-      <div>
+    <section id="draw" aria-labelledby="how-title">
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+      <h2 class="section-title" id="how-title">玩法介绍</h2>
+      <ol>
+        <li><span aria-hidden="true">1</span>画出路线<img src="../assets/adventure/draw.webp" width="760" height="428" loading="lazy" alt="手指在工作台上画出一条弧线"></li>
+        <li><span aria-hidden="true">2</span>抬起手指<img src="../assets/adventure/built.webp" width="760" height="428" loading="lazy" alt="沿着弧线出现多米诺吊桥和发条小车"></li>
+        <li><span aria-hidden="true">3</span>点「开始滚动」<img src="../assets/adventure/roll.webp" width="760" height="428" loading="lazy" alt="从弹珠后面看它滚过吊桥"></li>
+      </ol>
+      <p class="hint">一共有70多种机关。轻点轨道，就能换上你喜欢的机关。</p>
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+    </section>
+    <section id="tips" aria-labelledby="faq-title">
+      <h2 class="section-title" id="faq-title">常见问题</h2>
+      <div class="answers">
         <details>
-          <summary>修改轨道</summary>
-          <p>从终点继续画就能延长轨道。点按轨道，可以换上适合该处的机关。</p>
+          <summary>Marble Run Sketchbook 是什么游戏？</summary>
+          <p>这是一款可以自己画轨道的3D弹珠游戏。5个舞台里有70多种机关，路线的长短和弯度会影响出现的机关。</p>
         </details>
         <details>
-          <summary>滚动时环顾四周</summary>
-          <p>在“从弹珠后面看”视角拖动屏幕即可环顾四周。切换到“从上方看”可查看整条轨道。</p>
+          <summary>可以自己选机关吗？</summary>
+          <p>可以。轻点一段轨道，就会显示适合装在这里的机关。选好后点「开始滚动」，看看弹珠会怎么走。</p>
         </details>
         <details>
-          <summary>保存轨道</summary>
-          <p>选择“保存当前轨道”即可保存在本机。回到同一场景，打开“已保存的轨道”就能再玩一次。</p>
+          <summary>能看到整条轨道吗？</summary>
+          <p>滚动时切换到「从上方看」，就能看到整条轨道。选择「从弹珠后面看」时，拖动屏幕还能欣赏两侧的风景。</p>
+        </details>
+        <details>
+          <summary>画好的轨道能保存吗？</summary>
+          <p>点「保存当前轨道」就能保存在设备上。回到同一个舞台，打开「已保存的轨道」就能再玩，也可以从终点接着画。</p>
+        </details>
+        <details>
+          <summary>在哪里下载？</summary>
+          <p>可在 <a href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=zh_CN">Google Play</a> 免费下载安卓版。游戏支持简体中文等8种语言。</p>
         </details>
       </div>
     </section>
-    <section class="closing wrap" id="android" aria-labelledby="end-title">
-      <img class="end-icon" src="../assets/app-icon.png" width="76" height="76" alt="" loading="lazy">
-      <h2 id="end-title" lang="en">Marble Run <i>Sketchbook</i></h2>
-      <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=zh_CN"><img src="../assets/zh-hans/google-play.png" alt="在 Google Play 下载" width="194" height="75" loading="lazy"></a>
+    <section id="android" aria-label="下载游戏">
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+      <h2><img src="../assets/app-icon.png" width="86" height="86" alt="" loading="lazy"><span lang="en">Marble Run<br>Sketchbook</span></h2>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=zh_CN"><img src="../assets/zh-hans/google-play.png" alt="在 Google Play 下载" width="194" height="75"></a>
     </section>
   </main>
-  <footer><div class="wrap"><a href="https://hinomaru-labs.com/en/">开发者 Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html">隐私政策</a></div></footer>
+  <footer><a href="https://hinomaru-labs.com/en/">开发者 Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html">隐私政策</a></footer>
 </body>
 </html>

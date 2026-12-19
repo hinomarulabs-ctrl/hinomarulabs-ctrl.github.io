@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f0df">
-  <title>Marble Run Sketchbook | 손끝으로 만드는 3D 구슬 굴리기 게임</title>
-  <meta name="description" content="손가락으로 선을 그리면 장치가 달린 3D 구슬 길이 펼쳐져요. 장난감 공방에서 도미노를 쓰러뜨리고, 수족관에서는 가오리 등에 올라타 보세요. Android에서 무료로 즐길 수 있어요.">
+  <meta name="theme-color" content="#c7edff">
+  <title>Marble Run Sketchbook | 직접 그려서 만드는 3D 구슬길</title>
+  <meta name="description" content="손가락으로 그린 길이 3D 구슬 코스가 돼요. 구슬 바로 뒤에서 다섯 무대를 달리며 70종 이상의 장치를 만나 보세요. 안드로이드에서 무료로 즐길 수 있어요.">
+  <meta name="robots" content="max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://hinomaru-labs.com/marble-run-sketchbook/ko/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/marble-run-sketchbook/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/marble-run-sketchbook/en/">
@@ -16,58 +17,122 @@
   <link rel="alternate" hreflang="pt-BR" href="https://hinomaru-labs.com/marble-run-sketchbook/pt-br/">
   <link rel="alternate" hreflang="hi" href="https://hinomaru-labs.com/marble-run-sketchbook/hi/">
   <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/marble-run-sketchbook/en/">
-  <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
-  <meta property="og:title" content="Marble Run Sketchbook | 손끝으로 만드는 3D 구슬 굴리기 게임">
-  <meta property="og:description" content="손가락으로 선을 그리면 장치가 달린 3D 구슬 길이 펼쳐져요. 장난감 공방에서 도미노를 쓰러뜨리고, 수족관에서는 가오리 등에 올라타 보세요. Android에서 무료로 즐길 수 있어요.">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://hinomaru-labs.com/marble-run-sketchbook/ko/">
-  <meta property="og:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/ko/share.jpg">
-  <meta property="og:image:alt" content="장난감 공방의 나무 레일 위를 구르는 줄무늬 구슬">
+  <meta property="og:site_name" content="Hinomaru Labs">
+  <meta property="og:title" content="그린 길이 모험이 돼요! | Marble Run Sketchbook">
+  <meta property="og:description" content="손가락으로 그린 길이 3D 구슬 코스가 돼요. 구슬 바로 뒤에서 다섯 무대를 달리며 70종 이상의 장치를 만나 보세요. 안드로이드에서 무료로 즐길 수 있어요.">
+  <meta property="og:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-ko.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="하늘에 떠 있는 섬을 잇는 나무 레일 위의 빨간 구슬">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-ko.jpg">
   <link rel="icon" href="../assets/app-icon.png" type="image/png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="../assets/adventure/blackhansans.woff2" as="font" crossorigin type="font/woff2">
+  <link rel="stylesheet" href="../adventure.css">
+  <link rel="stylesheet" href="../adventure-intl.css">
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "url": "https://hinomaru-labs.com/marble-run-sketchbook/ko/",
-  "name": "Marble Run Sketchbook | 손끝으로 만드는 3D 구슬 굴리기 게임",
-  "inLanguage": "ko",
-  "mainEntity": {
-    "@type": "MobileApplication",
-    "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android",
-    "name": "Marble Run Sketchbook",
-    "applicationCategory": "GameApplication",
-    "operatingSystem": "Android 8.0+",
-    "description": "손가락으로 선을 그리면 장치가 달린 3D 구슬 길이 펼쳐져요. 장난감 공방에서 도미노를 쓰러뜨리고, 수족관에서는 가오리 등에 올라타 보세요. Android에서 무료로 즐길 수 있어요.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Hinomaru Labs",
-      "url": "https://hinomaru-labs.com/en/"
-    },
-    "image": "https://hinomaru-labs.com/marble-run-sketchbook/assets/app-icon.png",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=ko",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "KRW",
-      "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=ko"
-    }
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://hinomaru-labs.com/#publisher",
+        "name": "Hinomaru Labs",
+        "url": "https://hinomaru-labs.com/"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://hinomaru-labs.com/marble-run-sketchbook/ko/#page",
+        "url": "https://hinomaru-labs.com/marble-run-sketchbook/ko/",
+        "name": "Marble Run Sketchbook | 직접 그려서 만드는 3D 구슬길",
+        "inLanguage": "ko",
+        "description": "손가락으로 그린 길이 3D 구슬 코스가 돼요. 구슬 바로 뒤에서 다섯 무대를 달리며 70종 이상의 장치를 만나 보세요. 안드로이드에서 무료로 즐길 수 있어요.",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/share-ko.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "mainEntity": {
+          "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android"
+        },
+        "publisher": {
+          "@id": "https://hinomaru-labs.com/#publisher"
+        }
+      },
+      {
+        "@type": [
+          "MobileApplication",
+          "VideoGame"
+        ],
+        "@id": "https://hinomaru-labs.com/marble-run-sketchbook/#android",
+        "name": "Marble Run Sketchbook",
+        "url": "https://hinomaru-labs.com/marble-run-sketchbook/ko/",
+        "description": "손가락으로 그린 길이 3D 구슬 코스가 돼요. 구슬 바로 뒤에서 다섯 무대를 달리며 70종 이상의 장치를 만나 보세요. 안드로이드에서 무료로 즐길 수 있어요.",
+        "image": "https://hinomaru-labs.com/marble-run-sketchbook/assets/app-icon.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Android",
+        "gamePlatform": "Android",
+        "inLanguage": [
+          "ja",
+          "en",
+          "zh-Hans",
+          "zh-Hant",
+          "ko",
+          "id",
+          "pt-BR",
+          "hi"
+        ],
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=ko",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&hl=ko"
+        },
+        "publisher": {
+          "@id": "https://hinomaru-labs.com/#publisher"
+        },
+        "screenshot": [
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/workshop.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/aquarium.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/sky.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/harbor.webp",
+          "https://hinomaru-labs.com/marble-run-sketchbook/assets/adventure/dragon.webp"
+        ],
+        "featureList": [
+          "손가락으로 코스 그리기",
+          "레일의 장치 바꾸기",
+          "기기에 코스 저장하기",
+          "구슬 뒤에서 보기와 위에서 보기 전환",
+          "장난감 공방",
+          "수족관",
+          "구름 위 놀이공원",
+          "장치 항구의 등대",
+          "잠꾸러기 용의 계곡"
+        ]
+      }
+    ]
   }
-}
   </script>
-  <script src="../stage.js" defer></script>
+  <script src="../adventure.js" defer></script>
 </head>
 <body id="top">
-  <a class="skip" href="#main">본문으로 건너뛰기</a>
-  <header class="masthead">
-    <a class="brand" href="#top" aria-label="Marble Run Sketchbook 홈">
-      <img src="../assets/app-icon.png" width="44" height="44" alt=""><span>Marble Run <i>Sketchbook</i></span>
-    </a>
-    <nav aria-label="페이지 메뉴"><a href="#draw">놀이 방법</a><a href="#worlds">무대</a>
-        <details class="languages">
-          <summary aria-label="언어 · 한국어"><span lang="ko" translate="no">한국어</span></summary>
-          <ul>
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header>
+    <a class="brand" href="#top"><img src="../assets/app-icon.png" width="54" height="54" alt=""><span lang="en">Marble Run Sketchbook</span></a>
+    <nav aria-label="주 메뉴">
+      <div class="links" id="links">
+        <a href="#draw">놀이 방법</a>
+        <a href="#worlds">다섯 무대</a>
+        <a href="#tips">자주 묻는 질문</a>
+      </div>
+      <details class="languages">
+        <summary aria-label="언어 선택 · 한국어"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>한국어</span></summary>
+        <ul>
               <li><a lang="ja" hreflang="ja" href="../">日本語</a></li>
               <li><a lang="en" hreflang="en" href="../en/">English</a></li>
               <li><a lang="zh-Hans" hreflang="zh-Hans" href="../zh-hans/">简体中文</a></li>
@@ -77,114 +142,144 @@
               <li><a lang="pt-BR" hreflang="pt-BR" href="../pt-br/">Português (Brasil)</a></li>
               <li><a lang="hi" hreflang="hi" href="../hi/">हिन्दी</a></li>
           </ul>
-        </details>
+      </details>
+      <button id="toggle" aria-label="메뉴" aria-controls="links" aria-expanded="false" hidden><span></span></button>
     </nav>
   </header>
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="headline">
+      <picture>
+        <source media="(max-width: 700px)" srcset="../assets/adventure/skyline-small.webp">
+        <img src="../assets/adventure/skyline.webp" alt="" width="1862" height="845" fetchpriority="high">
+      </picture>
       <div class="intro">
-        <p class="genre">손끝으로 만드는 3D 구슬 길</p>
-        <h1 id="hero-title"><span>길을 그리고,</span><span><em>구슬</em>을 따라가요.</span></h1>
-      </div>
-      <div class="exhibit">
-        <figure class="viewfinder">
-          <div class="lens" id="game-view">
-            <div class="film" id="view-workshop">
-              <video controls muted playsinline preload="none" width="960" height="576" poster="../assets/workshop-ride.webp" aria-label="장난감 공방 플레이 영상, 소리 없음" aria-describedby="workshop-story" src="../assets/ko/workshop-run.mp4"></video>
-              <button class="watch" type="button" hidden><span class="triangle" aria-hidden="true"></span>영상 재생 <small>11초</small></button>
-              <span class="visually-hidden" id="workshop-story">손가락으로 S자를 그리고 떼면 레일이 생겨요. ‘굴리기’를 누르면 도미노가 차례로 쓰러지고 다리가 내려와 구슬이 건너가요.</span>
-            </div>
-            <div class="film" id="view-aquarium" hidden>
-              <video controls muted playsinline preload="none" width="960" height="576" poster="../assets/aquarium-ride.webp" aria-label="수족관 플레이 영상, 소리 없음" aria-describedby="aquarium-story" src="../assets/ko/aquarium-run.mp4"></video>
-              <button class="watch" type="button" hidden><span class="triangle" aria-hidden="true"></span>영상 재생 <small>12초</small></button>
-              <span class="visually-hidden" id="aquarium-story">수조에 곡선을 그리면 두 레일 사이에 가오리가 나타나요. ‘굴리기’를 누르면 가오리가 구슬을 등에 태워 다음 레일까지 데려다줘요.</span>
-            </div>
-          </div>
-          <figcaption class="caption">
-            <div id="stage-story" aria-live="polite">
-              <span id="intro-workshop" class="film-detail"><img src="../assets/drawbridge.webp" width="222" height="162" alt="">도미노 도개교</span>
-              <span id="intro-aquarium" class="film-detail" hidden><img src="../assets/manta-ferry.webp" width="400" height="292" alt="">가오리 나룻배</span>
-            </div>
-            <div class="switch" role="group" aria-label="보고 싶은 무대 선택" hidden>
-              <button type="button" aria-controls="game-view stage-story" aria-pressed="true" data-view="workshop">장난감 공방</button>
-              <button type="button" aria-controls="game-view stage-story" aria-pressed="false" data-view="aquarium">수족관</button>
-            </div>
-          </figcaption>
-        </figure>
-      </div>
-      <div class="get-app">
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=ko"><img src="../assets/ko/google-play.png" alt="Google Play에서 다운로드" width="194" height="75"></a>
-        <span>Android에서 무료</span>
-      </div>
-    </section>
-    <section class="draw-section" id="draw" aria-labelledby="draw-title">
-      <div class="wrap">
-        <div class="section-intro">
-          <h2 id="draw-title">손을 떼면 장치가 나타나요.</h2>
-        </div>
-        <div class="comparison">
-          <figure class="stroke"><img src="../assets/draw-line.webp" width="960" height="434" loading="lazy" alt="나무 작업대에 손가락으로 그린 노란 S자 곡선"><figcaption>손가락으로 한 획.</figcaption></figure>
-          <figure class="built">
-            <div class="course-photo">
-              <img src="../assets/draw-course.webp" width="960" height="434" loading="lazy" alt="같은 S자 길에 도미노 도개교와 별 무늬 북이 놓인 모습">
-              <span class="part-label bridge-label" aria-hidden="true">도미노 도개교</span>
-              <span class="part-label drum-label" aria-hidden="true">통통 북</span>
-            </div>
-            <figcaption>준비되면 ‘굴리기’를 누르세요.</figcaption>
-          </figure>
+        <h1 id="headline"><span>그린 길이</span><br><em>모험이 돼요!<svg preserveAspectRatio="none" viewBox="0 0 284 38" aria-hidden="true"><path d="M5 29Q60 6 92 11Q101 12 83 29Q155 2 176 12Q179 14 163 28Q230 6 277 12"/></svg></em></h1>
+        <p>손을 떼면 장치가 가득!<br>내가 그린 길을 구슬과 함께 달려요.</p>
+        <div class="actions"><a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=ko"><img src="../assets/ko/google-play.png" alt="Google Play에서 다운로드" width="194" height="75"></a>
+          <a href="#worlds" class="watch"><span aria-hidden="true"></span>플레이 영상</a>
         </div>
       </div>
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
     </section>
-    <section class="worlds" id="worlds" aria-labelledby="worlds-title">
-      <h2 id="worlds-title" class="visually-hidden">두 가지 무대</h2>
-      <div class="world-grid">
-        <article class="workshop">
-          <div class="spread wrap">
-            <h3>장난감 공방</h3>
-            <figure class="scene"><img src="../assets/workshop-curve.webp" width="1000" height="492" alt="청록색 그릇 가장자리를 빙빙 도는 줄무늬 구슬" loading="lazy"><figcaption><span>소용돌이 그릇</span><span class="playing-caption">도미노 도개교</span></figcaption></figure>
-            <div class="stage-notes">
-              <p>마지막 도미노가 쓰러지면 다리가 내려와요.</p>
-              <a href="../assets/ko/workshop-run.mp4" class="scene-link" data-film="workshop">도미노 도개교 영상 보기</a>
-              <figure class="specimen"><img src="../assets/bucket.webp" width="222" height="162" loading="lazy" alt=""><figcaption>양동이 리프트</figcaption></figure>
-            </div>
+    <section class="worlds" id="worlds" aria-labelledby="world-title">
+      <h2 class="section-title" id="world-title">어디로 떠날까요?</h2>
+      <nav class="choices" aria-label="무대별 플레이 영상">
+        <a href="#workshop" aria-controls="workshop" aria-label="장난감 공방"><i aria-hidden="true"></i><span>장난감 공방</span></a>
+        <a href="#aquarium" aria-controls="aquarium" aria-label="수족관"><i aria-hidden="true"></i><span>수족관</span></a>
+        <a href="#sky" aria-controls="sky" aria-label="구름 위 놀이공원"><i aria-hidden="true"></i><span>구름 위 놀이공원</span></a>
+        <a href="#harbor" aria-controls="harbor" aria-label="장치 항구의 등대"><i aria-hidden="true"></i><span>장치 항구의 등대</span></a>
+        <a href="#dragon" aria-controls="dragon" aria-label="잠꾸러기 용의 계곡"><i aria-hidden="true"></i><span>잠꾸러기 용의 계곡</span></a>
+      </nav>
+      <div class="theater">
+        <article id="workshop" aria-labelledby="workshop-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/workshop.webp" src="../assets/adventure/workshop.mp4" aria-label="플레이 영상 (소리 없음) · 장난감 공방" aria-describedby="workshop-story"></video>
+          <div class="scene">
+            <h3 id="workshop-title"><span>장난감 공방</span></h3>
+            <p>마지막 도미노가 쓰러지면 다리가 내려와요.</p>
+            <span class="sr-only" id="workshop-story">그린 선을 따라 레일이 생겨요. 구슬이 다리를 건너 수레를 타고 북 위로 튀어 올라요.</span>
+            <ul aria-label="대표 장치 · 장난감 공방">
+              <li><img width="200" height="146" src="../assets/adventure/parts/drawbridge.webp" alt="" loading="lazy"><span>도미노 도개교</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/cart.webp" alt="" loading="lazy"><span>태엽 수레</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/drum.webp" alt="" loading="lazy"><span>통통 북</span></li>
+            </ul>
           </div>
         </article>
-        <article class="aquarium">
-          <div class="spread wrap">
-            <h3>수족관</h3>
-            <figure class="scene"><img src="../assets/aquarium-manta.webp" width="1000" height="496" alt="수조 안에서 파란 구슬을 등에 태우고 다음 레일로 향하는 가오리" loading="lazy"></figure>
-            <div class="stage-notes">
-              <p>레일이 끝나는 곳에서 가오리 등에 올라타요.</p>
-              <a href="../assets/ko/aquarium-run.mp4" class="scene-link" data-film="aquarium">가오리 나룻배 영상 보기</a>
-              <figure class="specimen"><img src="../assets/bubble-wheel.webp" width="400" height="292" loading="lazy" alt=""><figcaption>거품 물레방아</figcaption></figure>
-            </div>
+        <article id="aquarium" aria-labelledby="aquarium-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/aquarium.webp" src="../assets/adventure/aquarium.mp4" aria-label="플레이 영상 (소리 없음) · 수족관" aria-describedby="aquarium-story"></video>
+          <div class="scene">
+            <h3 id="aquarium-title"><span>수족관</span></h3>
+            <p>투명한 터널에서 물고기와 나란히 달려요.</p>
+            <span class="sr-only" id="aquarium-story">물거품이 수차를 돌려요. 파란 구슬이 물고기 옆으로 수중 터널을 지나가요.</span>
+            <ul aria-label="대표 장치 · 수족관">
+              <li><img width="200" height="146" src="../assets/adventure/parts/tunnel.webp" alt="" loading="lazy"><span>수중 터널</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/manta-ferry.webp" alt="" loading="lazy"><span>가오리 나룻배</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/jellyBounce.webp" alt="" loading="lazy"><span>해파리 점프</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="sky" aria-labelledby="sky-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/sky.webp" src="../assets/adventure/sky.mp4" aria-label="플레이 영상 (소리 없음) · 구름 위 놀이공원" aria-describedby="sky-story"></video>
+          <div class="scene">
+            <h3 id="sky-title"><span>구름 위 놀이공원</span></h3>
+            <p>구름 위에서 낙하산을 펴고 사뿐히 착지!</p>
+            <span class="sr-only" id="sky-story">연을 타고 골짜기를 건넌 구슬이 낙하산을 타고 내려와요.</span>
+            <ul aria-label="대표 장치 · 구름 위 놀이공원">
+              <li><img width="200" height="146" src="../assets/adventure/parts/skyKite.webp" alt="" loading="lazy"><span>연 타고 건너기</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/skyChute.webp" alt="" loading="lazy"><span>낙하산</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/skySpiral.webp" alt="" loading="lazy"><span>무지개 나선</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="harbor" aria-labelledby="harbor-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/harbor.webp" src="../assets/adventure/harbor.mp4" aria-label="플레이 영상 (소리 없음) · 장치 항구의 등대" aria-describedby="harbor-story"></video>
+          <div class="scene">
+            <h3 id="harbor-title"><span>장치 항구의 등대</span></h3>
+            <p>먼저 떠난 나룻배 위로 뛰어들 수 있을까요?</p>
+            <span class="sr-only" id="harbor-story">구슬이 부두를 건너 먼저 출발한 나룻배 위로 뛰어올라요.</span>
+            <ul aria-label="대표 장치 · 장치 항구의 등대">
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborPier.webp" alt="" loading="lazy"><span>수문 부두</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborBoat.webp" alt="" loading="lazy"><span>앞서가는 나룻배</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/harborDock.webp" alt="" loading="lazy"><span>배수 도크</span></li>
+            </ul>
+          </div>
+        </article>
+        <article id="dragon" aria-labelledby="dragon-title">
+          <video controls muted playsinline loop preload="none" width="1024" height="576" poster="../assets/adventure/dragon.webp" src="../assets/adventure/dragon.mp4" aria-label="플레이 영상 (소리 없음) · 잠꾸러기 용의 계곡" aria-describedby="dragon-story"></video>
+          <div class="scene">
+            <h3 id="dragon-title"><span>잠꾸러기 용의 계곡</span></h3>
+            <p>다람쥐가 구슬을 도토리로 착각했어요!</p>
+            <span class="sr-only" id="dragon-story">용의 등에서 다람쥐가 가져간 구슬을 개구리가 꿀꺽 삼켜요.</span>
+            <ul aria-label="대표 장치 · 잠꾸러기 용의 계곡">
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonSeeds.webp" alt="" loading="lazy"><span>다람쥐의 착각</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonHatch.webp" alt="" loading="lazy"><span>개구리와 신비한 알</span></li>
+              <li><img width="200" height="146" src="../assets/adventure/parts/dragonPeel.webp" alt="" loading="lazy"><span>무너지는 비늘 다리</span></li>
+            </ul>
           </div>
         </article>
       </div>
     </section>
-    <section class="tips wrap" id="tips" aria-labelledby="tips-title">
-      <h2 id="tips-title">놀이 팁</h2>
-      <div>
+    <section id="draw" aria-labelledby="how-title">
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+      <h2 class="section-title" id="how-title">놀이 방법</h2>
+      <ol>
+        <li><span aria-hidden="true">1</span>길을 그려요<img src="../assets/adventure/draw.webp" width="760" height="428" loading="lazy" alt="작업대 위에 손가락으로 그린 곡선"></li>
+        <li><span aria-hidden="true">2</span>손을 떼요<img src="../assets/adventure/built.webp" width="760" height="428" loading="lazy" alt="그린 선을 따라 도미노 도개교와 태엽 수레가 등장하는 모습"></li>
+        <li><span aria-hidden="true">3</span>‘굴리기’를 눌러요<img src="../assets/adventure/roll.webp" width="760" height="428" loading="lazy" alt="구슬 바로 뒤에서 본 다리를 건너는 장면"></li>
+      </ol>
+      <p class="hint">장치는 모두 70종 이상! 레일을 눌러 마음에 드는 장치로 바꿔 보세요.</p>
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+    </section>
+    <section id="tips" aria-labelledby="faq-title">
+      <h2 class="section-title" id="faq-title">자주 묻는 질문</h2>
+      <div class="answers">
         <details>
-          <summary>코스 바꾸기</summary>
-          <p>도착점에서 이어 그리면 길이 늘어나요. 레일을 누르면 그 자리에 맞는 장치로 바꿀 수 있어요.</p>
+          <summary>어떤 게임인가요?</summary>
+          <p>Marble Run Sketchbook은 직접 그린 길을 따라 구슬을 굴리는 3D 게임이에요. 다섯 무대에서 70종 이상의 장치를 만날 수 있어요. 선의 길이와 휘어진 정도에 따라 나오는 장치가 달라져요.</p>
         </details>
         <details>
-          <summary>구르면서 둘러보기</summary>
-          <p>‘구슬 뒤에서 보기’에서 화면을 드래그하면 주변을 둘러볼 수 있어요. 코스 전체는 ‘위에서 보기’로 확인하세요.</p>
+          <summary>장치를 직접 고를 수 있나요?</summary>
+          <p>네. 레일을 누르면 그 자리에 놓을 수 있는 장치가 나와요. 원하는 장치로 바꾸고 ‘굴리기’를 눌러 보세요.</p>
         </details>
         <details>
-          <summary>코스 저장하기</summary>
-          <p>‘현재 코스 저장’을 누르면 기기에 저장돼요. 같은 무대에서 ‘저장한 코스’를 열어 다시 굴려 보세요.</p>
+          <summary>코스 전체를 볼 수 있나요?</summary>
+          <p>달리는 중에 ‘위에서 보기’를 선택하면 코스 전체를 볼 수 있어요. ‘구슬 뒤에서 보기’에서는 화면을 드래그해서 주변을 둘러볼 수 있어요.</p>
+        </details>
+        <details>
+          <summary>만든 코스를 저장할 수 있나요?</summary>
+          <p>‘현재 코스 저장’을 누르면 기기에 저장돼요. 같은 무대의 ‘저장한 코스’에서 다시 열어 구슬을 굴리거나 도착점부터 길을 이어 그려 보세요.</p>
+        </details>
+        <details>
+          <summary>어디에서 다운로드하나요?</summary>
+          <p><a href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=ko">Google Play</a>에서 안드로이드 버전을 무료로 다운로드할 수 있어요. 한국어를 포함한 8개 언어를 지원해요.</p>
         </details>
       </div>
     </section>
-    <section class="closing wrap" id="android" aria-labelledby="end-title">
-      <img class="end-icon" src="../assets/app-icon.png" width="76" height="76" alt="" loading="lazy">
-      <h2 id="end-title" lang="en">Marble Run <i>Sketchbook</i></h2>
-      <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=ko"><img src="../assets/ko/google-play.png" alt="Google Play에서 다운로드" width="194" height="75" loading="lazy"></a>
+    <section id="android" aria-label="다운로드">
+      <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q116 54 245 21 T490 17 T710 21 T925 23 T1120 30 T1310 17 Q1380 0 1440 11V55H0Z"/></svg>
+      <h2><img src="../assets/app-icon.png" width="86" height="86" alt="" loading="lazy"><span lang="en">Marble Run<br>Sketchbook</span></h2>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.marbletrip&amp;hl=ko"><img src="../assets/ko/google-play.png" alt="Google Play에서 다운로드" width="194" height="75"></a>
     </section>
   </main>
-  <footer><div class="wrap"><a href="https://hinomaru-labs.com/en/">개발사 Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html">개인정보 처리방침</a></div></footer>
+  <footer><a href="https://hinomaru-labs.com/en/">개발사 Hinomaru Labs</a><a href="https://hinomaru-labs.com/privacy.html">개인정보 처리방침</a></footer>
 </body>
 </html>
