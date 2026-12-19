@@ -2,11 +2,11 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102438">
-  <title>全球薪資地圖｜全球年薪比較與各國平均薪資排行</title>
-  <meta name="description" content="把你的稅前年薪放到全球比較，查詢76國平均薪資排行，用匯率或物價比較差異，並追蹤年薪變化。免費 Android App。">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>全球薪資地圖｜年薪比較、薪資金字塔與76國平均薪資排行</title>
+  <meta name="description" content="在台灣年薪75萬，全球大約排第幾？透過薪資金字塔，看懂自己在100人中的落點。免費查詢76國平均薪資排行，依匯率或購買力比較33國年薪，記錄加薪與轉職前後的變化。">
   <meta name="robots" content="max-image-preview:large">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://hinomaru-labs.com/world-salary-map/zh-tw/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/world-salary-map/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/world-salary-map/en/">
@@ -18,32 +18,45 @@
   <meta property="og:locale:alternate" content="ja_JP">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
-  <meta property="og:site_name" content="全球薪資地圖">
-  <meta property="og:title" content="我的年薪，放到全世界算高還是低？ | 全球薪資地圖">
-  <meta property="og:description" content="和全球薪資基準比較，看看你的稅前年薪大約落在哪裡。 查詢各國平均薪資排行，也能追蹤自己的年薪變化。">
   <meta property="og:url" content="https://hinomaru-labs.com/world-salary-map/zh-tw/">
+  <meta property="og:site_name" content="全球薪資地圖">
+  <meta property="og:title" content="你的年薪，全球排第幾？｜全球薪資地圖">
+  <meta property="og:description" content="在台灣年薪75萬，全球大約排第幾？透過薪資金字塔，看懂自己在100人中的落點。免費查詢76國平均薪資排行，依匯率或購買力比較33國年薪，記錄加薪與轉職前後的變化。">
   <meta property="og:image" content="https://hinomaru-labs.com/world-salary-map/assets/zh-tw/social.jpg">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="500">
-  <meta property="og:image:alt" content="全球薪資地圖 — 我的年薪，放到全世界算高還是低？">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="全球薪資地圖，看看你的年薪在全球排第幾">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="我的年薪，放到全世界算高還是低？ | 全球薪資地圖">
-  <meta name="twitter:description" content="和全球薪資基準比較，看看你的稅前年薪大約落在哪裡。 查詢各國平均薪資排行，也能追蹤自己的年薪變化。">
-  <meta name="twitter:image" content="https://hinomaru-labs.com/world-salary-map/assets/zh-tw/social.jpg">
-  <link rel="icon" type="image/png" href="../assets/icon.png">
-  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <link rel="icon" href="../assets/ja/icon.png">
+  <link rel="apple-touch-icon" href="../assets/ja/icon.png">
+
   <link rel="stylesheet" href="../styles.css">
-  <script type="application/ld+json">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "MobileApplication",
+      "@id": "https://hinomaru-labs.com/world-salary-map/zh-tw/#app",
       "name": "全球薪資地圖",
       "alternateName": "World Salary Map",
-      "description": "把你的稅前年薪放到全球比較，查詢76國平均薪資排行，用匯率或物價比較差異，並追蹤年薪變化。免費 Android App。",
+      "description": "在台灣年薪75萬，全球大約排第幾？透過薪資金字塔，看懂自己在100人中的落點。免費查詢76國平均薪資排行，依匯率或購買力比較33國年薪，記錄加薪與轉職前後的變化。",
       "url": "https://hinomaru-labs.com/world-salary-map/zh-tw/",
-      "operatingSystem": "Android",
       "applicationCategory": "UtilitiesApplication",
-      "inLanguage": "zh-Hant",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "ja",
+        "en",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "image": "https://hinomaru-labs.com/world-salary-map/assets/ja/icon.png",
+      "screenshot": "https://hinomaru-labs.com/world-salary-map/assets/zh-tw/result.webp",
+      "featureList": [
+        "各國平均薪資排行",
+        "比較匯率與購買力",
+        "記錄每次加薪",
+        "分享薪資金字塔"
+      ],
       "installUrl": "https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile&hl=zh_TW",
       "publisher": {
         "@type": "Organization",
@@ -56,35 +69,123 @@
         "priceCurrency": "TWD",
         "url": "https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile&hl=zh_TW"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://hinomaru-labs.com/world-salary-map/zh-tw/#page",
+      "url": "https://hinomaru-labs.com/world-salary-map/zh-tw/",
+      "inLanguage": "zh-Hant",
+      "name": "全球薪資地圖｜年薪比較、薪資金字塔與76國平均薪資排行",
+      "description": "在台灣年薪75萬，全球大約排第幾？透過薪資金字塔，看懂自己在100人中的落點。免費查詢76國平均薪資排行，依匯率或購買力比較33國年薪，記錄加薪與轉職前後的變化。",
+      "mainEntity": {
+        "@id": "https://hinomaru-labs.com/world-salary-map/zh-tw/#app"
+      },
+      "hasPart": {
+        "@id": "https://hinomaru-labs.com/world-salary-map/zh-tw/#faq"
+      },
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "國際勞工組織《2024–25年全球薪資報告》第7章",
+          "url": "https://www.ilo.org/sites/default/files/2024-11/GWR-2024_Layout_E_RGB_Web.pdf"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "ILOSTAT 平均月薪",
+          "url": "https://rplumber.ilo.org/dataexplorer/?id=EAR_EMTA_SEX_CUR_NB_A&lang=en"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "OECD 平均年薪",
+          "url": "https://www.oecd.org/en/data/indicators/average-annual-wages.html"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "世界銀行購買力平價",
+          "url": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PP"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "日本國稅廳民間薪資統計",
+          "url": "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/minkan.htm"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://hinomaru-labs.com/world-salary-map/zh-tw/#faq",
+      "inLanguage": "zh-Hant",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "在台灣年薪75萬，全球大約排第幾？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "假設你住在台灣，稅前年薪新台幣75萬元。把國際勞工組織的薪資分布換算成100人，薪水由高到低排，你大約在第10〜25名。這是依統計資料估算的區間，無法代表全球所有人的實際收入排名。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "年薪要填稅前薪資還是實領金額？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "請填寫包含年終和獎金的稅前年薪，也就是扣除所得稅、勞健保等費用前的全年薪資。選擇居住國家或地區，再選領薪幣別。App 支援127種貨幣。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "哪個國家的平均年薪最接近75萬？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "依台灣物價換算，日本的平均年薪約為新台幣726,858元，在 OECD 的33國比較中最接近75萬元。另一份76國平均薪資排行採用國際勞工組織的資料，兩者涵蓋的國家不同。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "別人看得到我的年薪嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "年薪在你的裝置上計算，只有主動儲存才會留下紀錄。分享圖片或文字時，預設會隱藏年薪金額，送出前可先預覽。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "要付費或註冊嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "免費使用，免註冊、免登入。不輸入自己的年薪也能查看各國平均薪資排行。App 內有橫幅廣告，開啟時也可能顯示廣告。"
+          }
+        }
+      ]
     }
-  </script>
+  ]
+}</script>
+  <script defer src="../app.js"></script>
+  <noscript><style>.amounts,.showcase{display:none}@media(min-width:701px){.features-inner{display:block}.feature-body .feature-shot{display:block;width:210px;margin:auto}.feature-body .feature-image{display:block;margin-bottom:18px}}</style></noscript>
 </head>
 <body id="top">
-  <svg class="icon-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="play-mark" viewBox="0 0 24 24">
-      <path fill="#4285f4" d="M2 3.4v17.2c0 .54.18 1 .49 1.28L13 11.99 2.49 2.1A1.9 1.9 0 0 0 2 3.4Z"/>
-      <path fill="#34a853" d="M2.49 2.1c.48-.43 1.22-.46 1.97-.03l13.01 7.39L13 12 2.49 2.1Z"/>
-      <path fill="#fbbc04" d="m17.47 9.46 3.78 2.15c.73.41.73.99 0 1.4l-3.78 2.15L13 12l4.47-2.54Z"/>
-      <path fill="#ea4335" d="M2.49 21.88c.48.43 1.22.46 1.97.03l13.01-6.75L13 12 2.49 21.88Z"/>
-    </symbol>
-    <symbol id="arrow-right" viewBox="0 0 24 24">
-      <path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
-    </symbol>
+  <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg" width="0" height="0">
+    <defs>
+      <linearGradient id="ice-left" x2="100%" y2="65%"><stop stop-color="#fcffff"/><stop offset="1" stop-color="#b2d9ff"/></linearGradient>
+      <linearGradient id="ice-right" x2="95%" y2="30%"><stop stop-color="#c0e6ff"/><stop offset="1" stop-color="#81b4f6"/></linearGradient>
+      <linearGradient id="ice-top"><stop stop-color="#fff"/><stop offset="1" stop-color="#d4f3ff"/></linearGradient>
+      <linearGradient id="blue-left" x2="85%" y2="50%"><stop stop-color="#37b8ff"/><stop offset="1" stop-color="#0542ff"/></linearGradient>
+      <linearGradient id="blue-right" x2="100%" y2="70%"><stop stop-color="#0b59ff"/><stop offset="1" stop-color="#0019bf"/></linearGradient>
+      <linearGradient id="blue-top"><stop stop-color="#9af5ff"/><stop offset="1" stop-color="#067fff"/></linearGradient>
+      <symbol id="ranking" viewBox="0 0 24 24"><path d="M8 20V5h8v15M8 11H3v9h18v-7h-5M11 9l1-1v4"/></symbol>
+      <symbol id="averages" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+      <symbol id="persist" viewBox="0 0 24 24"><path d="m3 18 6-7 5 3 7-10M15 4h6v6"/></symbol>
+      <symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 11 6-5M9 13l6 5"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18M4 13l8 8 8-8"/></symbol>
+    </defs>
   </svg>
-  <a class="skip-link" href="#main">跳至主要內容</a>
-  <header class="site-header">
-    <div class="header-inner shell">
-      <a class="brand" href="#top">
-        <img src="../assets/icon.png" alt="" width="44" height="44">
-        <span>全球薪資地圖</span>
-      </a>
-      <nav class="site-nav" aria-label="頁面導覽">
-        <a class="section-link" href="#features">功能</a>
-        <a class="section-link" href="#data">資料來源</a>
-        <a class="store-link store-link-outline" href="https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile&amp;hl=zh_TW">
-          <svg aria-hidden="true"><use href="#play-mark"/></svg>
-          <span>前往 Google Play</span>
-        </a>
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header>
+    <div class="shell header">
+      <a class="brand" href="#top"><img src="../assets/ja/icon.png" alt="" width="48" height="48">全球薪資地圖</a>
+      <nav aria-label="頁面導覽">
+        <a href="#examples">年薪範例</a><a href="#features">App 功能</a><a href="#data">資料來源</a><a href="#faq">常見問題</a>
+      </nav>
         <details class="language-menu">
           <summary aria-label="選擇語言 · 繁體中文">
             <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-2.5 2.7-3.8 5.6-3.8 9s1.3 6.3 3.8 9c2.5-2.7 3.8-5.6 3.8-9S14.5 5.7 12 3Z"/></svg>
@@ -97,120 +198,260 @@
               <li><a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a></li>
           </ul>
         </details>
-      </nav>
+      <button class="menu" aria-label="開啟選單" data-open="開啟選單" data-close="關閉選單" aria-expanded="false" aria-controls="mobile-nav" hidden><span></span></button>
+      <nav id="mobile-nav" aria-label="頁面導覽" hidden></nav>
     </div>
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-inner shell">
-        <div class="hero-copy">
-          <h1 id="hero-title">
-            <span>我的年薪，</span>
-            <span class="hero-highlight">放到全世界算高還是低？</span>
-          </h1>
-          <p class="hero-description">和全球薪資基準比較，看看你的稅前年薪大約落在哪裡。<br class="desktop-break"> 查詢各國平均薪資排行，也能追蹤自己的年薪變化。</p>
-          <a class="store-link store-link-primary hero-store" href="https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile&amp;hl=zh_TW">
-            <svg aria-hidden="true"><use href="#play-mark"/></svg>
-            <span>前往 Google Play</span>
-          </a>
-          <p class="hero-note">免費 · 免登入</p>
+      <img class="world" src="../assets/asia.webp" width="1536" height="1024" alt="" fetchpriority="high">
+      <div class="shell hero-inner">
+        <div class="copy">
+          <h1 id="hero-title">你的年薪，<br><em>全球排第幾？</em></h1>
+          <p>從全球薪資金字塔，看懂自己的年薪落點。<br>薪水由高到低排，看看你在100人中排第幾。</p>
+          <div class="actions">
+            <a href="https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile&amp;hl=zh_TW" class="store"><img src="../assets/zh-tw/play.png" width="646" height="250" alt="在 Google Play 下載"></a>
+            <a href="#examples" class="example-link">查看範例<svg aria-hidden="true"><use href="#down"/></svg></a>
+            <p class="free">免費使用 · 免註冊</p>
+          </div>
         </div>
-        <div class="hero-visual">
-          <img class="earth" src="../assets/hero-earth.webp" alt="" width="1152" height="1152" decoding="async" aria-hidden="true">
-          <figure class="hero-figure">
-            <div class="device">
-              <div class="device-screen">
-                <img src="../assets/zh-tw/comparison.webp" alt="全球薪資基準比較。居住台灣、年薪新台幣90萬元的範例，將薪資基準比作100人，約落在前5到10名的區間。" width="700" height="1050" fetchpriority="high">
-              </div>
-            </div>
-            <figcaption>比較範例：台灣 · 稅前年薪新台幣90萬元</figcaption>
-          </figure>
+        <div class="device">
+          <a class="phone zoom" href="../assets/zh-tw/result.webp" aria-label="放大年薪金字塔"><img src="../assets/zh-tw/result.webp" width="780" height="1692" fetchpriority="high" alt="住在台灣，稅前年薪新台幣75萬元，在全球薪資參考分布中約排第10到25名。"></a>
         </div>
       </div>
     </section>
 
-    <section class="features" id="features" aria-labelledby="features-title">
-      <div class="shell">
-        <h2 id="features-title">從三個角度看年薪</h2>
-        <div class="feature-grid">
-          <article class="feature">
-            <div class="feature-index" aria-hidden="true">01</div>
-            <h3>查詢各國平均薪資</h3>
-            <p>查看76國的平均年薪，依薪資由高到低或由低到高排序，也可以搜尋國家名稱。</p>
-            <div class="feature-image">
-              <img src="../assets/zh-tw/ranking.webp" alt="各國平均薪資排行，可切換排序方向並搜尋國家名稱。" width="760" height="824" loading="lazy" decoding="async">
-            </div>
-          </article>
-          <article class="feature">
-            <div class="feature-index" aria-hidden="true">02</div>
-            <h3>用匯率與物價比較</h3>
-            <p>在年度平均匯率換算和納入當地物價的比較之間切換。</p>
-            <div class="feature-image">
-              <img src="../assets/zh-tw/countries.webp" alt="以新台幣顯示美國平均年薪的比較畫面，可切換匯率換算和物價比較。" width="760" height="824" loading="lazy" decoding="async">
-            </div>
-          </article>
-          <article class="feature">
-            <div class="feature-index" aria-hidden="true">03</div>
-            <h3>追蹤你的年薪變化</h3>
-            <p>加薪或轉職後，把年薪記在裝置上，再用圖表回顧變化。</p>
-            <div class="feature-image">
-              <img src="../assets/zh-tw/journal.webp" alt="年薪紀錄畫面，顯示多筆年薪紀錄及變化折線圖。" width="760" height="824" loading="lazy" decoding="async">
-            </div>
-          </article>
-        </div>
-
-        <aside class="data-band" id="data" aria-labelledby="data-title">
-          <h2 id="data-title">資料來源</h2>
-          <div>
-            <p>全球薪資比較採用國際勞工組織的《全球工資報告》，並將居住國家或地區的物價納入考量。各國平均薪資排行使用 ILOSTAT 2024 年的平均月薪，乘以 12 換算成年薪。貨幣換算採用比較年份的年度平均匯率。</p>
-            <ul class="source-links" aria-label="主要資料來源">
-              <li><a href="https://www.ilo.org/sites/default/files/2024-11/GWR-2024_Layout_E_RGB_Web.pdf">國際勞工組織《全球工資報告》</a></li>
-              <li><a href="https://rplumber.ilo.org/dataexplorer/?id=EAR_EMTA_SEX_CUR_NB_A&amp;lang=en">ILOSTAT</a></li>
-              <li><a href="https://www.oecd.org/en/data/indicators/average-annual-wages.html">OECD</a></li>
-              <li><a href="https://data.worldbank.org/indicator/PA.NUS.FCRF">世界銀行</a></li>
-            </ul>
-          </div>
-        </aside>
-
-        <section class="faq" aria-labelledby="faq-title">
-          <h2 id="faq-title">年薪比較常見問題</h2>
-          <dl>
-            <div>
-              <dt>住在台灣、年薪新台幣90萬元，放到全世界大約在哪裡？</dt>
-              <dd>在 App 的範例中，把公開統計的薪資基準比作100人，居住台灣、年薪新台幣90萬元約落在前5到10名的區間。這個估算已將居住地的物價納入考量。</dd>
-            </div>
-            <div>
-              <dt>可以直接看各國平均薪資排行嗎？</dt>
-              <dd>可以。排行收錄76國的2024年資料，能依薪資高低排序或搜尋國家名稱，開啟排行就能查詢。</dd>
-            </div>
-            <div>
-              <dt>全球薪資地圖需要付費嗎？</dt>
-              <dd>Android App 可免費使用，內含橫幅廣告。比較和紀錄年薪都不必登入。</dd>
-            </div>
-          </dl>
-        </section>
+    <section id="examples" class="shell examples" aria-labelledby="case-heading">
+      <h2 id="case-heading">在台灣年薪<em><span id="amount">75萬元</span></em>排第幾？</h2>
+      <fieldset class="amounts"><legend class="sr-only">選擇稅前年薪（新台幣）</legend>
+<input class="sr-only" type="radio" name="salary" aria-controls="case-0" id="amount-0" value="36萬元" ><label for="amount-0">36萬元</label>
+<input class="sr-only" type="radio" name="salary" aria-controls="case-1" id="amount-1" value="75萬元" checked><label for="amount-1">75萬元</label>
+<input class="sr-only" type="radio" name="salary" aria-controls="case-2" id="amount-2" value="100萬元" ><label for="amount-2">100萬元</label>
+<input class="sr-only" type="radio" name="salary" aria-controls="case-3" id="amount-3" value="150萬元" ><label for="amount-3">150萬元</label>
+      </fieldset>
+      <div aria-live="polite" aria-atomic="true" class="results">
+<article class="case" id="case-0" hidden>
+      <h3 class="sr-only">住在台灣，稅前年薪新台幣36萬元</h3>
+      <svg class="pyramid" aria-hidden="true" viewBox="0 -3 320 294"><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="160,0 160,0 160,0 160,0" fill="url(#ice-top)"/>
+      <polygon points="160,0 160,0 156.846,47.1855 135.1,41.5" fill="url(#ice-left)"/>
+      <polygon points="160,0 160,0 184.9,41.5 156.846,47.1855" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="129.4,51 163.57,47.94 190.6,51 156.124,57.987" fill="url(#ice-top)"/>
+      <polygon points="129.4,51 156.124,57.987 152.97,105.1725 104.5,92.5" fill="url(#ice-left)"/>
+      <polygon points="156.124,57.987 190.6,51 215.5,92.5 152.97,105.1725" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="98.80000000000001,102 167.14,95.88 221.2,102 152.248,115.974" fill="url(#blue-top)"/>
+      <polygon points="98.80000000000001,102 152.248,115.974 149.094,163.1595 73.9,143.5" fill="url(#blue-left)"/>
+      <polygon points="152.248,115.974 221.2,102 246.1,143.5 149.094,163.1595" fill="url(#blue-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="68.2,153 170.71,143.82 251.8,153 148.372,173.961" fill="url(#ice-top)"/>
+      <polygon points="68.2,153 148.372,173.961 145.218,221.1465 43.30000000000001,194.5" fill="url(#ice-left)"/>
+      <polygon points="148.372,173.961 251.8,153 276.7,194.5 145.218,221.1465" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="37.60000000000001,204 174.28,191.76 282.4,204 144.496,231.948" fill="url(#ice-top)"/>
+      <polygon points="37.60000000000001,204 144.496,231.948 141.34199999999998,279.1335 12.700000000000017,245.5" fill="url(#ice-left)"/>
+      <polygon points="144.496,231.948 282.4,204 307.29999999999995,245.5 141.34199999999998,279.1335" fill="url(#ice-right)"/>
+    </g></svg>
+      <div class="rank"><p>100人中，由高到低約排第</p><strong>25〜50<small>名</small></strong><p class="levels">全球薪資金字塔 · 中間層</p></div>
+      <div class="nearest"><p>平均年薪最接近的國家</p>
+        <strong><img src="../assets/zh-tw/MX.svg" alt="" width="40" height="40">墨西哥</strong>
+        <p class="mean">依台灣物價約<b>354,330</b>元</p></div>
+    </article>
+<article class="case" id="case-1" >
+      <h3 class="sr-only">住在台灣，稅前年薪新台幣75萬元</h3>
+      <svg class="pyramid" aria-hidden="true" viewBox="0 -3 320 294"><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="160,0 160,0 160,0 160,0" fill="url(#ice-top)"/>
+      <polygon points="160,0 160,0 156.846,47.1855 135.1,41.5" fill="url(#ice-left)"/>
+      <polygon points="160,0 160,0 184.9,41.5 156.846,47.1855" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="129.4,51 163.57,47.94 190.6,51 156.124,57.987" fill="url(#blue-top)"/>
+      <polygon points="129.4,51 156.124,57.987 152.97,105.1725 104.5,92.5" fill="url(#blue-left)"/>
+      <polygon points="156.124,57.987 190.6,51 215.5,92.5 152.97,105.1725" fill="url(#blue-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="98.80000000000001,102 167.14,95.88 221.2,102 152.248,115.974" fill="url(#ice-top)"/>
+      <polygon points="98.80000000000001,102 152.248,115.974 149.094,163.1595 73.9,143.5" fill="url(#ice-left)"/>
+      <polygon points="152.248,115.974 221.2,102 246.1,143.5 149.094,163.1595" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="68.2,153 170.71,143.82 251.8,153 148.372,173.961" fill="url(#ice-top)"/>
+      <polygon points="68.2,153 148.372,173.961 145.218,221.1465 43.30000000000001,194.5" fill="url(#ice-left)"/>
+      <polygon points="148.372,173.961 251.8,153 276.7,194.5 145.218,221.1465" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="37.60000000000001,204 174.28,191.76 282.4,204 144.496,231.948" fill="url(#ice-top)"/>
+      <polygon points="37.60000000000001,204 144.496,231.948 141.34199999999998,279.1335 12.700000000000017,245.5" fill="url(#ice-left)"/>
+      <polygon points="144.496,231.948 282.4,204 307.29999999999995,245.5 141.34199999999998,279.1335" fill="url(#ice-right)"/>
+    </g></svg>
+      <div class="rank"><p>100人中，由高到低約排第</p><strong>10〜25<small>名</small></strong><p class="levels">全球薪資金字塔 · 高年薪層</p></div>
+      <div class="nearest"><p>平均年薪最接近的國家</p>
+        <strong><img src="../assets/zh-tw/JP.svg" alt="" width="40" height="40">日本</strong>
+        <p class="mean">依台灣物價約<b>726,858</b>元</p></div>
+    </article>
+<article class="case" id="case-2" hidden>
+      <h3 class="sr-only">住在台灣，稅前年薪新台幣100萬元</h3>
+      <svg class="pyramid" aria-hidden="true" viewBox="0 -3 320 294"><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="160,0 160,0 160,0 160,0" fill="url(#blue-top)"/>
+      <polygon points="160,0 160,0 156.846,47.1855 135.1,41.5" fill="url(#blue-left)"/>
+      <polygon points="160,0 160,0 184.9,41.5 156.846,47.1855" fill="url(#blue-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="129.4,51 163.57,47.94 190.6,51 156.124,57.987" fill="url(#ice-top)"/>
+      <polygon points="129.4,51 156.124,57.987 152.97,105.1725 104.5,92.5" fill="url(#ice-left)"/>
+      <polygon points="156.124,57.987 190.6,51 215.5,92.5 152.97,105.1725" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="98.80000000000001,102 167.14,95.88 221.2,102 152.248,115.974" fill="url(#ice-top)"/>
+      <polygon points="98.80000000000001,102 152.248,115.974 149.094,163.1595 73.9,143.5" fill="url(#ice-left)"/>
+      <polygon points="152.248,115.974 221.2,102 246.1,143.5 149.094,163.1595" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="68.2,153 170.71,143.82 251.8,153 148.372,173.961" fill="url(#ice-top)"/>
+      <polygon points="68.2,153 148.372,173.961 145.218,221.1465 43.30000000000001,194.5" fill="url(#ice-left)"/>
+      <polygon points="148.372,173.961 251.8,153 276.7,194.5 145.218,221.1465" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="37.60000000000001,204 174.28,191.76 282.4,204 144.496,231.948" fill="url(#ice-top)"/>
+      <polygon points="37.60000000000001,204 144.496,231.948 141.34199999999998,279.1335 12.700000000000017,245.5" fill="url(#ice-left)"/>
+      <polygon points="144.496,231.948 282.4,204 307.29999999999995,245.5 141.34199999999998,279.1335" fill="url(#ice-right)"/>
+    </g></svg>
+      <div class="rank"><p>100人中，由高到低約排第</p><strong>5〜10<small>名</small></strong><p class="levels">全球薪資金字塔 · 最高層</p></div>
+      <div class="nearest"><p>平均年薪最接近的國家</p>
+        <strong><img src="../assets/zh-tw/IE.svg" alt="" width="40" height="40">愛爾蘭</strong>
+        <p class="mean">依台灣物價約<b>1,015,531</b>元</p></div>
+    </article>
+<article class="case" id="case-3" hidden>
+      <h3 class="sr-only">住在台灣，稅前年薪新台幣150萬元</h3>
+      <svg class="pyramid" aria-hidden="true" viewBox="0 -3 320 294"><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="160,0 160,0 160,0 160,0" fill="url(#blue-top)"/>
+      <polygon points="160,0 160,0 156.846,47.1855 135.1,41.5" fill="url(#blue-left)"/>
+      <polygon points="160,0 160,0 184.9,41.5 156.846,47.1855" fill="url(#blue-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="129.4,51 163.57,47.94 190.6,51 156.124,57.987" fill="url(#ice-top)"/>
+      <polygon points="129.4,51 156.124,57.987 152.97,105.1725 104.5,92.5" fill="url(#ice-left)"/>
+      <polygon points="156.124,57.987 190.6,51 215.5,92.5 152.97,105.1725" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="98.80000000000001,102 167.14,95.88 221.2,102 152.248,115.974" fill="url(#ice-top)"/>
+      <polygon points="98.80000000000001,102 152.248,115.974 149.094,163.1595 73.9,143.5" fill="url(#ice-left)"/>
+      <polygon points="152.248,115.974 221.2,102 246.1,143.5 149.094,163.1595" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="68.2,153 170.71,143.82 251.8,153 148.372,173.961" fill="url(#ice-top)"/>
+      <polygon points="68.2,153 148.372,173.961 145.218,221.1465 43.30000000000001,194.5" fill="url(#ice-left)"/>
+      <polygon points="148.372,173.961 251.8,153 276.7,194.5 145.218,221.1465" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="37.60000000000001,204 174.28,191.76 282.4,204 144.496,231.948" fill="url(#ice-top)"/>
+      <polygon points="37.60000000000001,204 144.496,231.948 141.34199999999998,279.1335 12.700000000000017,245.5" fill="url(#ice-left)"/>
+      <polygon points="144.496,231.948 282.4,204 307.29999999999995,245.5 141.34199999999998,279.1335" fill="url(#ice-right)"/>
+    </g></svg>
+      <div class="rank"><p>100人中，由高到低約排第</p><strong>1〜5<small>名</small></strong><p class="levels">全球薪資金字塔 · 最高層</p></div>
+      <div class="nearest"><p>平均年薪最接近的國家</p>
+        <strong><img src="../assets/zh-tw/LU.svg" alt="" width="40" height="40">盧森堡</strong>
+        <p class="mean">依台灣物價約<b>1,427,129</b>元</p></div>
+    </article>
       </div>
+      <p class="note">名次依國際勞工組織（ILO）的薪資分布估算。最接近的平均年薪從33個國家中選出，皆依台灣物價換算。<a href="#data">查看來源</a></p>
+    </section>
+
+    <section id="features" class="features" aria-labelledby="feature-title">
+      <div class="shell features-inner">
+        <h2 id="feature-title">App 功能</h2>
+        <div class="showcase">
+          <div class="phone back" aria-hidden="true"><img src="../assets/zh-tw/result.webp" alt="" width="780" height="1692" loading="lazy"></div>
+          <a class="phone front zoom" href="../assets/zh-tw/ranking.webp" aria-label="放大所選功能的畫面">
+<img data-preview="ranking" src="../assets/zh-tw/ranking.webp" width="780" height="1692" alt="76國平均薪資排行與國名搜尋畫面" loading="lazy" >
+<img data-preview="averages" src="../assets/zh-tw/averages.webp" width="780" height="1692" alt="在33國年薪比較中切換匯率和購買力" loading="lazy" hidden>
+<img data-preview="persist" src="../assets/zh-tw/persist.webp" width="780" height="1692" alt="實際年薪68萬元與預估年薪75萬元的紀錄" loading="lazy" hidden>
+<img data-preview="share" src="../assets/zh-tw/share.webp" width="780" height="1692" alt="隱藏年薪金額的分享預覽" loading="lazy" hidden>
+          </a>
+        </div>
+        <div class="feature-list">
+<details name="features" data-screen="ranking" open>
+      <summary><svg aria-hidden="true"><use href="#ranking"/></svg>各國平均薪資排行</summary>
+      <div class="feature-body">
+        <img class="feature-shot" src="../assets/zh-tw/ranking.webp" width="780" height="1692" alt="76國平均薪資排行與國名搜尋畫面" loading="lazy">
+        <div>
+          <p>想知道哪個國家薪水高？查看76國平均薪資，依國名搜尋或按薪資高低排序，不用先填年薪。</p>
+          <a class="feature-image zoom" href="../assets/zh-tw/ranking.webp" aria-label="各國平均薪資排行 · 放大查看">
+            <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M7 10h6M10 7v6m5 2 6 6"/></svg>放大查看</span>
+          </a>
+        </div>
+      </div>
+    </details>
+<details name="features" data-screen="averages" >
+      <summary><svg aria-hidden="true"><use href="#averages"/></svg>比較匯率與購買力</summary>
+      <div class="feature-body">
+        <img class="feature-shot" src="../assets/zh-tw/averages.webp" width="780" height="1692" alt="在33國年薪比較中切換匯率和購買力" loading="lazy">
+        <div>
+          <p>查看33國平均年薪。切換匯率換算和物價調整，看看海外薪水換成台灣的購買力有多少。</p>
+          <a class="feature-image zoom" href="../assets/zh-tw/averages.webp" aria-label="比較匯率與購買力 · 放大查看">
+            <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M7 10h6M10 7v6m5 2 6 6"/></svg>放大查看</span>
+          </a>
+        </div>
+      </div>
+    </details>
+<details name="features" data-screen="persist" >
+      <summary><svg aria-hidden="true"><use href="#persist"/></svg>記錄每次加薪</summary>
+      <div class="feature-body">
+        <img class="feature-shot" src="../assets/zh-tw/persist.webp" width="780" height="1692" alt="實際年薪68萬元與預估年薪75萬元的紀錄" loading="lazy">
+        <div>
+          <p>預估年薪和實際年薪分開記。從折線圖和前後差額，看看加薪或轉職後，薪水多了多少。</p>
+          <a class="feature-image zoom" href="../assets/zh-tw/persist.webp" aria-label="記錄每次加薪 · 放大查看">
+            <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M7 10h6M10 7v6m5 2 6 6"/></svg>放大查看</span>
+          </a>
+        </div>
+      </div>
+    </details>
+<details name="features" data-screen="share" >
+      <summary><svg aria-hidden="true"><use href="#share"/></svg>分享薪資金字塔</summary>
+      <div class="feature-body">
+        <img class="feature-shot" src="../assets/zh-tw/share.webp" width="780" height="1692" alt="隱藏年薪金額的分享預覽" loading="lazy">
+        <div>
+          <p>把薪資金字塔和大致名次做成圖片。預設隱藏年薪金額，每次分享前都能自己決定要不要顯示。</p>
+          <a class="feature-image zoom" href="../assets/zh-tw/share.webp" aria-label="分享薪資金字塔 · 放大查看">
+            <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M7 10h6M10 7v6m5 2 6 6"/></svg>放大查看</span>
+          </a>
+        </div>
+      </div>
+    </details>
+        </div>
+      </div>
+    </section>
+    <div class="shell reading">
+      <section id="data" aria-labelledby="data-title">
+        <h2 id="data-title">資料來源</h2>
+        <p>全球薪資地圖採用國際勞工組織（ILO）和經濟合作暨發展組織（OECD）的公開薪資統計，並參考世界銀行等機構的資料，換算匯率和購買力。</p>
+        <details class="references">
+          <summary>查看統計範圍與計算方式</summary>
+          <dl><div><dt>全球薪資金字塔</dt><dd>採用2021年82國的薪資分布，統一以每週工時40小時換算。你輸入的年薪只做物價調整。<br><a href="https://www.ilo.org/sites/default/files/2024-11/GWR-2024_Layout_E_RGB_Web.pdf">國際勞工組織《2024–25年全球薪資報告》第7章 ↗</a></dd></div>
+<div><dt>76國平均薪資排行</dt><dd>將2024年平均月薪乘以12，換算為年薪。<br><a href="https://rplumber.ilo.org/dataexplorer/?id=EAR_EMTA_SEX_CUR_NB_A&amp;lang=en">ILOSTAT 平均月薪 ↗</a></dd></div>
+<div><dt>33國平均年薪比較</dt><dd>採用2025年以全職工時換算的平均年薪。<br><a href="https://www.oecd.org/en/data/indicators/average-annual-wages.html">OECD 平均年薪 ↗</a></dd></div>
+<div><dt>匯率與物價換算</dt><dd>換算時參考購買力平價、消費者物價指數和年平均匯率。<br><a href="https://data.worldbank.org/indicator/PA.NUS.PRVT.PP">世界銀行購買力平價 ↗</a></dd></div>
+<div><dt>日本國內年薪分布</dt><dd>住在日本時，還能與2025年全年在日本民間企業任職的受薪者比較。<br><a href="https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/minkan.htm">日本國稅廳民間薪資統計 ↗</a></dd></div></dl>
+          <p>各項統計的調查對象和年份不同。可比較的項目會依居住地與資料涵蓋範圍而異。</p>
+        </details>
+      </section>
+      <section id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">常見問題</h2>
+<details><summary>在台灣年薪75萬，全球大約排第幾？</summary><p>假設你住在台灣，稅前年薪新台幣75萬元。把國際勞工組織的薪資分布換算成100人，薪水由高到低排，你大約在第10〜25名。這是依統計資料估算的區間，無法代表全球所有人的實際收入排名。</p></details>
+<details><summary>年薪要填稅前薪資還是實領金額？</summary><p>請填寫包含年終和獎金的稅前年薪，也就是扣除所得稅、勞健保等費用前的全年薪資。選擇居住國家或地區，再選領薪幣別。App 支援127種貨幣。</p></details>
+<details><summary>哪個國家的平均年薪最接近75萬？</summary><p>依台灣物價換算，日本的平均年薪約為新台幣726,858元，在 OECD 的33國比較中最接近75萬元。另一份76國平均薪資排行採用國際勞工組織的資料，兩者涵蓋的國家不同。</p></details>
+<details><summary>別人看得到我的年薪嗎？</summary><p>年薪在你的裝置上計算，只有主動儲存才會留下紀錄。分享圖片或文字時，預設會隱藏年薪金額，送出前可先預覽。</p></details>
+<details><summary>要付費或註冊嗎？</summary><p>免費使用，免註冊、免登入。不輸入自己的年薪也能查看各國平均薪資排行。App 內有橫幅廣告，開啟時也可能顯示廣告。</p></details>
+      </section>
+    </div>
+    <section class="shell closing" aria-labelledby="cta-title">
+      <img src="../assets/ja/icon.png" width="76" height="76" alt="">
+      <h2 id="cta-title">看看你的年薪，<wbr>在全球排第幾。</h2>
+      <a class="store" href="https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile&amp;hl=zh_TW"><img src="../assets/zh-tw/play.png" alt="在 Google Play 下載" width="646" height="250" loading="lazy"></a>
     </section>
   </main>
-
-  <footer class="site-footer">
+  <footer>
     <div class="shell">
-      <div class="footer-cta">
-        <img src="../assets/icon.png" width="56" height="56" alt="">
-        <h2>看看世界各地的薪資水準</h2>
-        <a class="store-link store-link-primary footer-store" href="https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile&amp;hl=zh_TW">
-          <span>前往 Google Play</span>
-          <svg aria-hidden="true"><use href="#arrow-right"/></svg>
-        </a>
-      </div>
-      <div class="footer-bottom">
-        <nav aria-label="營運資訊">
-          <a href="https://hinomaru-labs.com/privacy.html">隱私權政策</a>
-          <a href="https://forms.gle/6wrJ3Bc4ykjZkRmm7">聯絡我們</a>
-        </nav>
+      <a href="#top" class="brand"><img alt="" src="../assets/ja/icon.png" width="36" height="36">全球薪資地圖</a>
+      <nav aria-label="關於我們">
+        <a href="https://hinomaru-labs.com/privacy.html">隱私權政策</a>
+        <a href="https://forms.gle/6wrJ3Bc4ykjZkRmm7">聯絡我們</a>
         <a href="https://hinomaru-labs.com/">Hinomaru Labs</a>
-      </div>
+      </nav>
     </div>
   </footer>
+  <dialog id="preview" aria-label="App 畫面預覽">
+    <form method="dialog"><button aria-label="關閉" autofocus><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5" stroke="currentColor" stroke-width="2"/></svg></button></form>
+    <img src="../assets/zh-tw/result.webp" width="780" height="1692" alt="">
+  </dialog>
 </body>
 </html>

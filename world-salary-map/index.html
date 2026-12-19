@@ -2,11 +2,11 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102438">
-  <title>世界年収マップ｜世界の給与比較・国別平均年収ランキング</title>
-  <meta name="description" content="自分の年収は世界の給与水準でどのあたり？76カ国の平均年収ランキング、為替・物価での比較、年収の記録を使える無料のAndroidアプリです。">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>世界年収マップ｜年収ピラミッドと76カ国の平均年収ランキング</title>
+  <meta name="description" content="日本で年収500万円なら、世界の給与分布を100人にたとえて上から10〜25位が目安。世界年収マップは、日本と世界での年収の位置、76カ国の平均年収ランキング、物価をそろえた33カ国の比較、昇給の記録ができる無料アプリです。">
   <meta name="robots" content="max-image-preview:large">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://hinomaru-labs.com/world-salary-map/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/world-salary-map/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/world-salary-map/en/">
@@ -18,33 +18,46 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
   <meta property="og:locale:alternate" content="zh_TW">
-  <meta property="og:site_name" content="世界年収マップ">
-  <meta property="og:title" content="自分の年収、世界では高い？低い？ | 世界年収マップ">
-  <meta property="og:description" content="世界の給与水準と比べて、自分の年収の目安を知る。 国別の平均年収ランキングや、年収の記録もひとつに。">
   <meta property="og:url" content="https://hinomaru-labs.com/world-salary-map/">
-  <meta property="og:image" content="https://hinomaru-labs.com/world-salary-map/assets/social.jpg">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="500">
-  <meta property="og:image:alt" content="世界年収マップ — 自分の年収、世界では高い？低い？">
+  <meta property="og:site_name" content="世界年収マップ">
+  <meta property="og:title" content="あなたの年収、世界で何位？｜世界年収マップ">
+  <meta property="og:description" content="日本で年収500万円なら、世界の給与分布を100人にたとえて上から10〜25位が目安。世界年収マップは、日本と世界での年収の位置、76カ国の平均年収ランキング、物価をそろえた33カ国の比較、昇給の記録ができる無料アプリです。">
+  <meta property="og:image" content="https://hinomaru-labs.com/world-salary-map/assets/ja/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="世界年収マップで年収の位置をピラミッドで比較">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="自分の年収、世界では高い？低い？ | 世界年収マップ">
-  <meta name="twitter:description" content="世界の給与水準と比べて、自分の年収の目安を知る。 国別の平均年収ランキングや、年収の記録もひとつに。">
-  <meta name="twitter:image" content="https://hinomaru-labs.com/world-salary-map/assets/social.jpg">
-  <link rel="icon" type="image/png" href="assets/icon.png">
-  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="icon" href="assets/ja/icon.png">
+  <link rel="apple-touch-icon" href="assets/ja/icon.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/ja/noto.woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script type="application/ld+json">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "MobileApplication",
+      "@id": "https://hinomaru-labs.com/world-salary-map/#app",
       "name": "世界年収マップ",
       "alternateName": "World Salary Map",
-      "description": "自分の年収は世界の給与水準でどのあたり？76カ国の平均年収ランキング、為替・物価での比較、年収の記録を使える無料のAndroidアプリです。",
+      "description": "日本で年収500万円なら、世界の給与分布を100人にたとえて上から10〜25位が目安。世界年収マップは、日本と世界での年収の位置、76カ国の平均年収ランキング、物価をそろえた33カ国の比較、昇給の記録ができる無料アプリです。",
       "url": "https://hinomaru-labs.com/world-salary-map/",
-      "operatingSystem": "Android",
       "applicationCategory": "UtilitiesApplication",
-      "inLanguage": "ja",
-      "installUrl": "https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "ja",
+        "en",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "image": "https://hinomaru-labs.com/world-salary-map/assets/ja/icon.png",
+      "screenshot": "https://hinomaru-labs.com/world-salary-map/assets/ja/result.webp",
+      "featureList": [
+        "国別ランキング",
+        "物価と為替で比較",
+        "年収の記録",
+        "結果を共有"
+      ],
+      "installUrl": "https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile&hl=ja",
       "publisher": {
         "@type": "Organization",
         "name": "Hinomaru Labs",
@@ -54,37 +67,125 @@
         "@type": "Offer",
         "price": 0,
         "priceCurrency": "JPY",
-        "url": "https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile"
+        "url": "https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile&hl=ja"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://hinomaru-labs.com/world-salary-map/#page",
+      "url": "https://hinomaru-labs.com/world-salary-map/",
+      "inLanguage": "ja",
+      "name": "世界年収マップ｜年収ピラミッドと76カ国の平均年収ランキング",
+      "description": "日本で年収500万円なら、世界の給与分布を100人にたとえて上から10〜25位が目安。世界年収マップは、日本と世界での年収の位置、76カ国の平均年収ランキング、物価をそろえた33カ国の比較、昇給の記録ができる無料アプリです。",
+      "mainEntity": {
+        "@id": "https://hinomaru-labs.com/world-salary-map/#app"
+      },
+      "hasPart": {
+        "@id": "https://hinomaru-labs.com/world-salary-map/#faq"
+      },
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "ILO『世界賃金報告 2024–25』第7章",
+          "url": "https://www.ilo.org/sites/default/files/2024-11/GWR-2024_Layout_E_RGB_Web.pdf"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "国税庁「民間給与実態統計調査」",
+          "url": "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/minkan.htm"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "ILOSTAT 平均月額給与",
+          "url": "https://rplumber.ilo.org/dataexplorer/?id=EAR_EMTA_SEX_CUR_NB_A&lang=en"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "OECD 平均年間給与",
+          "url": "https://www.oecd.org/en/data/indicators/average-annual-wages.html"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "世界銀行 購買力平価",
+          "url": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PP"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://hinomaru-labs.com/world-salary-map/#faq",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "年収500万円は、世界で何位くらいですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "日本在住で額面年収500万円の場合、世界年収マップでは、給与の高い順に100人を並べると上から10〜25位くらいが目安です。ILOの給与分布に当てはめた参考値で、世界の全人口を調べた実際の順位とは異なります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "額面と手取り、どちらを入力しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "税金や社会保険料を引く前の額面年収を入力します。会社員なら、賞与を含む源泉徴収票の「支払金額」が目安です。居住国・地域と通貨も選べます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ランキングに日本がないのはなぜですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "76カ国のランキングに使ったILOSTATの2024年の集計には、日本の該当データがありません。日本の平均年収は、OECDの2025年の統計を使った33カ国の比較で確認できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "入力した年収は他の人に見えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "年収の計算は端末内で行い、記録は自分で保存したときだけ端末に残ります。共有する画像や文章には、初期設定では年収額が入りません。共有前にプレビューで内容を確認できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "無料で使えますか？ 登録は必要ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "無料で、会員登録やログインは不要です。年収を入力せずに国別ランキングを見ることもできます。アプリ内にはバナー広告や起動時の広告があります。"
+          }
+        }
+      ]
     }
-  </script>
+  ]
+}</script>
+  <script defer src="app.js"></script>
+  <noscript><style>.amounts,.showcase{display:none}@media(min-width:701px){.features-inner{display:block}.feature-body .feature-shot{display:block;width:210px;margin:auto}.feature-body .feature-image{display:block;margin-bottom:18px}}</style></noscript>
 </head>
 <body id="top">
-  <svg class="icon-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="play-mark" viewBox="0 0 24 24">
-      <path fill="#4285f4" d="M2 3.4v17.2c0 .54.18 1 .49 1.28L13 11.99 2.49 2.1A1.9 1.9 0 0 0 2 3.4Z"/>
-      <path fill="#34a853" d="M2.49 2.1c.48-.43 1.22-.46 1.97-.03l13.01 7.39L13 12 2.49 2.1Z"/>
-      <path fill="#fbbc04" d="m17.47 9.46 3.78 2.15c.73.41.73.99 0 1.4l-3.78 2.15L13 12l4.47-2.54Z"/>
-      <path fill="#ea4335" d="M2.49 21.88c.48.43 1.22.46 1.97.03l13.01-6.75L13 12 2.49 21.88Z"/>
-    </symbol>
-    <symbol id="arrow-right" viewBox="0 0 24 24">
-      <path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
-    </symbol>
+  <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg" width="0" height="0">
+    <defs>
+      <linearGradient id="ice-left" x2="100%" y2="65%"><stop stop-color="#fcffff"/><stop offset="1" stop-color="#b2d9ff"/></linearGradient>
+      <linearGradient id="ice-right" x2="95%" y2="30%"><stop stop-color="#c0e6ff"/><stop offset="1" stop-color="#81b4f6"/></linearGradient>
+      <linearGradient id="ice-top"><stop stop-color="#fff"/><stop offset="1" stop-color="#d4f3ff"/></linearGradient>
+      <linearGradient id="blue-left" x2="85%" y2="50%"><stop stop-color="#37b8ff"/><stop offset="1" stop-color="#0542ff"/></linearGradient>
+      <linearGradient id="blue-right" x2="100%" y2="70%"><stop stop-color="#0b59ff"/><stop offset="1" stop-color="#0019bf"/></linearGradient>
+      <linearGradient id="blue-top"><stop stop-color="#9af5ff"/><stop offset="1" stop-color="#067fff"/></linearGradient>
+      <symbol id="ranking" viewBox="0 0 24 24"><path d="M8 20V5h8v15M8 11H3v9h18v-7h-5M11 9l1-1v4"/></symbol>
+      <symbol id="averages" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+      <symbol id="persist" viewBox="0 0 24 24"><path d="m3 18 6-7 5 3 7-10M15 4h6v6"/></symbol>
+      <symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 11 6-5M9 13l6 5"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18M4 13l8 8 8-8"/></symbol>
+    </defs>
   </svg>
-  <a class="skip-link" href="#main">本文へ移動</a>
-  <header class="site-header">
-    <div class="header-inner shell">
-      <a class="brand" href="#top">
-        <img src="assets/icon.png" alt="" width="44" height="44">
-        <span>世界年収マップ</span>
-      </a>
-      <nav class="site-nav" aria-label="ページ内メニュー">
-        <a class="section-link" href="#features">機能</a>
-        <a class="section-link" href="#data">データについて</a>
-        <a class="store-link store-link-outline" href="https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile">
-          <svg aria-hidden="true"><use href="#play-mark"/></svg>
-          <span>Google Playで見る</span>
-        </a>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header>
+    <div class="shell header">
+      <a class="brand" href="#top"><img src="assets/ja/icon.png" alt="" width="48" height="48">世界年収マップ</a>
+      <nav aria-label="ページ内メニュー">
+        <a href="#examples">比較例</a><a href="#features">アプリの機能</a><a href="#data">データと出典</a><a href="#faq">よくある質問</a>
+      </nav>
         <details class="language-menu">
           <summary aria-label="言語を選択 · 日本語">
             <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-2.5 2.7-3.8 5.6-3.8 9s1.3 6.3 3.8 9c2.5-2.7 3.8-5.6 3.8-9S14.5 5.7 12 3Z"/></svg>
@@ -97,120 +198,260 @@
               <li><a href="zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
           </ul>
         </details>
-      </nav>
+      <button class="menu" aria-label="メニューを開く" data-open="メニューを開く" data-close="メニューを閉じる" aria-expanded="false" aria-controls="mobile-nav" hidden><span></span></button>
+      <nav id="mobile-nav" aria-label="ページ内メニュー" hidden></nav>
     </div>
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-inner shell">
-        <div class="hero-copy">
-          <h1 id="hero-title">
-            <span>自分の年収、</span>
-            <span class="hero-highlight">世界では高い？低い？</span>
-          </h1>
-          <p class="hero-description">世界の給与水準と比べて、自分の年収の目安を知る。<br class="desktop-break"> 国別の平均年収ランキングや、年収の記録もひとつに。</p>
-          <a class="store-link store-link-primary hero-store" href="https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile">
-            <svg aria-hidden="true"><use href="#play-mark"/></svg>
-            <span>Google Playで見る</span>
-          </a>
-          <p class="hero-note">無料・ログイン不要</p>
+      <img class="world" src="assets/ja/sky.webp" width="1536" height="1024" alt="" fetchpriority="high">
+      <div class="shell hero-inner">
+        <div class="copy">
+          <h1 id="hero-title">あなたの年収、<br><em>世界で何位？</em></h1>
+          <p>日本と世界での位置が、ひとつのピラミッドに。<br>100人中、上から何位くらいかがわかります。</p>
+          <div class="actions">
+            <a href="https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile&amp;hl=ja" class="store"><img src="assets/ja/play.png" width="646" height="250" alt="Google Play で手に入れよう"></a>
+            <a href="#examples" class="example-link">比較例を見る<svg aria-hidden="true"><use href="#down"/></svg></a>
+            <p class="free">無料・登録不要</p>
+          </div>
         </div>
-        <div class="hero-visual">
-          <img class="earth" src="assets/hero-earth.webp" alt="" width="1152" height="1152" decoding="async" aria-hidden="true">
-          <figure class="hero-figure">
-            <div class="device">
-              <div class="device-screen">
-                <img src="assets/comparison.webp" alt="世界の給与基準との比較結果。日本在住で年収500万円の例では、基準分布を100人にたとえて上から約10〜25番目と表示。" width="700" height="1050" fetchpriority="high">
-              </div>
-            </div>
-            <figcaption>比較例　日本在住・年収500万円</figcaption>
-          </figure>
+        <div class="device">
+          <a class="phone zoom" href="assets/ja/result.webp" aria-label="年収ピラミッドの画面を拡大"><img src="assets/ja/result.webp" width="780" height="1692" fetchpriority="high" alt="世界年収マップの比較結果。日本で年収500万円なら世界では高年収層、日本では中間層。"></a>
         </div>
       </div>
     </section>
 
-    <section class="features" id="features" aria-labelledby="features-title">
-      <div class="shell">
-        <h2 id="features-title">年収を、3つの視点で。</h2>
-        <div class="feature-grid">
-          <article class="feature">
-            <div class="feature-index" aria-hidden="true">01</div>
-            <h3>国ごとの平均を知る</h3>
-            <p>76カ国の平均年収を、高い順・低い順に。気になる国を名前で検索できます。</p>
-            <div class="feature-image">
-              <img src="assets/ranking.webp" alt="国別平均年収ランキング。高い順、低い順の切り替えと国名検索ができる。" width="760" height="824" loading="lazy" decoding="async">
-            </div>
-          </article>
-          <article class="feature">
-            <div class="feature-index" aria-hidden="true">02</div>
-            <h3>為替と物価で見比べる</h3>
-            <p>参考為替で換算した金額と、現地の物価を考慮した金額を切り替えて比較できます。</p>
-            <div class="feature-image">
-              <img src="assets/countries.webp" alt="アメリカの平均年収との比較画面。為替で比較する表示と物価を考慮する表示を切り替えられる。" width="760" height="824" loading="lazy" decoding="async">
-            </div>
-          </article>
-          <article class="feature">
-            <div class="feature-index" aria-hidden="true">03</div>
-            <h3>年収の変化を残す</h3>
-            <p>昇給や転職後の年収を端末に記録。自分の年収の推移をグラフで振り返れます。</p>
-            <div class="feature-image">
-              <img src="assets/journal.webp" alt="年収の記録画面。複数の記録から年収の推移を折れ線グラフで表示する。" width="760" height="824" loading="lazy" decoding="async">
-            </div>
-          </article>
-        </div>
-
-        <aside class="data-band" id="data" aria-labelledby="data-title">
-          <h2 id="data-title">データについて</h2>
-          <div>
-            <p>世界の給与水準との比較は、ILOの給与報告書をもとに、居住国・地域の物価を反映した参考値です。国別の平均年収ランキングは、ILOSTATの2024年の平均月額給与を12倍して年額に換算しています。通貨換算には、比較に使う年の年平均為替レートを使用します。</p>
-            <ul class="source-links" aria-label="主な出典">
-              <li><a href="https://www.ilo.org/sites/default/files/2024-11/GWR-2024_Layout_E_RGB_Web.pdf">ILOの給与報告書</a></li>
-              <li><a href="https://rplumber.ilo.org/dataexplorer/?id=EAR_EMTA_SEX_CUR_NB_A&amp;lang=en">ILOSTAT</a></li>
-              <li><a href="https://www.oecd.org/en/data/indicators/average-annual-wages.html">OECD</a></li>
-              <li><a href="https://data.worldbank.org/indicator/PA.NUS.FCRF">世界銀行</a></li>
-            </ul>
-          </div>
-        </aside>
-
-        <section class="faq" aria-labelledby="faq-title">
-          <h2 id="faq-title">年収比較のよくある質問</h2>
-          <dl>
-            <div>
-              <dt>日本在住で年収500万円だと、世界でどのあたりですか？</dt>
-              <dd>世界年収マップの比較例では、公開統計の給与基準を100人にたとえると、上から約10〜25番目が目安です。居住国の物価を反映した参考値です。</dd>
-            </div>
-            <div>
-              <dt>国別の平均年収ランキングは、年収を入力せずに見られますか？</dt>
-              <dd>はい。2024年の統計を収録した76カ国を、高い順・低い順に並べたり、国名で検索したりできます。</dd>
-            </div>
-            <div>
-              <dt>世界年収マップは無料ですか？</dt>
-              <dd>無料で使えるAndroidアプリです。比較や年収の記録にログインは不要です。アプリ内にバナー広告があります。</dd>
-            </div>
-          </dl>
-        </section>
+    <section id="examples" class="shell examples" aria-labelledby="case-heading">
+      <h2 id="case-heading">日本で年収<em><span id="amount">500万円</span></em>なら？</h2>
+      <fieldset class="amounts"><legend class="sr-only">比較する額面年収を選択</legend>
+<input class="sr-only" type="radio" name="salary" aria-controls="case-0" id="amount-0" value="300万円" ><label for="amount-0">300万円</label>
+<input class="sr-only" type="radio" name="salary" aria-controls="case-1" id="amount-1" value="500万円" checked><label for="amount-1">500万円</label>
+<input class="sr-only" type="radio" name="salary" aria-controls="case-2" id="amount-2" value="700万円" ><label for="amount-2">700万円</label>
+<input class="sr-only" type="radio" name="salary" aria-controls="case-3" id="amount-3" value="1,000万円" ><label for="amount-3">1,000万円</label>
+      </fieldset>
+      <div aria-live="polite" aria-atomic="true" class="results">
+<article class="case" id="case-0" hidden>
+      <h3 class="sr-only">日本在住・額面年収300万円の場合</h3>
+      <svg class="pyramid" aria-hidden="true" viewBox="0 -3 320 294"><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="160,0 160,0 160,0 160,0" fill="url(#ice-top)"/>
+      <polygon points="160,0 160,0 156.846,47.1855 135.1,41.5" fill="url(#ice-left)"/>
+      <polygon points="160,0 160,0 184.9,41.5 156.846,47.1855" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="129.4,51 163.57,47.94 190.6,51 156.124,57.987" fill="url(#ice-top)"/>
+      <polygon points="129.4,51 156.124,57.987 152.97,105.1725 104.5,92.5" fill="url(#ice-left)"/>
+      <polygon points="156.124,57.987 190.6,51 215.5,92.5 152.97,105.1725" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="98.80000000000001,102 167.14,95.88 221.2,102 152.248,115.974" fill="url(#blue-top)"/>
+      <polygon points="98.80000000000001,102 152.248,115.974 149.094,163.1595 73.9,143.5" fill="url(#blue-left)"/>
+      <polygon points="152.248,115.974 221.2,102 246.1,143.5 149.094,163.1595" fill="url(#blue-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="68.2,153 170.71,143.82 251.8,153 148.372,173.961" fill="url(#ice-top)"/>
+      <polygon points="68.2,153 148.372,173.961 145.218,221.1465 43.30000000000001,194.5" fill="url(#ice-left)"/>
+      <polygon points="148.372,173.961 251.8,153 276.7,194.5 145.218,221.1465" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="37.60000000000001,204 174.28,191.76 282.4,204 144.496,231.948" fill="url(#ice-top)"/>
+      <polygon points="37.60000000000001,204 144.496,231.948 141.34199999999998,279.1335 12.700000000000017,245.5" fill="url(#ice-left)"/>
+      <polygon points="144.496,231.948 282.4,204 307.29999999999995,245.5 141.34199999999998,279.1335" fill="url(#ice-right)"/>
+    </g></svg>
+      <div class="rank"><p>世界の100人中、上から</p><strong>25〜50<small>位</small></strong><p class="levels">世界では中間層、日本ではやや低め</p></div>
+      <div class="nearest"><p>平均年収が最も近い国</p>
+        <strong><img src="assets/ja/GR.svg" alt="" width="40" height="40">ギリシャ</strong>
+        <p class="mean">日本の物価で約<b>335</b>万円</p></div>
+    </article>
+<article class="case" id="case-1" >
+      <h3 class="sr-only">日本在住・額面年収500万円の場合</h3>
+      <svg class="pyramid" aria-hidden="true" viewBox="0 -3 320 294"><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="160,0 160,0 160,0 160,0" fill="url(#ice-top)"/>
+      <polygon points="160,0 160,0 156.846,47.1855 135.1,41.5" fill="url(#ice-left)"/>
+      <polygon points="160,0 160,0 184.9,41.5 156.846,47.1855" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="129.4,51 163.57,47.94 190.6,51 156.124,57.987" fill="url(#blue-top)"/>
+      <polygon points="129.4,51 156.124,57.987 152.97,105.1725 104.5,92.5" fill="url(#blue-left)"/>
+      <polygon points="156.124,57.987 190.6,51 215.5,92.5 152.97,105.1725" fill="url(#blue-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="98.80000000000001,102 167.14,95.88 221.2,102 152.248,115.974" fill="url(#ice-top)"/>
+      <polygon points="98.80000000000001,102 152.248,115.974 149.094,163.1595 73.9,143.5" fill="url(#ice-left)"/>
+      <polygon points="152.248,115.974 221.2,102 246.1,143.5 149.094,163.1595" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="68.2,153 170.71,143.82 251.8,153 148.372,173.961" fill="url(#ice-top)"/>
+      <polygon points="68.2,153 148.372,173.961 145.218,221.1465 43.30000000000001,194.5" fill="url(#ice-left)"/>
+      <polygon points="148.372,173.961 251.8,153 276.7,194.5 145.218,221.1465" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="37.60000000000001,204 174.28,191.76 282.4,204 144.496,231.948" fill="url(#ice-top)"/>
+      <polygon points="37.60000000000001,204 144.496,231.948 141.34199999999998,279.1335 12.700000000000017,245.5" fill="url(#ice-left)"/>
+      <polygon points="144.496,231.948 282.4,204 307.29999999999995,245.5 141.34199999999998,279.1335" fill="url(#ice-right)"/>
+    </g></svg>
+      <div class="rank"><p>世界の100人中、上から</p><strong>10〜25<small>位</small></strong><p class="levels">世界では高年収層、日本では中間層</p></div>
+      <div class="nearest"><p>平均年収が最も近い国</p>
+        <strong><img src="assets/ja/PL.svg" alt="" width="40" height="40">ポーランド</strong>
+        <p class="mean">日本の物価で約<b>507</b>万円</p></div>
+    </article>
+<article class="case" id="case-2" hidden>
+      <h3 class="sr-only">日本在住・額面年収700万円の場合</h3>
+      <svg class="pyramid" aria-hidden="true" viewBox="0 -3 320 294"><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="160,0 160,0 160,0 160,0" fill="url(#blue-top)"/>
+      <polygon points="160,0 160,0 156.846,47.1855 135.1,41.5" fill="url(#blue-left)"/>
+      <polygon points="160,0 160,0 184.9,41.5 156.846,47.1855" fill="url(#blue-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="129.4,51 163.57,47.94 190.6,51 156.124,57.987" fill="url(#ice-top)"/>
+      <polygon points="129.4,51 156.124,57.987 152.97,105.1725 104.5,92.5" fill="url(#ice-left)"/>
+      <polygon points="156.124,57.987 190.6,51 215.5,92.5 152.97,105.1725" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="98.80000000000001,102 167.14,95.88 221.2,102 152.248,115.974" fill="url(#ice-top)"/>
+      <polygon points="98.80000000000001,102 152.248,115.974 149.094,163.1595 73.9,143.5" fill="url(#ice-left)"/>
+      <polygon points="152.248,115.974 221.2,102 246.1,143.5 149.094,163.1595" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="68.2,153 170.71,143.82 251.8,153 148.372,173.961" fill="url(#ice-top)"/>
+      <polygon points="68.2,153 148.372,173.961 145.218,221.1465 43.30000000000001,194.5" fill="url(#ice-left)"/>
+      <polygon points="148.372,173.961 251.8,153 276.7,194.5 145.218,221.1465" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="37.60000000000001,204 174.28,191.76 282.4,204 144.496,231.948" fill="url(#ice-top)"/>
+      <polygon points="37.60000000000001,204 144.496,231.948 141.34199999999998,279.1335 12.700000000000017,245.5" fill="url(#ice-left)"/>
+      <polygon points="144.496,231.948 282.4,204 307.29999999999995,245.5 141.34199999999998,279.1335" fill="url(#ice-right)"/>
+    </g></svg>
+      <div class="rank"><p>世界の100人中、上から</p><strong>5〜10<small>位</small></strong><p class="levels">世界では最上位層、日本では高年収層</p></div>
+      <div class="nearest"><p>平均年収が最も近い国</p>
+        <strong><img src="assets/ja/CA.svg" alt="" width="40" height="40">カナダ</strong>
+        <p class="mean">日本の物価で約<b>702</b>万円</p></div>
+    </article>
+<article class="case" id="case-3" hidden>
+      <h3 class="sr-only">日本在住・額面年収1,000万円の場合</h3>
+      <svg class="pyramid" aria-hidden="true" viewBox="0 -3 320 294"><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="160,0 160,0 160,0 160,0" fill="url(#blue-top)"/>
+      <polygon points="160,0 160,0 156.846,47.1855 135.1,41.5" fill="url(#blue-left)"/>
+      <polygon points="160,0 160,0 184.9,41.5 156.846,47.1855" fill="url(#blue-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="129.4,51 163.57,47.94 190.6,51 156.124,57.987" fill="url(#ice-top)"/>
+      <polygon points="129.4,51 156.124,57.987 152.97,105.1725 104.5,92.5" fill="url(#ice-left)"/>
+      <polygon points="156.124,57.987 190.6,51 215.5,92.5 152.97,105.1725" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="98.80000000000001,102 167.14,95.88 221.2,102 152.248,115.974" fill="url(#ice-top)"/>
+      <polygon points="98.80000000000001,102 152.248,115.974 149.094,163.1595 73.9,143.5" fill="url(#ice-left)"/>
+      <polygon points="152.248,115.974 221.2,102 246.1,143.5 149.094,163.1595" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="68.2,153 170.71,143.82 251.8,153 148.372,173.961" fill="url(#ice-top)"/>
+      <polygon points="68.2,153 148.372,173.961 145.218,221.1465 43.30000000000001,194.5" fill="url(#ice-left)"/>
+      <polygon points="148.372,173.961 251.8,153 276.7,194.5 145.218,221.1465" fill="url(#ice-right)"/>
+    </g><g stroke="white" stroke-opacity=".54" stroke-width="1.25" stroke-linejoin="round">
+      <polygon points="37.60000000000001,204 174.28,191.76 282.4,204 144.496,231.948" fill="url(#ice-top)"/>
+      <polygon points="37.60000000000001,204 144.496,231.948 141.34199999999998,279.1335 12.700000000000017,245.5" fill="url(#ice-left)"/>
+      <polygon points="144.496,231.948 282.4,204 307.29999999999995,245.5 141.34199999999998,279.1335" fill="url(#ice-right)"/>
+    </g></svg>
+      <div class="rank"><p>世界の100人中、上から</p><strong>1〜5<small>位</small></strong><p class="levels">世界では最上位層、日本では最上位層</p></div>
+      <div class="nearest"><p>平均年収が最も近い国</p>
+        <strong><img src="assets/ja/LU.svg" alt="" width="40" height="40">ルクセンブルク</strong>
+        <p class="mean">日本の物価で約<b>1,018</b>万円</p></div>
+    </article>
       </div>
+      <p class="note">順位はILOの給与分布を100人にたとえた目安です。平均年収は日本の物価に合わせた33カ国で比較しています。<a href="#data">出典を見る</a></p>
+    </section>
+
+    <section id="features" class="features" aria-labelledby="feature-title">
+      <div class="shell features-inner">
+        <h2 id="feature-title">アプリの機能</h2>
+        <div class="showcase">
+          <div class="phone back" aria-hidden="true"><img src="assets/ja/result.webp" alt="" width="780" height="1692" loading="lazy"></div>
+          <a class="phone front zoom" href="assets/ja/ranking.webp" aria-label="機能の画面を拡大">
+<img data-preview="ranking" src="assets/ja/ranking.webp" width="780" height="1692" alt="76カ国の平均年収ランキングで国名を検索できる画面" loading="lazy" >
+<img data-preview="averages" src="assets/ja/averages.webp" width="780" height="1692" alt="為替と物価を切り替えて33カ国の平均年収を比較する画面" loading="lazy" hidden>
+<img data-preview="persist" src="assets/ja/persist.webp" width="780" height="1692" alt="年収460万円から500万円への変化を示す記録画面" loading="lazy" hidden>
+<img data-preview="share" src="assets/ja/share.webp" width="780" height="1692" alt="年収額を非公開にした共有プレビュー画面" loading="lazy" hidden>
+          </a>
+        </div>
+        <div class="feature-list">
+<details name="features" data-screen="ranking" open>
+      <summary><svg aria-hidden="true"><use href="#ranking"/></svg>国別ランキング</summary>
+      <div class="feature-body">
+        <img class="feature-shot" src="assets/ja/ranking.webp" width="780" height="1692" alt="76カ国の平均年収ランキングで国名を検索できる画面" loading="lazy">
+        <div>
+          <p>76カ国の平均年収を高い順・低い順に。国名で検索でき、自分の年収を入力せずに見られます。</p>
+          <a class="feature-image zoom" href="assets/ja/ranking.webp" aria-label="国別ランキング · 画面を拡大">
+            <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M7 10h6M10 7v6m5 2 6 6"/></svg>画面を拡大</span>
+          </a>
+        </div>
+      </div>
+    </details>
+<details name="features" data-screen="averages" >
+      <summary><svg aria-hidden="true"><use href="#averages"/></svg>物価と為替で比較</summary>
+      <div class="feature-body">
+        <img class="feature-shot" src="assets/ja/averages.webp" width="780" height="1692" alt="為替と物価を切り替えて33カ国の平均年収を比較する画面" loading="lazy">
+        <div>
+          <p>日本を含む33カ国の平均年収を、為替レートで円に換算した金額と、物価の差を考慮した金額で見比べられます。</p>
+          <a class="feature-image zoom" href="assets/ja/averages.webp" aria-label="物価と為替で比較 · 画面を拡大">
+            <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M7 10h6M10 7v6m5 2 6 6"/></svg>画面を拡大</span>
+          </a>
+        </div>
+      </div>
+    </details>
+<details name="features" data-screen="persist" >
+      <summary><svg aria-hidden="true"><use href="#persist"/></svg>年収の記録</summary>
+      <div class="feature-body">
+        <img class="feature-shot" src="assets/ja/persist.webp" width="780" height="1692" alt="年収460万円から500万円への変化を示す記録画面" loading="lazy">
+        <div>
+          <p>昇給や転職の前後で、年収がいくら変わったか。見込みと実績を分けて記録し、グラフで振り返れます。</p>
+          <a class="feature-image zoom" href="assets/ja/persist.webp" aria-label="年収の記録 · 画面を拡大">
+            <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M7 10h6M10 7v6m5 2 6 6"/></svg>画面を拡大</span>
+          </a>
+        </div>
+      </div>
+    </details>
+<details name="features" data-screen="share" >
+      <summary><svg aria-hidden="true"><use href="#share"/></svg>結果を共有</summary>
+      <div class="feature-body">
+        <img class="feature-shot" src="assets/ja/share.webp" width="780" height="1692" alt="年収額を非公開にした共有プレビュー画面" loading="lazy">
+        <div>
+          <p>年収額を隠したまま、ピラミッドと順位の目安を画像で共有できます。金額を含めるかはその都度選べます。</p>
+          <a class="feature-image zoom" href="assets/ja/share.webp" aria-label="結果を共有 · 画面を拡大">
+            <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M7 10h6M10 7v6m5 2 6 6"/></svg>画面を拡大</span>
+          </a>
+        </div>
+      </div>
+    </details>
+        </div>
+      </div>
+    </section>
+    <div class="shell reading">
+      <section id="data" aria-labelledby="data-title">
+        <h2 id="data-title">データと出典</h2>
+        <p>世界年収マップは、国際労働機関（ILO）、OECD、世界銀行、国税庁などの公開統計を使って年収を比較します。</p>
+        <details class="references">
+          <summary>統計の対象と計算方法を見る</summary>
+          <dl><div><dt>世界の年収ピラミッド</dt><dd>82カ国の給与所得者の2021年の分布を使います。週40時間相当の給与水準に、物価を調整した入力額を当てはめます。<br><a href="https://www.ilo.org/sites/default/files/2024-11/GWR-2024_Layout_E_RGB_Web.pdf">ILO『世界賃金報告 2024–25』第7章 ↗</a></dd></div>
+<div><dt>日本の年収ピラミッド</dt><dd>2025年に1年を通じて勤務した民間の給与所得者が対象です。<br><a href="https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/minkan.htm">国税庁「民間給与実態統計調査」 ↗</a></dd></div>
+<div><dt>76カ国の平均年収ランキング</dt><dd>2024年の平均月額給与を12倍した年額を使います。<br><a href="https://rplumber.ilo.org/dataexplorer/?id=EAR_EMTA_SEX_CUR_NB_A&amp;lang=en">ILOSTAT 平均月額給与 ↗</a></dd></div>
+<div><dt>33カ国の平均年収比較</dt><dd>2025年のフルタイム換算の平均年間給与です。<br><a href="https://www.oecd.org/en/data/indicators/average-annual-wages.html">OECD 平均年間給与 ↗</a></dd></div>
+<div><dt>物価・通貨の換算</dt><dd>各年の購買力平価や消費者物価指数、年平均為替レートを使います。<br><a href="https://data.worldbank.org/indicator/PA.NUS.PRVT.PP">世界銀行 購買力平価 ↗</a></dd></div></dl>
+          <p>給与の分布と各国の平均年収は、対象者や調査年が異なります。国・地域によっては比較できない項目があります。</p>
+        </details>
+      </section>
+      <section id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+<details><summary>年収500万円は、世界で何位くらいですか？</summary><p>日本在住で額面年収500万円の場合、世界年収マップでは、給与の高い順に100人を並べると上から10〜25位くらいが目安です。ILOの給与分布に当てはめた参考値で、世界の全人口を調べた実際の順位とは異なります。</p></details>
+<details><summary>額面と手取り、どちらを入力しますか？</summary><p>税金や社会保険料を引く前の額面年収を入力します。会社員なら、賞与を含む源泉徴収票の「支払金額」が目安です。居住国・地域と通貨も選べます。</p></details>
+<details><summary>ランキングに日本がないのはなぜですか？</summary><p>76カ国のランキングに使ったILOSTATの2024年の集計には、日本の該当データがありません。日本の平均年収は、OECDの2025年の統計を使った33カ国の比較で確認できます。</p></details>
+<details><summary>入力した年収は他の人に見えますか？</summary><p>年収の計算は端末内で行い、記録は自分で保存したときだけ端末に残ります。共有する画像や文章には、初期設定では年収額が入りません。共有前にプレビューで内容を確認できます。</p></details>
+<details><summary>無料で使えますか？ 登録は必要ですか？</summary><p>無料で、会員登録やログインは不要です。年収を入力せずに国別ランキングを見ることもできます。アプリ内にはバナー広告や起動時の広告があります。</p></details>
+      </section>
+    </div>
+    <section class="shell closing" aria-labelledby="cta-title">
+      <img src="assets/ja/icon.png" width="76" height="76" alt="">
+      <h2 id="cta-title">あなたの年収も、<wbr>世界と比べてみよう。</h2>
+      <a class="store" href="https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile&amp;hl=ja"><img src="assets/ja/play.png" alt="Google Play で手に入れよう" width="646" height="250" loading="lazy"></a>
     </section>
   </main>
-
-  <footer class="site-footer">
+  <footer>
     <div class="shell">
-      <div class="footer-cta">
-        <img src="assets/icon.png" width="56" height="56" alt="">
-        <h2>世界の給与を、見にいこう。</h2>
-        <a class="store-link store-link-primary footer-store" href="https://play.google.com/store/apps/details?id=app.worldsalarymap.mobile">
-          <span>Google Playで見る</span>
-          <svg aria-hidden="true"><use href="#arrow-right"/></svg>
-        </a>
-      </div>
-      <div class="footer-bottom">
-        <nav aria-label="運営情報">
-          <a href="https://hinomaru-labs.com/privacy.html">プライバシーポリシー</a>
-          <a href="https://forms.gle/6wrJ3Bc4ykjZkRmm7">お問い合わせ</a>
-        </nav>
+      <a href="#top" class="brand"><img alt="" src="assets/ja/icon.png" width="36" height="36">世界年収マップ</a>
+      <nav aria-label="運営情報">
+        <a href="https://hinomaru-labs.com/privacy.html">プライバシーポリシー</a>
+        <a href="https://forms.gle/6wrJ3Bc4ykjZkRmm7">お問い合わせ</a>
         <a href="https://hinomaru-labs.com/">Hinomaru Labs</a>
-      </div>
+      </nav>
     </div>
   </footer>
+  <dialog id="preview" aria-label="アプリ画面の拡大表示">
+    <form method="dialog"><button aria-label="閉じる" autofocus><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5" stroke="currentColor" stroke-width="2"/></svg></button></form>
+    <img src="assets/ja/result.webp" width="780" height="1692" alt="">
+  </dialog>
 </body>
 </html>
