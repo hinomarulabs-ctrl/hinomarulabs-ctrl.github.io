@@ -1,0 +1,56 @@
+/* Local Noto Serif subsets. See the OFL in each locale’s assets directory. */
+@font-face {
+  font-family: "Letter Serif";
+  src: url("../../en/assets/letters/serif.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 500;
+}
+@font-face {
+  font-family: "Letter SC";
+  src: url("../../zh-cn/assets/letters/serif.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 600;
+}
+@font-face {
+  font-family: "Letter TC";
+  src: url("../../zh-tw/assets/letters/serif.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 600;
+}
+html:lang(zh-Hans) { font-family: "Letter SC", "Songti SC", serif }
+html:lang(zh-Hant) { font-family: "Letter TC", "Songti TC", serif }
+html:lang(en) { font-family: "Letter Serif", Georgia, serif; font-weight: 500 }
+html:lang(en) :is(h1, #features-title, .walkthrough h3, #download h2) { text-indent: 0; letter-spacing: 0 }
+html:lang(en) h1 { font-size: 4.65vw; line-height: 1.25; letter-spacing: -.04em }
+html:lang(en) h1 span { font-size: 1em; margin-left: 0; font-style: italic }
+html:lang(en) .intro { font-size: 1.5vw; letter-spacing: 0; line-height: 1.7 }
+html:lang(en) .free { letter-spacing: .01em }
+html:lang(en) #privacy h2 { font-size: 3.65vw; letter-spacing: -.04em }
+html:lang(en) #privacy p { font-size: clamp(16px, 1.55vw, 34px); line-height: 1.7 }
+html:lang(en) #download h2 { text-align: center }
+html:lang(en) .walkthrough h3 { font-size: 2.3vw; letter-spacing: -.03em }
+html:lang(en) .step-copy { line-height: 1.65 }
+html:lang(en) #faq-title img { margin-left: 0 }
+html:lang(zh) h1 { font-size: 4.55vw }
+html:lang(zh) h1 span { font-size: 1.08em }
+html:lang(zh) .intro { font-size: 1.72vw }
+html:lang(zh) .message { top: 16% }
+@media (min-width: 741px) and (max-width: 1050px) {
+  html:lang(en) .intro { font-size: 1.7vw }
+  html:lang(en) .message { width: 41% }
+  html:lang(zh) .intro { font-size: 1.95vw }
+}
+@media (max-width: 740px) {
+  html:lang(en) h1 { font-size: min(9.85vw, 59px) }
+  html:lang(en) .intro { font-size: min(3.85vw, 22px) }
+  html:lang(en) #features-title { font-size: 6.2vw }
+  html:lang(en) .walkthrough h3 { font-size: 5vw }
+  html:lang(en) #privacy h2 { font-size: 7.2vw }
+  html:lang(en) #privacy p { font-size: clamp(15px, 4vw, 21px) }
+  html:lang(en) #faq-title img { margin-left: 4vw }
+  html:lang(en) #download h2 { font-size: 6vw }
+  html:lang(zh) .message { top: 6% }
+  html:lang(zh) h1 { font-size: min(9.2vw, 55px) }
+  html:lang(zh) h1 span { margin-left: .5em }
+  html:lang(zh) .intro { font-size: min(4.15vw, 23px) }
+}

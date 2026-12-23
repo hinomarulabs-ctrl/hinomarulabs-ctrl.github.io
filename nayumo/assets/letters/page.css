@@ -1,0 +1,309 @@
+/* Noto Serif JP, SIL OFL 1.1. The subset covers the Japanese page and preview labels. */
+@font-face {
+  font-family: "Nayumo Mincho";
+  src: url("mincho-ja.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+:root {
+  --ink: #5e0718;
+  --red: #750a21;
+  --gold: #ba883f;
+  --line: #c4975c;
+  --paper: #fff8ef;
+  --script: "Times New Roman", "Liberation Serif", serif;
+  --body: clamp(16px, 1.48vw, 25px);
+  --badge: clamp(44px, 4.35vw, 84px);
+  font: 600 var(--body)/1.8 "Nayumo Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+* { box-sizing: border-box }
+body, h1, h2, p { margin: 0 }
+body { background: linear-gradient(#fff9f1b3, #fff9f1b3), url(paper.webp) }
+h1, h2 { font-weight: inherit; line-height: 1.38 }
+a { color: inherit; text-decoration: none }
+img, svg { display: block }
+svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 1.6 }
+.symbols { position: absolute; width: 0; height: 0 }
+button { font: inherit; border: 0; background: transparent; padding: 0; color: inherit }
+button, summary { cursor: pointer }
+summary { display: flex; align-items: center; list-style: none }
+summary::-webkit-details-marker { display: none }
+:focus-visible { outline: 3px solid #b57113; outline-offset: 4px }
+.skip { position: fixed; top: -6em; z-index: 20; background: white; padding: .5em }
+.skip:focus { top: 0 }
+::selection { background: #edd0cb; color: #490014 }
+
+header {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 2.25vw;
+  padding: 0 2.4vw 0 3.2vw;
+  height: clamp(72px, 5.6vw, 115px);
+  border-bottom: 1px solid var(--gold);
+  font-size: clamp(15px, 1.4vw, 28px);
+}
+.brand, .intro i { font: bold italic 1.15em/1 var(--script) }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .24em;
+  margin-right: auto;
+  font-size: clamp(34px, 3.45vw, 76px);
+}
+.brand img { width: 1.39em; height: auto; filter: drop-shadow(1px 2px 2px #6423104d) }
+.links, .download-link { display: flex; align-items: center }
+.links { gap: 3.45vw }
+.links a { padding: .5em 0 }
+.popover { position: relative; font-size: .94em }
+.popover summary { min-height: 44px; gap: .35em }
+.lang summary::before { content: ""; height: 1.35em; border-left: 1px solid var(--line); margin-right: 1.4vw }
+.lang svg:last-child { width: .8em; stroke-width: 2.2 }
+.lang[open] svg:last-child { transform: rotate(180deg) }
+.popover nav {
+  position: absolute;
+  min-width: 10em;
+  right: 0;
+  top: 100%;
+  background: var(--paper);
+  padding: .45em 0;
+  box-shadow: 0 10px 25px #3c0c062b;
+  border: 1px solid #d6b689;
+  border-radius: .5em;
+}
+.popover a { display: block; padding: .62em 1.3em }
+.popover a:hover, [aria-current] { background: #f8e6d6 }
+.download-link { background: var(--red); color: var(--paper); gap: .5em; padding: .45em 1.2em; font-size: .92em; border-radius: 2em }
+.menu { display: none }
+
+/* Desk and live type */
+.hero {
+  position: relative;
+  height: 54.7vw;
+  border-bottom: 1px solid var(--gold);
+  isolation: isolate;
+  background: #f9e8d4;
+}
+.desk, #privacy > img { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1 }
+.message { position: absolute; top: 18%; left: 9.4%; width: 36.8% }
+h1 { font-size: 4.22vw; letter-spacing: .015em; line-height: 1.32; white-space: nowrap }
+h1 span { font-size: 1.14em }
+.ornament {
+  display: flex;
+  align-items: center;
+  gap: .35vw;
+  color: var(--gold);
+  margin: 1.72vw auto 1.25vw;
+  width: 52%;
+}
+.ornament svg { width: 1.55vw; height: 1.7vw }
+.ornament::before, .ornament::after {
+  content: "";
+  flex: 1;
+  height: 5px;
+  background: radial-gradient(circle at 2px center,currentColor 1.6px,transparent 2px) no-repeat,
+              linear-gradient(currentColor,currentColor) center / 100% 1px no-repeat;
+}
+.ornament::after { transform: rotate(180deg) }
+.intro { margin-left: 1.2%; white-space: nowrap; font-size: 1.49vw; line-height: 1.78; letter-spacing: .012em }
+.stores { display: flex; justify-content: center; align-items: center; gap: calc(var(--badge) * .4) }
+.message .stores { margin-top: 3.35vw }
+.stores img { height: var(--badge); width: auto }
+.stores a, .download-link { transition: transform .22s, filter .22s }
+.free { font-size: 1.31vw; text-align: center; margin-top: 1vw; letter-spacing: .045em }
+.next { position: absolute; left: 50%; bottom: 1%; transform: translateX(-50%); padding: .7em }
+.next svg { width: 2.6vw; height: 2.6vw; stroke-width: 1.2 }
+.phone {
+  position: relative;
+  width: 21%;
+  aspect-ratio: .482;
+  border-radius: 16% / 7.75%;
+  background: linear-gradient(115deg,#725332,#ffdf96 10%,#fff3cf 28%,#a37042 51%,#fff3bf 78%,#b0773b);
+  box-shadow: inset 0 0 0 1px #896236, inset 0 0 0 2px #fff4cf, 0 3px 0 #b6905b,
+              0 5px 0 #80522a, .25vw .7vw .55vw #441e1266, 1.1vw 1.75vw 1.5vw #471e1645;
+}
+.phone::before, .phone::after { content: ""; position: absolute; background: #090605; z-index: 1 }
+.phone::before { inset: 1% 2%; border-radius: 15% / 7.3%; box-shadow: 0 0 0 1px #321b15 }
+.phone::after { width: 29%; height: 3.8%; top: 3.4%; left: 35.5%; border-radius: 3vw; background: radial-gradient(circle at 86% 48%,#18192a 1.3%,#010102 4.5%) }
+.phone img {
+  position: absolute;
+  inset: 2% 4%;
+  width: 92%;
+  height: 96%;
+  border-radius: 14.5% / 7%;
+  z-index: 1;
+}
+.phone::after { z-index: 2 }
+.hero .phone { position: absolute; width: 21.05%; left: 64.35%; top: 45%; transform: translate(-50%, -50%) rotate(10deg) }
+
+/* Writing, storing and rereading */
+#features { padding: 1.8vw 6.2vw 7vw; overflow: hidden }
+.rule { display: flex; align-items: center; height: 6vw }
+.rule::before, .rule::after { content: ""; border-top: 1px solid var(--line); flex: 1 }
+.rule img { width: 12.8vw; object-fit: contain; height: auto; margin: 0 -1vw; filter: drop-shadow(1px 3px 3px #6d270f38) }
+#features-title { font-size: 4.45vw; text-align: center; margin: 1vw 0 3.9vw; text-indent: 1em; letter-spacing: .028em }
+.walkthrough {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4vw;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.walkthrough li { min-width: 0; text-align: center }
+.walkthrough h3 { margin: 0; font-size: 2.06vw; font-weight: inherit; line-height: 1.45; text-indent: .75em }
+.walkthrough h3 span {
+  display: flex;
+  align-items: center;
+  gap: .4em;
+  color: var(--red);
+  font: italic 3.15vw/1 var(--script);
+  text-indent: 0;
+  margin-bottom: .4em;
+}
+.walkthrough h3 span::before, .walkthrough h3 span::after {
+  content: "";
+  height: 1px;
+  background: var(--line);
+  flex: 1;
+}
+.walkthrough .phone { width: 61%; margin: 2vw auto 3vw }
+.step-copy { font-size: clamp(15px, 1.36vw, 27px); line-height: 1.85; text-align: left; text-wrap: pretty }
+.step-copy .more { margin-top: .65em }
+
+.questions details { border-bottom: 1px solid var(--line) }
+summary svg { flex: none }
+.questions summary svg { margin-left: auto; width: 1em; height: 1em; stroke-width: 2 }
+summary use[href="#minus"], [open] > summary use[href="#plus"] { display: none }
+[open] > summary use[href="#minus"] { display: block }
+.more { display: inline-flex; gap: .3em; align-items: center; margin-top: 1em; border-bottom: 1px solid currentColor; color: var(--red); line-height: 1.8 }
+.more svg { width: 1.05em; transition: transform .2s }
+
+/* Privacy and questions */
+#privacy { isolation: isolate; position: relative; display: flex; align-items: center; min-height: 38vw; background: #f5d8cc }
+#privacy > div { width: 43%; margin-left: 7.7%; padding: 4vw 0 }
+#privacy h2 { font-size: 4.15vw; margin-bottom: 1.7vw }
+#privacy p { max-width: 37vw; font-size: clamp(16px, 1.7vw, 34px) }
+#privacy .more { margin-top: 2.5vw; font-size: clamp(16px, 1.75vw, 34px) }
+#faq { display: grid; grid-template-columns: 35% auto; padding: 7.5vw 8vw 8vw }
+#faq-title { font-size: 5.2vw; line-height: 1.22; padding: 1.25vw 0 0 1vw }
+#faq-title img { width: 10vw; margin: 1.8vw 0 0 2.8vw; filter: drop-shadow(.3vw .5vw .35vw #7320063b); transform: rotate(-12deg) }
+.questions summary { padding: 1.52vw .7vw; font-size: clamp(19px, 2.06vw, 40px); gap: 1em }
+.questions details[open] { padding-bottom: 1.5em }
+.questions p { font-size: .96em; padding: 0 .7vw; color: #49232a; line-height: 2 }
+.questions p + p { margin-top: .8em }
+.questions .more { margin-left: .7vw }
+
+/* Download and footer */
+#download, footer { color: #fff6e5; background: #630b1f url(wine.webp) }
+#download { display: flex; align-items: center; justify-content: center; gap: 5vw; padding: 1.7vw 4vw }
+.bundle { width: 26%; height: auto; filter: drop-shadow(.3vw 1vw .8vw #27020a91) }
+#download h2 { font-size: 3.45vw; text-indent: 1em; margin-bottom: 2.8vw }
+footer { display: flex; margin-top: -1px; align-items: center; padding: 2vw 7vw 2.6vw; position: relative }
+footer::before { content: ""; position: absolute; inset: 0 5% auto; border-top: 1px solid #d5ac68 }
+footer .brand { font-weight: normal; font-size: 3.5vw }
+footer nav { display: flex; align-items: center; font-size: clamp(14px, 1.4vw, 28px) }
+footer nav a { padding: 0 2.5vw; line-height: 1.15; border-left: 1px solid #efd9bc }
+footer nav a:last-child { padding-right: 0 }
+
+html:has(dialog[open]) { overflow: hidden }
+dialog { padding: 0 1em 1em; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); color: var(--ink); max-height: 96dvh; max-width: 96vw }
+dialog::backdrop { background: #2c080ecc }
+dialog form { position: absolute; right: .3em; top: .3em }
+dialog button { display: grid; place-items: center; width: 44px; height: 44px }
+dialog svg { transform: rotate(45deg); width: 28px; height: 28px }
+dialog h2 { margin: 1em 2.5em 1em 0; font-size: clamp(16px, 2vw, 22px) }
+dialog img { width: min(77vw, 37dvh, 400px); border-radius: 14px; margin: auto }
+@media (hover: hover) {
+  .links a:hover, footer nav a:hover { text-decoration: underline; text-underline-offset: .4em }
+  .stores a:hover, .download-link:hover { transform: translateY(-2px); filter: brightness(1.22) }
+  .more:hover svg { transform: translate(2px, -2px) }
+  summary:hover { color: #99243d }
+}
+
+@media (min-width: 741px) and (max-width: 1050px) {
+  header { height: 7.8vw; min-height: 62px }
+  .links { gap: 2vw }
+  .hero { height: 59vw }
+  .message { left: 7%; top: 15%; width: 40% }
+  .intro { font-size: 1.68vw }
+  .hero .phone { top: 47%; width: 22% }
+  .free { font-size: 1.5vw }
+  .walkthrough .phone { width: 72% }
+  .questions p { font-size: 16px }
+  #privacy > div { margin-left: 6.4% }
+  #privacy p { max-width: 40vw }
+}
+@media (max-width: 740px) {
+  :root { --badge: min(12.45vw, 66px) }
+  header { height: clamp(58px, 15vw, 76px); padding: 0 3.7vw; gap: 2.8vw; font-size: 15px }
+  .brand { font-size: clamp(27px, 7.6vw, 39px) }
+  .lang summary::before, .links, .download-link { display: none }
+  .menu { display: block }
+  .menu summary { width: 35px; justify-content: center }
+  .menu svg { width: 24px; height: 24px }
+  .menu nav { min-width: 12em }
+  .hero { height: 192vw; max-height: 1140px }
+  .message { width: 100%; left: 0; top: 6.5%; text-align: center }
+  h1 { font-size: min(8.52vw, 53px); line-height: 1.38; text-indent: .55em }
+  h1 span { display: inline-block; margin-left: .35em }
+  .ornament { width: 48%; gap: 1vw; margin: min(3.7vw, 23px) auto min(3vw, 19px) }
+  .ornament svg { height: min(4vw, 26px); width: min(4vw, 26px) }
+  .intro { font-size: min(3.69vw, 22px); margin: 0; line-height: 1.9; letter-spacing: 0 }
+  .message .stores { margin-top: min(5vw, 28px) }
+  .stores { gap: 3vw }
+  .free { font-size: min(3.4vw, 19px); margin-top: min(2vw, 13px) }
+  .hero .phone { left: 43.5%; top: 72.7%; width: min(41.5vw, 241px); transform: translate(-50%, -50%) rotate(8deg) }
+  .phone { box-shadow: inset 0 0 0 1px #9b7444, 0 2px 0 #a87843, 2px 5px 4px #441e124d, 8px 12px 13px #471e1645 }
+  .next { display: none }
+  #features { padding: 6vw 6vw 12vw }
+  .rule { height: 9vw }
+  .rule img { width: 22vw }
+  #features-title { font-size: 5.76vw; white-space: nowrap; text-indent: .65em; margin: 3.5vw 0 6vw; letter-spacing: 0 }
+  .walkthrough { grid-template-columns: 1fr; gap: 8vw }
+  .walkthrough li {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 6vw;
+    align-content: center;
+    text-align: left;
+  }
+  .walkthrough li + li { padding-top: 8vw; border-top: 1px solid var(--line) }
+  .walkthrough .phone { grid-area: 1 / 1 / 3 / 2; width: 100%; margin: 0; align-self: center }
+  .walkthrough li:nth-child(even) { grid-template-columns: 1fr 40% }
+  .walkthrough li:nth-child(even) .phone { grid-column: 2 }
+  .walkthrough h3 { align-self: end; text-indent: 0; font-size: 4.65vw; margin-bottom: .6em; text-wrap: balance }
+  .walkthrough h3 span { font-size: 7vw; margin-bottom: .35em }
+  .walkthrough h3 span::before { display: none }
+  .step-copy { font-size: clamp(14px, 3.85vw, 21px); line-height: 1.75 }
+  .step-copy .more { font-size: min(3.78vw, 20px); padding-block: .3em; gap: .1em }
+  #privacy { display: block; background: #f9e4da; padding: 11vw 8% 65vw; overflow: hidden }
+  #privacy > img { inset: auto 0 0 auto; width: 165%; height: auto; mask-image: linear-gradient(transparent, black 22%) }
+  #privacy > div { width: auto; padding: 0; margin: 0 }
+  #privacy h2, #faq-title { font-size: 7.65vw; line-height: 1.4; margin-bottom: .65em }
+  #privacy p, #privacy .more, .questions p { font-size: clamp(15px, 4vw, 21px); max-width: none; line-height: 1.95 }
+  #privacy .more { margin-top: 1.2em }
+  #faq { display: block; padding: 12vw 7% 14vw }
+  #faq-title { display: flex; align-items: center; gap: 0; padding: 0 }
+  #faq-title br { display: none }
+  #faq-title img { width: 13vw; margin: 0 0 0 4vw }
+  .questions summary { font-size: clamp(15px, 4.3vw, 23px); padding: 1em 0; gap: .5em }
+  #privacy p { text-wrap: pretty }
+  #download { flex-direction: column; gap: 1vw; padding: 6vw 0 11vw }
+  .bundle { width: 43% }
+  #download h2 { font-size: 5.4vw; margin-bottom: 6vw }
+  footer { display: block; text-align: center; padding: 7vw 4vw }
+  footer .brand { font-size: 8vw; margin-bottom: 4vw }
+  footer nav { display: grid; grid-template-columns: 1fr 1.3fr; line-height: 1.5; font-size: clamp(13px, 3.3vw, 17px) }
+  footer nav a, footer nav a:last-child { padding: .8em .72em; border: 0 }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto }
+  * { transition: none !important }
+}

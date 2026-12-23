@@ -1,44 +1,44 @@
 # Nayumo
 
-Nayumo 是一款免費的 Android 煩惱與心情筆記 App。支援書寫範本、標籤搜尋與 App 鎖，記錄儲存在裝置內。想聊一聊時，也能為 ChatGPT、Gemini 等外部 AI 準備諮詢內容。
+把沒說出口的話寫成一封不寄出的信。Nayumo 是免費的私人日記 App，支援草稿自動儲存、書寫範本、內文搜尋、標籤與應用程式鎖。在 iPhone 和 Android 上都能使用，免註冊。
 
-## 官方資訊
-- 繁體中文產品介紹: https://hinomaru-labs.com/nayumo/zh-tw/
-- 日文產品介紹: https://hinomaru-labs.com/nayumo/
-- 英文產品介紹: https://hinomaru-labs.com/nayumo/en/
-- 簡體中文產品介紹: https://hinomaru-labs.com/nayumo/zh-cn/
+## 官方連結
+
+- Nayumo: https://hinomaru-labs.com/nayumo/zh-tw/
+- App Store: https://apps.apple.com/app/id6824499792?l=zh-Hant
 - Google Play: https://play.google.com/store/apps/details?id=com.hinomarulabs.nayumo&hl=zh_TW
-- 開發者: Hinomaru Labs (https://hinomaru-labs.com/)
+- Hinomaru Labs: https://hinomaru-labs.com/
 - 使用條款: https://hinomaru-labs.com/nayumo/terms.html
-- 隱私權政策: https://hinomaru-labs.com/privacy.html
 - 支援: https://hinomaru-labs.com/support.html
+- 隱私權政策: https://hinomaru-labs.com/privacy.html
 
-## 產品事實
-- 支援平台: Android
-- 費用: 免費（含廣告）。外部 AI 服務的使用條款與費用依各服務規定。
-- App 語言: 日文、英文、簡體中文、繁體中文。
-- 記錄儲存在裝置內，不提供 App 自有的雲端同步。Markdown 或 ZIP 匯出不會自動移轉或同步記錄。
-- AI 交流透過外部服務進行。使用者確認、編輯、複製內容後，自行貼上並傳送。記錄不會自動傳送給 AI。
-- 本 App 不用於醫療診斷或治療。
+## 寫一封信，收好，想讀時再打開。
+
+- 寫幾句話，或寫滿一頁。草稿會自動儲存，下次想寫時，接著寫就好。
+- 輕點「收好」，把信放進信匣。回到首頁，信裡的話就藏起來了。
+- 信封上有日期和幾行內文。還記得信裡的某個詞嗎？搜尋內文或用標籤篩選，就能找到那封信。
+
+信件儲存在你的裝置上。開啟應用程式鎖後，可以使用裝置的生物辨識或密碼來解鎖 Nayumo。
 
 ## 常見問題
 
-### Nayumo 是什麼 App？
-Nayumo 是一款把煩惱與心情寫下來、暫時放在這裡的筆記 App。支援書寫範本、標籤搜尋，以及為外部 AI 準備諮詢內容。本 App 不用於醫療診斷或治療。
-
 ### Nayumo 可以免費使用嗎？
-可以免費使用。
 
-### AI 交流是在 Nayumo 內進行的嗎？
-交流透過 ChatGPT、Gemini 等外部 AI 服務進行。你可以在 Nayumo 選擇希望得到的回應，確認並編輯內容後複製，再自行貼到外部 AI 並傳送。
+可以，免註冊。App 內會顯示廣告。外部 AI 服務的使用條款與費用由各服務提供者決定。
 
-### 記錄會自動傳送給 AI 嗎？
-不會。Nayumo 不會自動把記錄傳送給外部 AI。請先確認諮詢內容，再自行複製、貼上並傳送。傳送給外部 AI 的內容，將依該服務的政策處理。
+### 寫好的信會寄給別人嗎？
 
-### 沒有網路時也能使用嗎？
-沒有網路時，也可以寫筆記和查看裝置內儲存的記錄。廣告、外部 AI 服務和支援頁面等需要網路連線。
+不會。輕點「收好」只會把信放進你的信匣。Nayumo 不會自動把信傳給其他人或外部 AI 服務。
 
-### 可以同步記錄或移轉到新裝置嗎？
-Nayumo 不提供自己的雲端同步功能，記錄儲存在裝置內。你可以將所需記錄匯出為 Markdown 或 ZIP 檔案，但這不代表能自動移轉或同步到另一台裝置。
+### 如何向 AI 諮詢？
 
-更新日期: 2026-10-23
+打開一封信，選擇「向 AI 諮詢」，再選擇你希望得到的回應，例如希望有人傾聽。你可以確認並編輯訊息，複製後貼到 ChatGPT 或 Gemini，再自行送出。
+你送出的內容適用該服務的政策。Nayumo 不用於醫療診斷或治療。
+
+### 離線也能使用嗎？
+
+可以離線寫信，也能閱讀已儲存的信件。顯示廣告和使用外部 AI 服務時需要連上網路。
+
+### 換手機前需要做什麼？
+
+換手機前，請先把想保留的信匯出成 Markdown 或 ZIP 檔案，妥善保存。Nayumo 沒有內建雲端同步功能，也不會自動將信件移轉到新手機。
