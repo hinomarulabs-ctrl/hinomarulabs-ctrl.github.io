@@ -1,79 +1,303 @@
-<!doctype html>
-<html lang="zh-TW"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fffaf2"><meta name="robots" content="index,follow">
-<title>通知收件匣｜整理好通知，需要時找得到。</title>
-<meta name="description" content="工作訊息、購物安排、待辦事項。通知收件匣可儲存所選 App 的通知，透過標籤分類、搜尋，方便時再回來查看。通知內容僅在裝置內管理。">
+<!DOCTYPE html>
 
-<link rel="canonical" href="https://hinomaru-labs.com/notifypost/zh-tw/"><link rel="icon" href="../assets/icon.png" type="image/png"><link rel="stylesheet" href="../styles.css?v=20261014-play-badge"><script src="../app.js?v=20261014-play-badge" defer></script>
-<link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/notifypost/"><link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/notifypost/en/"><link rel="alternate" hreflang="zh-CN" href="https://hinomaru-labs.com/notifypost/zh-cn/"><link rel="alternate" hreflang="zh-TW" href="https://hinomaru-labs.com/notifypost/zh-tw/"><link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/notifypost/ko/"><link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/notifypost/">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="zh_TW">
-  <meta property="og:url" content="https://hinomaru-labs.com/notifypost/zh-tw/">
-  <meta property="og:title" content="通知收件匣｜整理好通知，需要時找得到。">
-  <meta property="og:description" content="儲存所選 App 的通知，用標籤整理，稍後再查看。讓通知跟上你的步調。">
-  <meta property="og:image" content="https://hinomaru-labs.com/notifypost/zh-tw/assets/feature.png">
-  <meta property="og:image:secure_url" content="https://hinomaru-labs.com/notifypost/zh-tw/assets/feature.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="500">
-  <meta property="og:image:alt" content="通知收件匣｜整理好通知，需要時找得到。">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="通知收件匣｜整理好通知，需要時找得到。">
-  <meta name="twitter:description" content="儲存所選 App 的通知，用標籤整理，稍後再查看。讓通知跟上你的步調。">
-  <meta name="twitter:image" content="https://hinomaru-labs.com/notifypost/zh-tw/assets/feature.png">
-  <meta name="twitter:image:alt" content="通知收件匣｜整理好通知，需要時找得到。">
-</head><body>
-<a class="skip-link" href="#main">跳至主要內容</a>
-<header class="site-header"><div class="container header-inner">
-<a href="#" class="brand" aria-label="通知收件匣，回到頂端"><img src="../assets/icon.png" width="40" height="40" alt=""><span>通知收件匣</span></a>
-<nav id="main-nav" aria-label="主要導覽"><a href="#how-it-works">使用方式</a><a href="#privacy">裝置內儲存</a><a href="#faq">常見問題</a><a class="play-badge play-badge--nav" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.notificationinbox&amp;hl=zh-TW" target="_blank" rel="noopener noreferrer"><img src="../assets/google-play/zh-tw.png" width="478" height="142" alt="在 Google Play 立即下載"></a></nav>
-<div class="header-controls"><details class="language-picker"><summary aria-label="選擇語言: 繁體中文"><span lang="zh-TW">繁體</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="language-panel"><p id="language-title">語言</p><nav aria-labelledby="language-title"><a class="language-link" href="../" lang="ja" hreflang="ja">日本語</a><a class="language-link" href="../en/" lang="en" hreflang="en">English</a><a class="language-link" href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a><span class="language-current" lang="zh-TW" aria-current="page">繁體中文</span><a class="language-link" href="../ko/" lang="ko" hreflang="ko">한국어</a></nav></div></details><button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="開啟選單"><span></span><span></span></button></div></div></header>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>通知收件匣 NotifyPost｜儲存、搜尋 Android 通知紀錄</title>
+<meta content="不小心滑掉通知了嗎？通知收件匣會將你選的 App 通知自動存在手機裡。用關鍵字搜尋通知紀錄，找出碰面地點或飯店訂房資訊，也能加備註、設提醒。" name="description"/>
+<meta content="#fffcf7" name="theme-color"/>
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<link href="https://hinomaru-labs.com/notifypost/zh-tw/" rel="canonical"/>
+<link href="https://hinomaru-labs.com/notifypost/" hreflang="ja" rel="alternate"/>
+<link href="https://hinomaru-labs.com/notifypost/en/" hreflang="en" rel="alternate"/>
+<link href="https://hinomaru-labs.com/notifypost/zh-cn/" hreflang="zh-CN" rel="alternate"/>
+<link href="https://hinomaru-labs.com/notifypost/zh-tw/" hreflang="zh-TW" rel="alternate"/>
+<link href="https://hinomaru-labs.com/notifypost/ko/" hreflang="ko" rel="alternate"/>
+<link href="https://hinomaru-labs.com/notifypost/" hreflang="x-default" rel="alternate"/>
+<link href="../assets/icon.png" rel="icon" type="image/png"/>
+<link href="../assets/icon.png" rel="apple-touch-icon"/>
+<link as="image" fetchpriority="high" href="../assets/ja-110/river.webp" rel="preload"/>
+<link href="../assets/intl-110/zh-tw/title.css" rel="stylesheet"/>
+  <link href="../assets/ja-110/site.css" rel="stylesheet"/>
+  <link href="../assets/intl-110/layout.css" rel="stylesheet"/>
+<script defer="" src="../assets/ja-110/site.js"></script>
+<meta content="website" property="og:type"/>
+<meta content="zh_TW" property="og:locale"/>
+<meta content="通知收件匣" property="og:site_name"/>
+<meta content="https://hinomaru-labs.com/notifypost/zh-tw/" property="og:url"/>
+<meta content="通知收件匣｜滑掉的通知，還能回頭看" property="og:title"/>
+<meta content="不小心滑掉通知了嗎？通知收件匣會將你選的 App 通知自動存在手機裡。用關鍵字搜尋通知紀錄，找出碰面地點或飯店訂房資訊，也能加備註、設提醒。" property="og:description"/>
+<meta content="https://hinomaru-labs.com/notifypost/assets/intl-110/zh-tw/share.jpg" property="og:image"/>
+<meta content="image/jpeg" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Android 手機上的通知收件匣，旁邊有隻抱著信封的海獺。" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@HinomaruLabsJP" name="twitter:site"/>
+<meta content="通知收件匣｜滑掉的通知，還能回頭看" name="twitter:title"/>
+<meta content="不小心滑掉通知了嗎？通知收件匣會將你選的 App 通知自動存在手機裡。用關鍵字搜尋通知紀錄，找出碰面地點或飯店訂房資訊，也能加備註、設提醒。" name="twitter:description"/>
+<meta content="https://hinomaru-labs.com/notifypost/assets/intl-110/zh-tw/share.jpg" name="twitter:image"/>
+<meta content="Android 手機上的通知收件匣，旁邊有隻抱著信封的海獺。" name="twitter:image:alt"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hinomaru-labs.com/#organization",
+      "name": "Hinomaru Labs",
+      "url": "https://hinomaru-labs.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://hinomaru-labs.com/notifypost/zh-tw/#page",
+      "url": "https://hinomaru-labs.com/notifypost/zh-tw/",
+      "name": "通知收件匣 NotifyPost｜儲存、搜尋 Android 通知紀錄",
+      "description": "不小心滑掉通知了嗎？通知收件匣會將你選的 App 通知自動存在手機裡。用關鍵字搜尋通知紀錄，找出碰面地點或飯店訂房資訊，也能加備註、設提醒。",
+      "inLanguage": "zh-TW",
+      "mainEntity": {
+        "@id": "https://hinomaru-labs.com/notifypost/zh-tw/#app"
+      },
+      "publisher": {
+        "@id": "https://hinomaru-labs.com/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://hinomaru-labs.com/notifypost/zh-tw/#app",
+      "name": "通知收件匣",
+      "alternateName": "NotifyPost",
+      "url": "https://hinomaru-labs.com/notifypost/zh-tw/",
+      "inLanguage": "zh-TW",
+      "operatingSystem": "Android 12+",
+      "applicationCategory": "UtilitiesApplication",
+      "description": "不小心滑掉通知了嗎？通知收件匣會將你選的 App 通知自動存在手機裡。用關鍵字搜尋通知紀錄，找出碰面地點或飯店訂房資訊，也能加備註、設提醒。",
+      "image": "https://hinomaru-labs.com/notifypost/assets/icon.png",
+      "screenshot": [
+        "https://hinomaru-labs.com/notifypost/assets/intl-110/zh-tw/inbox.webp",
+        "https://hinomaru-labs.com/notifypost/assets/intl-110/zh-tw/search.webp",
+        "https://hinomaru-labs.com/notifypost/assets/intl-110/zh-tw/archive.webp",
+        "https://hinomaru-labs.com/notifypost/assets/intl-110/zh-tw/note.webp",
+        "https://hinomaru-labs.com/notifypost/assets/intl-110/zh-tw/labels.webp",
+        "https://hinomaru-labs.com/notifypost/assets/intl-110/zh-tw/clear.webp"
+      ],
+      "installUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.notificationinbox",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "TWD",
+        "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.notificationinbox"
+      },
+      "isAccessibleForFree": true,
+      "featureList": [
+        "自動在手機上儲存通知紀錄",
+        "跨 App 搜尋通知和備註",
+        "封存重要通知並設定提醒",
+        "為通知加上可搜尋的備註",
+        "依 App 或關鍵字自動加上標籤",
+        "清空收件匣及復原上次清空的內容"
+      ],
+      "publisher": {
+        "@id": "https://hinomaru-labs.com/#organization"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至主要內容</a>
+<header>
+<div class="topbar">
+<a class="brand" href="#top"><img alt="" height="512" src="../assets/icon.png" width="512"/>通知收件匣</a>
+<nav aria-label="主要導覽" id="nav">
+<a href="#how-it-works">功能介紹</a><a href="#getting-started">開始使用</a><a href="#faq">常見問題</a>
+<a class="mobile-only" href="#privacy">儲存與隱私</a>
+<a class="download mobile-only" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.notificationinbox"><svg aria-hidden="true" class="icon i-download" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"></path></svg>下載 App</a>
+</nav>
+<details class="language">
+<summary><svg aria-hidden="true" class="icon i-world" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><circle cx="12" cy="12" r="9.5"></circle><ellipse cx="12" cy="12" rx="4.2" ry="9.5"></ellipse><path d="M3 12h18"></path></svg>繁體中文<svg aria-hidden="true" class="icon i-down" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="m6 9 6 6 6-6"></path></svg></summary>
+<div><span aria-current="page" lang="zh-TW">繁體中文<svg aria-hidden="true" class="icon i-check" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><circle cx="12" cy="12" r="10"></circle><path d="m7.5 12 3 3 6.5-6.5"></path></svg></span><a href="../" hreflang="ja" lang="ja">日本語</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a></div>
+</details>
+<a class="download desktop-only" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.notificationinbox"><svg aria-hidden="true" class="icon i-download" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"></path></svg>下載 App</a>
+<button aria-controls="nav" aria-expanded="false" aria-label="選單" class="menu mobile-only" type="button"><svg aria-hidden="true" class="icon i-menu" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="M3 5h18M3 12h18M3 19h18"></path></svg><svg aria-hidden="true" class="icon i-close" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="m5 5 14 14M19 5 5 19"></path></svg></button>
+</div>
+</header>
 <main id="main">
-<section class="hero" aria-labelledby="hero-title"><div class="container">
-<div class="hero-layout"><div class="hero-copy">
-<h1 id="hero-title">整理好通知，<br><span class="accent">需要時找得到。</span></h1>
-<p class="hero-description">工作訊息、購物安排，都能整理。<br>儲存所選 App 的通知，用標籤分類，稍後再查看。</p>
-<div class="hero-actions"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.notificationinbox&amp;hl=zh-TW" target="_blank" rel="noopener noreferrer"><img src="../assets/google-play/zh-tw.png" width="478" height="142" alt="在 Google Play 立即下載"></a><a class="secondary-link" href="#how-it-works">看看使用情境 <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a></div>
-<p class="availability">所有功能免費 · 支援 Android 12 以上</p></div>
-<figure class="app-overview" aria-label="通知收件匣功能總覽">
-<div class="overview-visual"><div class="overview-phone"><a class="screen-link" href="assets/01-inbox.png" target="_blank" rel="noopener noreferrer" aria-label="放大查看通知收件匣完整畫面，包含搜尋、標籤、通知清單及收件匣、稍後、已封存、設定導覽（在新分頁開啟）"><div class="phone-frame"><img src="assets/01-inbox.png" width="1080" height="2280" loading="eager" alt="通知收件匣完整畫面，包含搜尋、標籤、通知清單及收件匣、稍後、已封存、設定導覽" fetchpriority="high"></div></a></div>
-<img class="overview-tray" src="../assets/tray.png" width="1254" height="1254" alt="" aria-hidden="true">
-<div class="annotation annotation-inbox"><span class="icon-disc blue"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16l2 11v5H2v-5L4 4Z"/><path d="M2 14h6l2 3h4l2-3h6"/></svg></span><strong>收件匣</strong><p>儲存所選<br>App 的通知</p></div>
-<div class="annotation annotation-labels"><span class="icon-disc peach"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 13-7 7a2 2 0 0 1-3 0L2 12V2h10l8 8a2 2 0 0 1 0 3Z"/><circle cx="7" cy="7" r="1"/></svg></span><strong>標籤</strong><p>工作、家庭<br>購物分類</p></div>
-<div class="annotation annotation-later"><span class="icon-disc mint"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><strong>稍後</strong><p>設定提醒，<br>方便時再查看</p></div></div>
-<figcaption>Android 實際畫面 · 範例通知<br><a href="assets/01-inbox.png" target="_blank" rel="noopener noreferrer">放大查看畫面 <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></figcaption>
-</figure></div>
-<ol class="overview-rail" aria-label="整理與使用通知的步驟">
-<li><span class="icon-disc mint"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16l2 11v5H2v-5L4 4Z"/><path d="M2 14h6l2 3h4l2-3h6"/></svg></span><div><h3>儲存</h3><p>儲存所選 App 的通知</p></div></li>
-<li><span class="icon-disc peach"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 13-7 7a2 2 0 0 1-3 0L2 12V2h10l8 8a2 2 0 0 1 0 3Z"/><circle cx="7" cy="7" r="1"/></svg></span><div><h3>分類</h3><p>透過標籤，篩選需要的通知</p></div></li>
-<li><span class="icon-disc mint"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>回顧</h3><p>稍後查看，也能隨時搜尋</p></div></li></ol>
-</div></section>
-<section id="how-it-works" class="section scenes" aria-labelledby="scenes-title"><div class="container">
-<div class="section-intro centered"><h2 id="scenes-title">讓通知派上用場。</h2><p>收到的通知，方便時再查看、再處理。</p></div>
-<div class="scene-grid">
-<article class="scene scene-family" aria-labelledby="family-title"><div class="scene-copy"><h3 id="family-title">下班路上，<br>只看家人的訊息。</h3><p>選擇「家庭」標籤，<br>確認家人託你買的東西。</p></div>
-<figure><a class="screen-link" href="assets/04-label-filter.png" target="_blank" rel="noopener noreferrer" aria-label="放大查看依「家庭」標籤篩選通知的實際畫面，包含買牛奶和雞蛋的請託、週末安排（在新分頁開啟）"><div class="scene-screen family-screen"><img src="assets/04-label-filter.png" width="1080" height="2280" loading="lazy" alt="依「家庭」標籤篩選通知的實際畫面，包含買牛奶和雞蛋的請託、週末安排"></div></a><figcaption><a href="assets/04-label-filter.png" target="_blank" rel="noopener noreferrer">放大查看標籤篩選畫面 <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></figcaption></figure>
-<ol class="scene-flow" aria-label="查看家人訊息的步驟"><li>收到通知</li><li>篩選家庭</li><li>查看事項</li></ol></article>
-<article class="scene scene-payment" aria-labelledby="payment-title"><div class="scene-copy"><h3 id="payment-title">現在沒空看？<br>留到明早再處理。</h3><p>把繳費通知加入「稍後」，<br>設定提醒，方便時再查看。</p></div>
-<figure><a class="screen-link" href="assets/03-later.png" target="_blank" rel="noopener noreferrer" aria-label="放大查看「稍後」畫面，電費繳費通知已設定為隔天上午9點提醒（在新分頁開啟）"><div class="scene-screen payment-screen"><img src="assets/03-later.png" width="1080" height="2280" loading="lazy" alt="「稍後」畫面，電費繳費通知已設定為隔天上午9點提醒"></div></a><figcaption><a href="assets/03-later.png" target="_blank" rel="noopener noreferrer">放大查看「稍後」畫面 <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></figcaption></figure>
-<ol class="scene-flow" aria-label="稍後查看通知的步驟"><li>儲存通知</li><li>設定時間</li><li>收到提醒</li></ol></article>
-</div><p class="caption section-note">畫面中的通知均為範例。提醒功能需啟用，提醒可能因省電設定等因素延遲。</p>
-</div></section>
-<section id="find-and-organize" class="section discovery" aria-labelledby="search-title"><div class="container">
-<div class="search-layout"><div class="search-copy"><h2 id="search-title">之前那則通知，<br>隨時找得到。</h2><p>輸入「會議」等關鍵字搜尋。<br>從標題、內文和備註中，尋找已儲存的通知。</p><p>也能依 App、日期或標籤篩選。</p><ul class="search-criteria" aria-label="尋找通知的方式"><li>關鍵字</li><li>App</li><li>日期</li><li>標籤</li></ul></div>
-<figure class="search-figure"><a class="screen-link" href="assets/02-search.png" target="_blank" rel="noopener noreferrer" aria-label="放大查看搜尋實際畫面，搜尋「會議」後找到會議資料與會議紀錄兩則通知（在新分頁開啟）"><div class="search-screen"><img src="assets/02-search.png" width="1080" height="2280" loading="lazy" alt="搜尋實際畫面，搜尋「會議」後找到會議資料與會議紀錄兩則通知"></div></a><figcaption><a href="assets/02-search.png" target="_blank" rel="noopener noreferrer">放大查看搜尋畫面 <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></figcaption></figure></div>
-<div class="tools-strip"><article class="automatic" aria-labelledby="rules-title"><div class="rules-copy"><h3 id="rules-title">分類整理，<br>交給規則。</h3><p>依 App 或關鍵字，自動為新通知加上標籤。</p></div><figure class="rules-figure"><a class="screen-link" href="assets/06-auto-label-rules.png" target="_blank" rel="noopener noreferrer" aria-label="放大查看自動分類規則實際畫面，包含「會議」的通知加上「工作」標籤，包含「付款」的通知加上「帳單」標籤（在新分頁開啟）"><div class="rules-screen"><img src="assets/06-auto-label-rules.png" width="1080" height="2280" loading="lazy" alt="自動分類規則實際畫面，包含「會議」的通知加上「工作」標籤，包含「付款」的通知加上「帳單」標籤"></div></a><figcaption><a href="assets/06-auto-label-rules.png" target="_blank" rel="noopener noreferrer">查看自動分類規則 <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></figcaption></figure></article>
-<div class="small-tools"><article><span class="icon-disc peach"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="m16 3 5 5-9 9-5 1 1-5 8-10Z"/></svg></span><div><h3>加上備註</h3><p>把下一步要做的事寫在通知上。</p></div></article><article><span class="icon-disc mint"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v5H3zM5 8v13h14V8M10 12h4"/></svg></span><div><h3>處理完就封存</h3><p>整理收件匣，之後仍可搜尋。</p></div></article></div></div>
-</div></section>
-<section id="privacy" class="section privacy" aria-labelledby="privacy-title"><div class="container privacy-layout"><img src="../assets/tray.png" width="1254" height="1254" loading="lazy" alt="在自己的收件匣中整理通知的插畫"><div><h2 id="privacy-title">你的通知內容，<br>只在你的裝置上。</h2><p>儲存、搜尋、分類，都在裝置內完成。<br>通知內容、備註和標籤不會傳送到或儲存在營運方的伺服器上。</p><p>儲存哪些 App 的通知、保留多久，由你決定。</p></div></div></section>
-<section id="getting-started" class="section getting-started" aria-labelledby="start-title"><div class="container"><h2 id="start-title">從下一則通知，<br class="mobile-break">開始整理。</h2><ol class="setup-list"><li><span class="step-number">01</span><h3>允許通知存取</h3></li><li><span class="step-number">02</span><h3>選擇要儲存通知的 App</h3></li><li><span class="step-number">03</span><h3>開始儲存</h3></li></ol><p class="caption section-note">僅儲存啟用儲存功能後可取得的通知。此前已清除的通知無法還原。</p></div></section>
-<section id="faq" class="section faq" aria-labelledby="faq-title"><div class="container faq-layout"><h2 id="faq-title">常見問題</h2><div class="faq-list"><details><summary>清除的通知還能查看嗎？<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>開始儲存後成功取得並儲存的通知，即使從 Android 通知列清除，仍可查看。儲存前已清除的通知無法還原。受作業系統保護的通知等內容，可能無法取得內文。</p></details>
-      <details><summary>通知內容儲存在哪裡？<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>通知內容、備註和標籤在裝置內管理，不會傳送到或儲存在營運方的伺服器上。手動匯出歷史紀錄時，檔案會儲存在你選擇的位置。你也可以啟用「檢視鎖定」，透過生物辨識或裝置螢幕鎖定保護存取。檢視鎖定不會加密已儲存的資料。</p></details>
-      <details><summary>如何使用「稍後」的提醒功能？<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>設定想查看的日期和時間並啟用提醒後，App 會在指定時間到達後發送提醒，方便你回來查看。此功能需要允許 App 顯示通知。提醒可能因省電設定等因素延遲。</p></details>
-      <details><summary>會改變原 App 的已讀狀態嗎？<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>在通知收件匣中標記已讀或整理通知，不會改變原 App 的已讀狀態。</p></details>
-      <details><summary>使用需要付費嗎？<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>所有功能皆可免費使用。支援 Android 12 以上版本。</p></details>
-    </div></div></section>
-<section class="closing" aria-labelledby="closing-title"><div class="container closing-layout"><h2 id="closing-title">讓通知，<br>不再一滑而過。</h2><div><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.notificationinbox&amp;hl=zh-TW" target="_blank" rel="noopener noreferrer"><img src="../assets/google-play/zh-tw.png" width="478" height="142" alt="在 Google Play 立即下載"></a><p class="availability">所有功能免費 · 支援 Android 12 以上</p></div></div></section>
+<section aria-labelledby="hero-title" class="hero">
+<div class="hero-inner">
+<div class="intro">
+<h1 id="hero-title">通知滑掉了？<br/><span>還能回頭看。</span></h1>
+<p>選好 App，通知就會自動存在手機裡。<br/>想找碰面地點或訂房資訊，搜尋一下就好。</p>
+<div class="actions">
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.notificationinbox"><img alt="立即在 Google Play 下載" height="80" src="../assets/google-play/zh-tw.png" width="270"/></a>
+<a class="explore" href="#how-it-works"><span><svg aria-hidden="true" class="icon i-arrow" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg></span>看看怎麼用</a>
+</div>
+<p class="requirements">Android 12 以上版本・免費</p>
+</div>
+<div class="landscape">
+<img alt="" class="river" fetchpriority="high" height="866" src="../assets/ja-110/river.webp" width="1817"/>
+<span class="phone"><img alt="依 App 分組的收件匣，有 7 則未讀通知。" fetchpriority="high" height="1800" src="../assets/intl-110/zh-tw/inbox.webp" width="810"/></span>
+</div>
+</div>
+<svg aria-hidden="true" class="wave" preserveAspectRatio="none" viewBox="0 0 1536 66"><path d="M0 35Q135 64 252 29T516 16T734 45T915 44T1056 55T1290 37T1536 34V66H0Z"></path></svg>
+</section>
+<section aria-labelledby="features-title" class="tour" id="how-it-works">
+<h2 class="shine" id="features-title">通知收件匣能做什麼？</h2>
+<p class="tour-hint">
+<svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 28 28" width="26">
+<path d="M12 25 4.6 17.5a2 2 0 0 1 2.8-2.8l3.1 2.6V7.5a2 2 0 0 1 4 0v6-2a2 2 0 0 1 4 0v2.8-1.6a2 2 0 0 1 4 0v2.5-.9a1.9 1.9 0 0 1 3.8 0v4.2c0 2.5-1.2 4.5-2.3 6.5"></path>
+<path d="m3 8 3 .4M5.5 2.6l2.2 2.1M12.5 1v1.7M19.4 2.7 17.3 5" stroke="#e58a00" stroke-width="2.3"></path>
+</svg>點選下方按鈕，看看各項功能的畫面</p>
+<div aria-label="選擇功能" class="tabs">
+<a href="#view-inbox" id="tab-inbox"><svg aria-hidden="true" class="icon i-inbox" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><rect height="16" rx="2.5" width="20" x="2" y="4"></rect><path d="m3 6 9 6.5L21 6"></path></svg>收件匣</a>
+<a href="#view-search" id="tab-search"><svg aria-hidden="true" class="icon i-search" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><circle cx="10.5" cy="10.5" r="7.7"></circle><path d="m16 16 5.5 5.5"></path></svg>搜尋</a>
+<a href="#view-archive" id="tab-archive"><svg aria-hidden="true" class="icon i-archive" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><rect height="5" rx="1.6" width="20" x="2" y="3"></rect><path d="M4 8v11q0 2 2 2h12q2 0 2-2V8m-10 5h4"></path></svg>封存</a>
+<a href="#view-note" id="tab-note"><svg aria-hidden="true" class="icon i-note" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="m4 15 12-12q1.5-1.5 3 0l2 2q1.5 1.5 0 3L9 20l-6 1 1-6Zm10-10 5 5"></path></svg>備註</a>
+<a href="#view-labels" id="tab-labels"><svg aria-hidden="true" class="icon i-labels" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="M3 11V5q0-2 2-2h6.5q1 0 2 1l8 8q1 1 0 2l-7.5 7.5q-1 1-2 0l-8-8Q3 12.5 3 11Z"></path><circle cx="8" cy="8" r=".8"></circle></svg>標籤</a>
+<a href="#view-clear" id="tab-clear"><svg aria-hidden="true" class="icon i-clear" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="M2 6h4m5 0h11M2 12h11m5 0h4M2 18h4m5 0h11M8 4v4m8 2v4m-8 2v4"></path></svg>清空</a>
+</div>
+<div class="stage" id="find-and-organize">
+<div class="feature" id="view-inbox">
+<div class="device"><span class="phone"><img alt="依 App 分組的收件匣，有 7 則未讀通知。" height="1800" loading="lazy" src="../assets/intl-110/zh-tw/inbox.webp" width="810"/></span></div>
+<div class="explanation">
+<span aria-hidden="true" class="count">01 / 06</span>
+<h3>依 App 看通知，<br/>未讀訊息一目瞭然</h3>
+<p>想先看哪個 App，就展開那一組。也可以切換到「時間順序」，照通知送達的順序看。看過的通知會留在收件匣裡。</p>
+<a aria-label="放大畫面 (收件匣)" class="zoom" href="../assets/intl-110/zh-tw/inbox.webp"><svg aria-hidden="true" class="icon i-search" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><circle cx="10.5" cy="10.5" r="7.7"></circle><path d="m16 16 5.5 5.5"></path></svg>放大畫面</a>
+</div>
+</div>
+<div class="feature" id="view-search">
+<div class="device"><span class="phone"><img alt="搜尋「台南」的 3 筆結果，包括台南車站前站的約定和飯店訂房資訊。" height="1800" loading="lazy" src="../assets/intl-110/zh-tw/search.webp" width="810"/></span></div>
+<div class="explanation">
+<span aria-hidden="true" class="count">02 / 06</span>
+<h3>台南車站，<br/>約前站還是後站？</h3>
+<p>搜尋「台南」，就能找到小晴說的前站、行事曆裡的行程，還有飯店訂房信。一次就能搜尋不同 App 的通知標題、內文和備註。</p>
+<a aria-label="放大畫面 (搜尋)" class="zoom" href="../assets/intl-110/zh-tw/search.webp"><svg aria-hidden="true" class="icon i-search" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><circle cx="10.5" cy="10.5" r="7.7"></circle><path d="m16 16 5.5 5.5"></path></svg>放大畫面</a>
+</div>
+</div>
+<div class="feature" id="view-archive">
+<div class="device"><span class="phone"><img alt="已封存的台南飯店訂房通知，提醒時間為明天上午 9 點。" height="1800" loading="lazy" src="../assets/intl-110/zh-tw/archive.webp" width="810"/></span></div>
+<div class="explanation">
+<span aria-hidden="true" class="count">03 / 06</span>
+<h3>飯店訂好了，<br/>出發當天提醒我</h3>
+<p>把訂房通知封存，設好明早 9 點的提醒。就算清空收件匣，還是能在「已封存」裡找到入住資訊。</p>
+<a aria-label="放大畫面 (封存)" class="zoom" href="../assets/intl-110/zh-tw/archive.webp"><svg aria-hidden="true" class="icon i-search" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><circle cx="10.5" cy="10.5" r="7.7"></circle><path d="m16 16 5.5 5.5"></path></svg>放大畫面</a>
+</div>
+</div>
+<div class="feature" id="view-note">
+<div class="device"><span class="phone"><img alt="在台南車站碰面的通知下方，寫著在前站咖啡店等的備註。" height="1800" loading="lazy" src="../assets/intl-110/zh-tw/note.webp" width="810"/></span></div>
+<div class="explanation">
+<span aria-hidden="true" class="count">04 / 06</span>
+<h3>碰面的細節，<br/>直接加在備註裡</h3>
+<p>在小晴的訊息下方註明「在前站的咖啡店門口等」。下次搜尋「咖啡店」，就能連同原本的通知一起找到。</p>
+<a aria-label="放大畫面 (備註)" class="zoom" href="../assets/intl-110/zh-tw/note.webp"><svg aria-hidden="true" class="icon i-search" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><circle cx="10.5" cy="10.5" r="7.7"></circle><path d="m16 16 5.5 5.5"></path></svg>放大畫面</a>
+</div>
+</div>
+<div class="feature" id="view-labels">
+<div class="device"><span class="phone"><img alt="選取「工作」標籤後，收件匣只顯示專案會議和工作郵件。" height="1800" loading="lazy" src="../assets/intl-110/zh-tw/labels.webp" width="810"/></span></div>
+<div class="explanation">
+<span aria-hidden="true" class="count">05 / 06</span>
+<h3>只看工作訊息，<br/>不用切換 App</h3>
+<p>用「工作」標籤篩選，就能一起查看會議通知和工作郵件。依 App 或關鍵字設定規則，新通知就會自動加上標籤。</p>
+<a aria-label="放大畫面 (標籤)" class="zoom" href="../assets/intl-110/zh-tw/labels.webp"><svg aria-hidden="true" class="icon i-search" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><circle cx="10.5" cy="10.5" r="7.7"></circle><path d="m16 16 5.5 5.5"></path></svg>放大畫面</a>
+</div>
+</div>
+<div class="feature" id="view-clear">
+<div class="device"><span class="phone"><img alt="空的收件匣下方有「復原上次清空」按鈕，可復原 8 則通知。" height="1800" loading="lazy" src="../assets/intl-110/zh-tw/clear.webp" width="810"/></span></div>
+<div class="explanation">
+<span aria-hidden="true" class="count">06 / 06</span>
+<h3>看完了，<br/>一鍵清空收件匣</h3>
+<p>清空會移除收件匣裡的所有通知，包括未讀和篩選後沒顯示的通知。在儲存期限內，可以復原上一次清空的內容。</p>
+<a aria-label="放大畫面 (清空)" class="zoom" href="../assets/intl-110/zh-tw/clear.webp"><svg aria-hidden="true" class="icon i-search" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><circle cx="10.5" cy="10.5" r="7.7"></circle><path d="m16 16 5.5 5.5"></path></svg>放大畫面</a>
+</div>
+</div>
+<div class="paging">
+<button aria-label="上一項功能" type="button"><svg aria-hidden="true" class="icon i-arrow" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg></button>
+<button aria-label="下一項功能" type="button"><svg aria-hidden="true" class="icon i-arrow" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg></button>
+</div>
+</div>
+<p class="caption">Android 版 1.1.0 畫面。<span>通知和備註皆為範例。</span></p>
+</section>
+<section aria-labelledby="setup-title" class="setup" id="getting-started">
+<div class="wrap">
+<h2 class="shine" id="setup-title">如何開始儲存通知？</h2>
+<ol>
+<li><span>01</span><svg aria-hidden="true" class="icon i-bell" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="M5 10a7 7 0 0 1 14 0q0 4 2 6c.8 1 .2 2-1 2H4c-1.2 0-1.8-1-1-2q2-2 2-6ZM12 1.5V3m-2 18q2 2.6 4 0"></path></svg><h3>允許存取通知</h3><p>到 Android 設定，允許通知收件匣存取通知。</p></li>
+<li><span>02</span><svg aria-hidden="true" class="icon i-grid" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><rect height="7.8" rx="1.7" width="7.8" x="2" y="2"></rect><rect height="7.8" rx="1.7" width="7.8" x="2" y="14.2"></rect><rect height="7.8" rx="1.7" width="7.8" x="14.2" y="2"></rect><rect height="7.8" rx="1.7" width="7.8" x="14.2" y="14.2"></rect></svg><h3>選擇要儲存的 App</h3><p>勾選想保留通知的 App，像是訊息和郵件。</p></li>
+<li><span>03</span><svg aria-hidden="true" class="icon i-check" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><circle cx="12" cy="12" r="10"></circle><path d="m7.5 12 3 3 6.5-6.5"></path></svg><h3>開始儲存</h3><p>輕觸「開始儲存通知」。之後，所選 App 傳來的新通知就會開始儲存。</p></li>
+</ol>
+<div id="privacy">
+<svg aria-hidden="true" class="icon i-shield" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="M12 2q4 2.4 9 3v6q0 7-9 11-9-4-9-11V5q5-.6 9-3Z"></path><path d="m8.6 11.5 2.4 2.4 4.7-5"></path></svg>
+<div><h3>通知和備註都存在手機裡</h3>
+<p>開啟「檢視鎖定」後，每次開啟 App 都需要驗證身分。</p></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="faq-title" class="faq wrap" id="faq">
+<div class="faq-heading">
+<h2 id="faq-title">常見問題</h2>
+<div aria-hidden="true" class="friendly"></div>
+</div>
+<div class="answers">
+<details id="faq-restore" open="">
+<summary>Android 手機上滑掉的通知，還看得到嗎？</summary>
+<p>只要通知收件匣已經存下那則通知，就可以回到 App 查看或搜尋。通知無法放回系統通知欄，開始儲存前就滑掉的通知也無法復原。</p>
+</details>
+<details id="faq-coverage">
+<summary>哪些 App 的通知可以儲存？</summary>
+<p>你可以自行選擇 App。開始儲存後，通知收件匣會記錄這些 App 傳來的新通知。通知裡沒有顯示的內文無法讀取，驗證碼等受 Android 保護的內容也可能無法儲存。</p>
+</details>
+<details id="faq-retention">
+<summary>通知紀錄會保留多久？</summary>
+<p>首次安裝時預設為 30 天，可以選擇 7 天、30 天、90 天或 365 天。收件匣內和已清空的通知到期後會自動刪除，已封存的通知則會保留。</p>
+</details>
+<details id="faq-undo">
+<summary>不小心清空收件匣，可以復原嗎？</summary>
+<p>輕觸「復原上次清空」，就能找回上次清空且還沒到期的通知。只能復原最近一次。清空範圍包含未讀和篩選時隱藏的通知，已封存的通知不受影響。</p>
+</details>
+<details id="faq-reminder">
+<summary>如何讓封存的通知再提醒我一次？</summary>
+<p>封存通知後，設定想收到提醒的時間。請開啟 App 裡的「提醒」，並在 Android 設定中允許通知收件匣傳送通知。省電設定等因素可能讓提醒延後送達。</p>
+</details>
+<details id="faq-content">
+<summary>我的通知內容會上傳到伺服器嗎？</summary>
+<p>通知內文、備註和標籤都在裝置上管理，不會傳送到 Hinomaru Labs 的伺服器。顯示廣告需要連網，但廣告請求不包含通知內文或搜尋字詞。若自行匯出紀錄，檔案會存在你選擇的位置。</p>
+</details>
+<details id="faq-read">
+<summary>在這裡看通知，原本的 App 會顯示已讀嗎？</summary>
+<p>在通知收件匣裡查看或整理通知，不會改變原本 App 的已讀狀態。如果從通知開啟原本的 App，是否標示為已讀則由該 App 決定。</p>
+</details>
+<details id="faq-compatibility">
+<summary>支援哪些手機？使用需要付費嗎？</summary>
+<p>支援 Android 12 以上版本的智慧型手機，所有功能都能免費使用。收件匣和已封存清單會顯示橫幅廣告。</p>
+</details>
+</div>
+</section>
 </main>
-<footer><div class="container footer-inner"><a href="#" class="brand"><img src="../assets/icon.png" width="36" height="36" alt=""><span>通知收件匣</span></a><nav aria-label="頁尾導覽"><a href="/">Hinomaru Labs</a><a class="language-link" href="../" lang="ja" hreflang="ja">日本語</a><a class="language-link" href="../en/" lang="en" hreflang="en">English</a><a class="language-link" href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a class="language-link" href="../ko/" lang="ko" hreflang="ko">한국어</a><a href="https://hinomaru-labs.com/privacy.html" target="_blank" rel="noopener noreferrer">隱私權政策（英文）</a><a href="https://hinomaru-labs.com/notifypost/terms.html" target="_blank" rel="noopener noreferrer">使用條款（英文）</a><a href="https://forms.gle/6wrJ3Bc4ykjZkRmm7" target="_blank" rel="noopener noreferrer">聯絡我們</a></nav><small>© 2026 Hinomaru Labs</small></div><div class="container"><p class="link-policy">本頁面歡迎自由連結，無須事先申請或通知。</p></div></footer>
-</body></html>
+<footer>
+<svg aria-hidden="true" class="wave" preserveAspectRatio="none" viewBox="0 0 1536 54"><path d="M0 18C192 -12 287 50 485 20S750 9 960 27S1333 -8 1536 18V54H0Z"></path></svg>
+<div class="wrap">
+<h2>從下一則通知開始吧。</h2>
+<div class="shine"><a class="badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.notificationinbox"><img alt="立即在 Google Play 下載" height="80" src="../assets/google-play/zh-tw.png" width="270"/></a></div>
+<p class="about">通知收件匣（NotifyPost）是一款 Android 通知管理 App，讓你儲存及搜尋所選 App 的通知紀錄。</p>
+<nav aria-label="相關連結">
+<a href="https://hinomaru-labs.com/">Hinomaru Labs</a>
+<a href="https://hinomaru-labs.com/privacy.html">隱私權政策（英文）</a>
+<a href="https://hinomaru-labs.com/notifypost/terms.html">使用條款（英文）</a>
+<a href="https://forms.gle/6wrJ3Bc4ykjZkRmm7">聯絡我們</a>
+</nav>
+<nav aria-label="其他語言" class="langs"><a href="../" hreflang="ja" lang="ja">日本語</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a></nav>
+<small>歡迎分享本頁連結，不必事先聯絡。</small>
+<small>© 2026 Hinomaru Labs</small>
+</div>
+</footer>
+<dialog aria-labelledby="picture-title">
+<div class="viewer-title"><strong id="picture-title">App 畫面</strong>
+<button aria-label="關閉" autofocus="" type="button"><svg aria-hidden="true" class="icon i-close" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewBox="0 0 24 24" width="24"><path d="m5 5 14 14M19 5 5 19"></path></svg></button>
+</div>
+<img alt="" height="1800" src="../assets/intl-110/zh-tw/inbox.webp" width="810"/>
+</dialog>
+</body>
+</html>
