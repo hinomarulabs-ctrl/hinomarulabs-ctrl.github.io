@@ -976,3 +976,52 @@ html:not(.enhanced) .sheets .stamp {
 html:not(.enhanced) .sheets button {
   margin-bottom: 1em;
 }
+
+/* Align visible store artwork, including the transparent margins on Play badges. */
+.stores {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.56em;
+}
+.stores .store {
+  display: block;
+  width: auto;
+  flex: none;
+}
+.stores .apple img {
+  display: block;
+  height: 2.56em;
+  width: auto;
+}
+.stores .google {
+  width: 8.61em;
+  overflow: hidden;
+}
+.stores .google img {
+  height: auto;
+  display: block;
+}
+html:lang(en) .stores .google img {
+  width: 114.54%;
+  max-width: none;
+  margin-inline: -7.27%;
+}
+.lead .actions:has(.stores) {
+  margin-left: 0;
+  gap: 0.84em;
+}
+.lead .actions .watch {
+  font-size: 1.12em;
+}
+.download .stores {
+  font-size: clamp(16px, 2vw, 26px);
+}
+@media (max-width: 760px) {
+  .lead .actions:has(.stores) {
+    font-size: min(4.29vw, 22px);
+  }
+  .download .stores {
+    font-size: min(4.85vw, 22px);
+  }
+}
