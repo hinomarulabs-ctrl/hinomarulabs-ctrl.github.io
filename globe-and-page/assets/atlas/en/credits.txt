@@ -1,0 +1,78 @@
+Globe & Page — Credits
+
+Photos in the app have been cropped and resized. The landscape illustrations of Lake Pukaki, Laguna Miscanti and Manarola were generated with AI. Hinomaru Labs calculated rankings and ratios from World Bank data and rounded the figures for display.
+
+Natural Earth  https://www.naturalearthdata.com/
+flag-icons  https://github.com/lipis/flag-icons
+World Bank, World Development Indicators  https://datatopics.worldbank.org/world-development-indicators/
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+Chuquicamata Mine Panorama.jpg
+Berg2 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Chuquicamata_Mine_Panorama.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Planalto Central (cropped).jpg
+Arturdiasr · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Planalto_Central_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Laguna_Miscanti_(Antofagasta,_Chile)_03.jpg
+Godot13 CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Laguna_Miscanti_(Antofagasta,_Chile)_03.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Panoramic_view_Andes-Chile.jpg
+Diego Delso CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Panoramic_view_Andes-Chile.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+LME_Copper.jpg
+Zayden Finn CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:LME_Copper.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Roasted_coffee_beans.jpg
+MarkSweep Public domain
+https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg
+
+Soybean.USDA.jpg
+Wikimedia Commons Public domain
+https://commons.wikimedia.org/wiki/File:Soybean.USDA.jpg
+
+LightningVolt_Iron_Ore_Pellets.jpg
+Photo by Lars Lentz CC BY-SA 1.0
+https://commons.wikimedia.org/wiki/File:LightningVolt_Iron_Ore_Pellets.jpg
+https://creativecommons.org/licenses/by-sa/1.0/
+
+2019-03-16_01_Aquaculture_in_Chile.jpg
+Gordon Leggett CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:2019-03-16_01_Aquaculture_in_Chile.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Grapes,_Rostov-on-Don,_Russia.jpg
+Vyacheslav Argenberg CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+The MIT License (MIT)
+
+Copyright (c) 2013 Panayiotis Lipiridis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

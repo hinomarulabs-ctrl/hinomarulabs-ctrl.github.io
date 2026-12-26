@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 94" fill="none" stroke="#9dceca" stroke-width=".7">
+  <defs>
+    <path id="ridge" d="M0 51 C70 51 93 9 168 12 C243 15 268 73 353 72 S506 3 570 5 S659 44 706 38 S780 16 813 24 S876 51 920 51"/>
+    <g id="stack"><use href="#ridge"/><use href="#ridge" y="7"/><use href="#ridge" y="13"/><use href="#ridge" y="19"/></g>
+  </defs>
+  <g opacity=".8"><use href="#stack"/><use href="#stack" transform="translate(0 28) scale(1 .94)"/><use href="#stack" transform="translate(0 54) scale(1 .9)"/></g>
+</svg>

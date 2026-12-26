@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Atlas Mundial 3D | Globo terrestre, rankings de população e PIB</title>
-  <meta name="description" content="Explore 199 países e territórios em um globo 3D. Consulte bandeiras, capitais e indústrias, veja rankings de população, PIB e área e compare dois países no Android.">
-  <meta name="theme-color" content="#071c33">
+  <meta name="description" content="Explore 199 países e territórios no Atlas Mundial, um globo 3D gratuito para Android. Veja capitais e atividades econômicas e compare população, PIB e área offline.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1">
+  <meta name="theme-color" content="#052f45">
   <link rel="canonical" href="https://hinomaru-labs.com/globe-and-page/pt-br/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/">
@@ -17,8 +18,11 @@
   <link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/">
   <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/">
   <link rel="icon" type="image/png" href="../assets/icon.png">
-  <link rel="stylesheet" href="../style.css">
-  <script src="../language-menu.js" defer></script>
+
+  <link rel="stylesheet" href="../assets/atlas/atlas.css">
+  <noscript><style>.movieTools,.menuButton,.sceneControls{display:none}</style></noscript>
+  <script defer src="../language-menu.js"></script>
+  <script defer src="../assets/atlas/atlas.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:locale:alternate" content="ja_JP">
@@ -28,62 +32,168 @@
   <meta property="og:locale:alternate" content="id_ID">
   <meta property="og:locale:alternate" content="hi_IN">
   <meta property="og:locale:alternate" content="ko_KR">
-  <meta property="og:site_name" content="Atlas Mundial">
-  <meta property="og:title" content="Atlas Mundial | 199 países e territórios em um globo 3D">
-  <meta property="og:description" content="Explore 199 países e territórios em um globo 3D. Consulte bandeiras, capitais e indústrias, veja rankings de população, PIB e área e compare dois países no Android.">
+  <meta property="og:site_name" content="Hinomaru Labs">
   <meta property="og:url" content="https://hinomaru-labs.com/globe-and-page/pt-br/">
-  <meta property="og:image" content="https://hinomaru-labs.com/globe-and-page/assets/pt-br/share.jpg">
+  <meta property="og:title" content="Atlas Mundial — Gire o globo. Explore o mundo.">
+  <meta property="og:description" content="Explore 199 países e territórios no Atlas Mundial, um globo 3D gratuito para Android. Veja capitais e atividades econômicas e compare população, PIB e área offline.">
+  <meta property="og:image" content="https://hinomaru-labs.com/globe-and-page/assets/atlas/pt-br/share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Globo 3D azul e apresentação do aplicativo Atlas Mundial">
+  <meta property="og:image:alt" content="Globo 3D do Atlas Mundial na tela de um celular entre cartões-postais, com o lago Pukaki ao fundo.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Atlas Mundial — Gire o globo. Explore o mundo.">
+  <meta name="twitter:description" content="Explore 199 países e territórios no Atlas Mundial, um globo 3D gratuito para Android. Veja capitais e atividades econômicas e compare população, PIB e área offline.">
+  <meta name="twitter:image" content="https://hinomaru-labs.com/globe-and-page/assets/atlas/pt-br/share.jpg">
+  <meta name="twitter:image:alt" content="Globo 3D do Atlas Mundial na tela de um celular entre cartões-postais, com o lago Pukaki ao fundo.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "MobileApplication",
-    "@id": "https://hinomaru-labs.com/globe-and-page/#app",
-    "name": "Atlas Mundial - Globo 3D",
-    "alternateName": "Globe & Page",
-    "url": "https://hinomaru-labs.com/globe-and-page/pt-br/",
-    "description": "Explore 199 países e territórios em um globo 3D. Consulte bandeiras, capitais e indústrias, veja rankings de população, PIB e área e compare dois países no Android.",
-    "applicationCategory": "ReferenceApplication",
-    "operatingSystem": "Android",
-    "inLanguage": "pt-BR",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Hinomaru Labs",
-      "url": "https://hinomaru-labs.com/"
-    },
-    "image": "https://hinomaru-labs.com/globe-and-page/assets/icon.png",
-    "installUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=pt-BR",
-    "offers": {
-      "@type": "Offer",
-      "price": 0,
-      "priceCurrency": "BRL",
-      "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=pt-BR"
-    }
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://hinomaru-labs.com/globe-and-page/pt-br/#page",
+        "url": "https://hinomaru-labs.com/globe-and-page/pt-br/",
+        "name": "Atlas Mundial 3D | Globo terrestre, rankings de população e PIB",
+        "inLanguage": "pt-BR",
+        "mainEntity": {
+          "@id": "https://hinomaru-labs.com/globe-and-page/pt-br/#app"
+        },
+        "hasPart": {
+          "@id": "https://hinomaru-labs.com/globe-and-page/pt-br/#faq"
+        }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://hinomaru-labs.com/globe-and-page/pt-br/#app",
+        "name": "Atlas Mundial - Globo 3D",
+        "alternateName": "Globe & Page",
+        "url": "https://hinomaru-labs.com/globe-and-page/pt-br/",
+        "description": "Explore 199 países e territórios no Atlas Mundial, um globo 3D gratuito para Android. Veja capitais e atividades econômicas e compare população, PIB e área offline.",
+        "applicationCategory": "ReferenceApplication",
+        "operatingSystem": "Android",
+        "inLanguage": [
+          "ja",
+          "en",
+          "zh-Hans",
+          "zh-Hant",
+          "id",
+          "hi",
+          "pt-BR",
+          "ko"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Hinomaru Labs",
+          "url": "https://hinomaru-labs.com/"
+        },
+        "image": "https://hinomaru-labs.com/globe-and-page/assets/icon.png",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=pt-BR",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "BRL",
+          "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=pt-BR"
+        },
+        "isAccessibleForFree": true,
+        "screenshot": [
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/pt-br/home.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/pt-br/overview.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/pt-br/related.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/pt-br/gdp.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/pt-br/compare.webp"
+        ],
+        "featureList": [
+          "Perfis dos países",
+          "Atividades econômicas",
+          "Rankings mundiais",
+          "Compare dois países"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://hinomaru-labs.com/globe-and-page/pt-br/#faq",
+        "inLanguage": "pt-BR",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O que é o Atlas Mundial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "É um app de geografia para Android. Explore 199 países e territórios em um globo 3D, veja perfis e cinco rankings mundiais e compare dois países."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como encontrar um país sem saber onde fica?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Busque pelo nome do país ou da capital no campo acima do globo. Digite “Santiago”, por exemplo, para localizar o Chile e abrir o perfil do país."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O app funciona offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. O globo, os perfis, os rankings e as comparações funcionam offline. É preciso ter internet para abrir os sites das fontes e carregar anúncios."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como são calculados os rankings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Escolha população, PIB nominal, PIB per capita, área ou densidade demográfica. Os valores do mesmo ano aparecem em ordem decrescente. Países e territórios sem dados comparáveis ficam de fora, por isso o total varia conforme o indicador."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O Atlas Mundial é gratuito?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. O download é gratuito no Google Play. O app exibe anúncios, dispensa cadastro e não tem compras internas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais idiomas estão disponíveis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nas configurações, escolha entre português do Brasil, japonês, inglês, chinês simplificado, chinês tradicional, indonésio, hindi e coreano."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
 <body id="top">
-  <a class="skip" href="#main">Ir para o conteúdo</a>
-  <div class="opening">
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="#top">
-          <img src="../assets/icon.png" alt="" width="42" height="42">
-          <span>Atlas Mundial</span>
-        </a>
-        <div class="header-tools">
-          <nav aria-label="Nesta página">
-            <a href="#features">Recursos</a>
-            <a href="#sources">Fontes dos dados</a>
-            <a href="#faq">Dúvidas</a>
-          </nav>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="earth" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2.8 8.5h18.4M2.8 15.5h18.4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="photo" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><circle cx="8" cy="8.5" r="1.7"/><path d="m2 18 6-5 4 3 5-6 5 5"/></symbol>
+    <symbol id="industry" viewBox="0 0 24 24"><path d="M2 21V10l6 3V9l6 3V8l4 2 .5-7h3l.5 18zM6 17h1m4 0h1m4 0h1"/></symbol>
+    <symbol id="trophy" viewBox="0 0 24 24"><path d="M6 3h12v4c0 5-3 8-6 8s-6-3-6-8V3ZM6 5H2q0 7 6 7m10-7h4q0 7-6 7m-4 3v5m-5 1h10"/></symbol>
+    <symbol id="balance" viewBox="0 0 24 24"><path d="M12 2v19m-5 0h10M3 6h18M5 6l-4 9a5 5 0 0 0 8 0zM19 6l-4 9a5 5 0 0 0 8 0zM1 15h8m6 0h8"/></symbol>
+  </svg>
+  <a class="skip" href="#features">Ir para o conteúdo</a>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro">
+      <div class="scenes" aria-hidden="true">
+        <img src="../assets/atlas/pukaki.webp" srcset="../assets/atlas/pukaki-s.webp 950w, ../assets/atlas/pukaki.webp 1672w" sizes="(max-width:700px) 155vh,100vw" alt="" fetchpriority="high" class="current" data-country="Nova Zelândia" data-place="Lago Pukaki">
+        <img data-src="../assets/atlas/miscanti.webp" alt="" data-country="Chile" data-place="Laguna Miscanti">
+        <img data-src="../assets/atlas/manarola.webp" alt="" data-country="Itália" data-place="Manarola">
+      </div>
+      <header>
+        <a href="#top" class="brand"><img src="../assets/icon.png" width="50" height="50" alt="">Atlas Mundial</a>
+        <nav aria-label="Nesta página">
+          <button class="menuButton" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+          <div id="navLinks"><a href="#features">Recursos</a><a href="#sources">Fontes</a><a href="#faq">Dúvidas</a></div>
           <details class="language-menu">
-            <summary><span class="sr-only">Idioma da página </span><span>PT-BR</span></summary>
-            <ul aria-label="Idioma da página">
-            <li><a href=".././" hreflang="ja" lang="ja">日本語</a></li>
+            <summary aria-label="Idioma da página Português (Brasil)"><svg aria-hidden="true"><use href="#earth"/></svg><span>Português</span></summary>
+            <ul>
+            <li><a href="../" hreflang="ja" lang="ja">日本語</a></li>
             <li><a href="../en/" hreflang="en" lang="en">English</a></li>
             <li><a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
             <li><a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
@@ -93,124 +203,131 @@
             <li><a href="../ko/" hreflang="ko" lang="ko">한국어</a></li>
             </ul>
           </details>
+        </nav>
+      </header>
+      <div class="cover">
+        <div class="copy">
+          <h1 id="intro"><span class="sr">Atlas Mundial </span>Gire o globo.<br>Explore o mundo.</h1>
+          <p>Conheça 199 países e territórios em 3D.<br>Veja como as pessoas vivem e o que produzem.</p>
+          <div class="actions">
+            <a class="badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=pt-BR" aria-label="Abrir Atlas Mundial no Google Play"><img src="../assets/atlas/pt-br/google-play.png" width="180" height="53" alt="Abrir Atlas Mundial no Google Play"></a>
+          </div>
         </div>
-        <a class="store-link store-link-outline" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=pt-BR" aria-label="Abrir Atlas Mundial no Google Play">
-          <span class="play-symbol" aria-hidden="true"></span><span>Google Play</span>
-        </a>
+        <div class="showcase">
+          <div class="postcards" aria-hidden="true">
+            <div class="print chile"><img src="../assets/atlas/miscanti-print.webp" alt=""><span lang="es">Chile</span></div>
+            <div class="print italy"><img src="../assets/atlas/manarola-print.webp" alt=""><span lang="it">Italia</span></div>
+            <svg class="route" viewBox="0 0 200 95">
+              <path d="M2 91C46 53 93 60 106 35C115 15 87 12 88 30S124 52 162 19" stroke-dasharray="3 4" stroke-width="1.45"/>
+              <path fill="white" stroke="none" d="m155 10 40-8-25 26-4-11 20-11-22 9z"/>
+            </svg>
+          </div>
+          <div class="device">
+            <video id="preview" width="610" height="1322" poster="../assets/atlas/pt-br/film-cover.webp" src="../assets/atlas/pt-br/tour.mp4" playsinline muted loop preload="none"
+              aria-label="Vídeo de 24 segundos sem áudio, com legendas. Gire o globo, explore as atividades econômicas do Chile e consulte os rankings mundiais."></video>
+          </div>
+        </div>
       </div>
-    </header>
-    <main id="main">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="container hero-inner">
-          <div class="hero-copy">
-            <h1 id="hero-title"><span>Gire o globo.</span><span>Veja o mundo.</span></h1>
-            <p class="hero-description">Explore 199 países e territórios em um globo 3D.<br>Consulte bandeiras, capitais, indústrias, população e PIB.</p>
-            <a class="store-link store-link-fill" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=pt-BR">
-              <span class="play-symbol" aria-hidden="true"></span><span>Baixar no Google Play</span>
-            </a>
-          </div>
-          <div class="hero-art">
-            <div class="orbits" aria-hidden="true"><i></i><i></i><i></i></div>
-            <img class="hero-globe" src="../assets/globe.webp" alt="Globo 3D centrado no Oceano Atlântico, mostrando as Américas, a Europa e a África" width="960" height="960" fetchpriority="high">
-          </div>
-        </div>
-      </section>
-      <div class="paper">
-        <div class="container">
-          <section id="features" class="feature-section" aria-labelledby="features-title">
-            <div class="section-title">
-              <h2 id="features-title">Três maneiras de conhecer o mundo</h2>
-            </div>
-            <div class="features">
-              <article class="feature">
-                <div class="device-stage">
-                  <img src="../assets/pt-br/explore.webp" alt="Tela do globo no Android, com campo de busca e marcadores de países" width="540" height="960" loading="lazy" decoding="async">
-                </div>
-                <h3>Encontre um país no globo</h3>
-                <p>Gire o globo 3D com o dedo e toque em um país para abrir seu perfil. Se não souber onde ele fica, busque pelo nome.</p>
-              </article>
-              <article class="feature">
-                <div class="device-stage">
-                  <img src="../assets/pt-br/country.webp" alt="Perfil do Chile com principais setores, como a mineração de cobre, e dados de população e PIB" width="540" height="960" loading="lazy" decoding="async">
-                </div>
-                <h3>Conheça a vida e as indústrias</h3>
-                <p>Consulte bandeiras, capitais, idiomas e moedas. A mineração no Chile ajuda a entender de onde vem o cobre dos fios elétricos e como ele é comercializado.</p>
-              </article>
-              <article class="feature">
-                <div class="device-stage">
-                  <img src="../assets/pt-br/rankings.webp" alt="Ranking mundial de PIB com opções para população, PIB per capita, área e densidade populacional" width="540" height="960" loading="lazy" decoding="async">
-                </div>
-                <h3>Compare países nos rankings</h3>
-                <p>Confira os rankings de população, PIB, PIB per capita, área e densidade populacional. Escolha dois países, como Chile e Argentina, para ver os dados lado a lado.</p>
-              </article>
-            </div>
-          </section>
-          <section id="sources" class="data-section" aria-labelledby="sources-title">
-            <div class="data-intro">
-              <h2 id="sources-title">Como ler os dados e suas fontes</h2>
-              <p>Os anos disponíveis variam entre países e territórios. Para cada indicador, o ranking mundial inclui os locais com dados no ano de referência. O aplicativo informa o ano, a unidade e a fonte de cada valor.</p>
-            </div>
-            <dl class="data-list">
-              <div>
-                <dt>Mapas e relevo</dt>
-                <dd><a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-cross-blend-hypso/" lang="en">Natural Earth</a></dd>
-              </div>
-              <div>
-                <dt>População e economia</dt>
-                <dd><a href="https://datatopics.worldbank.org/world-development-indicators/" lang="en">World Development Indicators</a></dd>
-              </div>
-              <div>
-                <dt>Dados de indústrias</dt>
-                <dd><a href="https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information" lang="en">USGS</a>, <a href="https://www.fao.org/faostat/en/#data/QCL" lang="en">FAOSTAT</a>, <a href="https://wits.worldbank.org/" lang="en">World Bank WITS</a>, entre outras</dd>
-              </div>
-              <div>
-                <dt>Dados indisponíveis</dt>
-                <dd>Quando um valor não está disponível, o aplicativo exibe “Sem dados”.</dd>
-              </div>
-            </dl>
-          </section>
-          <section id="faq" class="faq-section" aria-labelledby="faq-title">
-            <div class="faq-heading">
-              <h2 id="faq-title">Perguntas frequentes</h2>
-            </div>
-            <div class="faq-list">
-              <details open>
+      <div class="sceneControls" role="group" aria-label="Paisagens do mundo">
+        <button type="button" aria-label="Paisagem anterior"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button type="button" aria-label="Próxima paisagem"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <span aria-live="polite"><b>01 / 03</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C8 16 4 13 4 9a8 8 0 1 1 16 0c0 4-4 7-8 13Z"/><circle cx="12" cy="9" r="2.6"/></svg><span><span class="country">Nova Zelândia</span><span class="place">Lago Pukaki</span></span></span>
+      </div>
+      <div class="movieTools" role="group" aria-label="Demonstração do app">
+        <button type="button" aria-controls="preview" aria-label="Reproduzir vídeo" class="toggleVideo" data-play="Reproduzir vídeo" data-pause="Pausar vídeo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pauseMark" d="M8 5v14m8-14v14" stroke-width="3"/><path class="playMark" d="M6 4v16l13-8Z" fill="currentColor"/></svg>
+        </button>
+        <button class="expandVideo" type="button" aria-haspopup="dialog" aria-label="Ampliar vídeo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+        </button>
+      </div>
+    </section>
+    <section class="features wrap" id="features" aria-labelledby="featureTitle">
+      <h2 id="featureTitle">Um país de cada vez, o mundo inteiro.</h2>
+      <div class="tour">
+        <article>
+          <div class="folio" aria-hidden="true"><span>01</span><svg><use href="#photo"/></svg></div>
+          <h3>Perfis dos países</h3>
+          <p>Do deserto do Atacama, no norte do Chile, às geleiras do sul. Toque em um país para ver fotos, bandeira, capital, idiomas e moeda.</p>
+          <div class="screen"><img src="../assets/atlas/pt-br/overview.webp" alt="Perfil do Chile com o deserto do Atacama e a capital, Santiago" width="780" height="1387" loading="lazy"></div>
+        </article>
+        <article>
+          <div class="folio" aria-hidden="true"><span>02</span><svg><use href="#industry"/></svg></div>
+          <h3>Atividades econômicas</h3>
+          <p>De onde vem o cobre dos fios elétricos? Comece pelas minas do Chile e encontre outros produtores no globo, como o Peru e a Mongólia.</p>
+          <div class="screen"><img src="../assets/atlas/pt-br/related.webp" alt="Países que extraem cobre no globo e em uma lista" width="780" height="1387" loading="lazy"></div>
+        </article>
+        <article>
+          <div class="folio" aria-hidden="true"><span>03</span><svg><use href="#trophy"/></svg></div>
+          <h3>Rankings mundiais</h3>
+          <p>Em 2024, o Japão ficou em 4º lugar entre 188 países e territórios, com PIB nominal de cerca de US$ 4,19 trilhões. Explore cinco indicadores.</p>
+          <div class="screen"><img src="../assets/atlas/pt-br/gdp.webp" alt="Japão na quarta posição do ranking de PIB nominal de 2024" width="780" height="1387" loading="lazy"></div>
+        </article>
+        <article>
+          <div class="folio" aria-hidden="true"><span>04</span><svg><use href="#balance"/></svg></div>
+          <h3>Compare dois países</h3>
+          <p>Em 2024, a população da Argentina era cerca de 2,3 vezes a do Chile. Escolha dois países para comparar população e PIB em gráficos.</p>
+          <div class="screen"><img src="../assets/atlas/pt-br/compare.webp" alt="Comparação de população e PIB entre Chile e Argentina" width="780" height="1387" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+    <section class="sources" id="sources" aria-labelledby="sourceTitle">
+      <div class="wrap split">
+        <div><h2 id="sourceTitle">Fontes dos dados</h2><p>Cada indicador traz o ano de referência. Os rankings e as proporções desta página usam dados de população e PIB nominal do Banco Mundial de 2024.</p></div>
+        <dl>
+          <div><dt>População, PIB e densidade demográfica</dt><dd><a href="https://datatopics.worldbank.org/world-development-indicators/">Indicadores de Desenvolvimento Mundial do Banco Mundial</a></dd></div>
+          <div><dt>Área territorial</dt><dd><a href="https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2024/table03.pdf">Anuário Demográfico da ONU, tabela 3 (PDF)</a></dd></div>
+          <div><dt>Agropecuária, mineração e comércio</dt><dd><a href="https://www.fao.org/faostat/en/#data/QCL">FAOSTAT</a> <a href="https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information">USGS</a> <a href="https://wits.worldbank.org/">WITS</a></dd></div>
+          <div><dt>Relevo</dt><dd><a href="https://www.naturalearthdata.com/">Natural Earth</a></dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="wrap split faq" id="faq" aria-labelledby="faqTitle">
+      <div><h2 id="faqTitle">Perguntas frequentes</h2><p>Como usar o app, consultar dados e acessar os recursos gratuitos.</p></div>
+      <div>
+              <details>
                 <summary>O que é o Atlas Mundial?</summary>
-                <p>É um atlas de geografia para Android em que você pode explorar 199 países e territórios em um globo 3D. Consulte bandeiras, capitais, cultura, indústrias, população e PIB.</p>
+                <p>É um app de geografia para Android. Explore 199 países e territórios em um globo 3D, veja perfis e cinco rankings mundiais e compare dois países.</p>
               </details>
               <details>
-                <summary>Quais rankings mundiais estão disponíveis?</summary>
-                <p>Os cinco indicadores são população, PIB (produto interno bruto), PIB per capita, área e densidade populacional. Você também pode comparar o mesmo indicador para dois países.</p>
+                <summary>Como encontrar um país sem saber onde fica?</summary>
+                <p>Busque pelo nome do país ou da capital no campo acima do globo. Digite “Santiago”, por exemplo, para localizar o Chile e abrir o perfil do país.</p>
               </details>
               <details>
-                <summary>Dá para usar sem internet?</summary>
-                <p>Sim. O globo, os perfis dos países e os rankings já vêm no aplicativo. É preciso ter internet para abrir as páginas externas das fontes.</p>
+                <summary>O app funciona offline?</summary>
+                <p>Sim. O globo, os perfis, os rankings e as comparações funcionam offline. É preciso ter internet para abrir os sites das fontes e carregar anúncios.</p>
               </details>
               <details>
-                <summary>O aplicativo é gratuito?</summary>
-                <p>O download é gratuito no Google Play. O aplicativo pode exibir anúncios.</p>
+                <summary>Como são calculados os rankings?</summary>
+                <p>Escolha população, PIB nominal, PIB per capita, área ou densidade demográfica. Os valores do mesmo ano aparecem em ordem decrescente. Países e territórios sem dados comparáveis ficam de fora, por isso o total varia conforme o indicador.</p>
               </details>
-            </div>
-          </section>
-        </div>
+              <details>
+                <summary>O Atlas Mundial é gratuito?</summary>
+                <p>Sim. O download é gratuito no Google Play. O app exibe anúncios, dispensa cadastro e não tem compras internas.</p>
+              </details>
+              <details>
+                <summary>Quais idiomas estão disponíveis?</summary>
+                <p>Nas configurações, escolha entre português do Brasil, japonês, inglês, chinês simplificado, chinês tradicional, indonésio, hindi e coreano.</p>
+              </details>
       </div>
-      <section class="closing" aria-labelledby="closing-title">
-        <div class="closing-map" aria-hidden="true"><i></i><i></i></div>
-        <div class="container closing-inner">
-          <img src="../assets/icon.png" alt="" width="78" height="78" loading="lazy" decoding="async">
-          <h2 id="closing-title">Comece pelo país que desperta sua curiosidade.</h2>
-          <a class="store-link store-link-fill" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=pt-BR">
-            <span class="play-symbol" aria-hidden="true"></span><span>Baixar no Google Play</span>
-          </a>
-        </div>
-      </section>
-    </main>
-  </div>
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a href="https://hinomaru-labs.com/en/" lang="en">Hinomaru Labs</a>
-      <a href="https://hinomaru-labs.com/privacy.html" hreflang="en">Política de privacidade</a>
-    </div>
+    </section>
+    <aside aria-label="Baixar o app">
+      <div class="wrap">
+        <a href="#top" class="brand"><img alt="" src="../assets/icon.png" width="86" height="86">Atlas Mundial</a>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=pt-BR" aria-label="Abrir Atlas Mundial no Google Play"><img src="../assets/atlas/pt-br/google-play.png" alt="Abrir Atlas Mundial no Google Play" width="180" height="53"></a>
+      </div>
+    </aside>
+  </main>
+  <footer class="wrap">
+    <a href="https://hinomaru-labs.com/en/" lang="en">Hinomaru Labs</a>
+    <a href="https://hinomaru-labs.com/support.html">Contato</a>
+    <a href="https://hinomaru-labs.com/privacy.html">Política de privacidade</a>
+    <a href="../assets/atlas/pt-br/credits.txt">Créditos</a>
+    <small>© Hinomaru Labs</small>
   </footer>
+  <dialog aria-label="Atlas Mundial — Demonstração do app">
+    <button type="button" aria-label="Fechar vídeo" autofocus>×</button>
+    <video preload="none" playsinline controls muted aria-label="Vídeo de 24 segundos sem áudio, com legendas. Gire o globo, explore as atividades econômicas do Chile e consulte os rankings mundiais."></video>
+  </dialog>
 </body>
 </html>

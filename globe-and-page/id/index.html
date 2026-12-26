@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Atlas Dunia 3D | Peta Dunia, Peringkat Populasi dan PDB</title>
-  <meta name="description" content="Jelajahi 199 negara dan wilayah di globe 3D. Lihat bendera, ibu kota, industri, serta peringkat dunia untuk populasi, PDB, dan luas wilayah. Bisa dipakai secara offline di Android.">
-  <meta name="theme-color" content="#071c33">
+  <meta name="description" content="Jelajahi 199 negara dan wilayah dengan Atlas Dunia, aplikasi globe 3D gratis untuk Android. Cari ibu kota dan industri, lalu bandingkan populasi dan PDB secara offline.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1">
+  <meta name="theme-color" content="#052f45">
   <link rel="canonical" href="https://hinomaru-labs.com/globe-and-page/id/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/">
@@ -17,8 +18,11 @@
   <link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/">
   <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/">
   <link rel="icon" type="image/png" href="../assets/icon.png">
-  <link rel="stylesheet" href="../style.css">
-  <script src="../language-menu.js" defer></script>
+
+  <link rel="stylesheet" href="../assets/atlas/atlas.css">
+  <noscript><style>.movieTools,.menuButton,.sceneControls{display:none}</style></noscript>
+  <script defer src="../language-menu.js"></script>
+  <script defer src="../assets/atlas/atlas.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="ja_JP">
@@ -28,62 +32,168 @@
   <meta property="og:locale:alternate" content="hi_IN">
   <meta property="og:locale:alternate" content="pt_BR">
   <meta property="og:locale:alternate" content="ko_KR">
-  <meta property="og:site_name" content="Atlas Dunia">
-  <meta property="og:title" content="Atlas Dunia | Jelajahi 199 negara dan wilayah">
-  <meta property="og:description" content="Jelajahi 199 negara dan wilayah di globe 3D. Lihat bendera, ibu kota, industri, serta peringkat dunia untuk populasi, PDB, dan luas wilayah. Bisa dipakai secara offline di Android.">
+  <meta property="og:site_name" content="Hinomaru Labs">
   <meta property="og:url" content="https://hinomaru-labs.com/globe-and-page/id/">
-  <meta property="og:image" content="https://hinomaru-labs.com/globe-and-page/assets/id/share.jpg">
+  <meta property="og:title" content="Atlas Dunia — Putar globe. Jelajahi dunia.">
+  <meta property="og:description" content="Jelajahi 199 negara dan wilayah dengan Atlas Dunia, aplikasi globe 3D gratis untuk Android. Cari ibu kota dan industri, lalu bandingkan populasi dan PDB secara offline.">
+  <meta property="og:image" content="https://hinomaru-labs.com/globe-and-page/assets/atlas/id/share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Globe 3D berwarna biru dan pengenalan aplikasi Atlas Dunia">
+  <meta property="og:image:alt" content="Globe 3D Atlas Dunia di layar ponsel, diapit dua kartu pos dengan latar Danau Pukaki.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Atlas Dunia — Putar globe. Jelajahi dunia.">
+  <meta name="twitter:description" content="Jelajahi 199 negara dan wilayah dengan Atlas Dunia, aplikasi globe 3D gratis untuk Android. Cari ibu kota dan industri, lalu bandingkan populasi dan PDB secara offline.">
+  <meta name="twitter:image" content="https://hinomaru-labs.com/globe-and-page/assets/atlas/id/share.jpg">
+  <meta name="twitter:image:alt" content="Globe 3D Atlas Dunia di layar ponsel, diapit dua kartu pos dengan latar Danau Pukaki.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "MobileApplication",
-    "@id": "https://hinomaru-labs.com/globe-and-page/#app",
-    "name": "Atlas Dunia - Globe 3D",
-    "alternateName": "Globe & Page",
-    "url": "https://hinomaru-labs.com/globe-and-page/id/",
-    "description": "Jelajahi 199 negara dan wilayah di globe 3D. Lihat bendera, ibu kota, industri, serta peringkat dunia untuk populasi, PDB, dan luas wilayah. Bisa dipakai secara offline di Android.",
-    "applicationCategory": "ReferenceApplication",
-    "operatingSystem": "Android",
-    "inLanguage": "id",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Hinomaru Labs",
-      "url": "https://hinomaru-labs.com/"
-    },
-    "image": "https://hinomaru-labs.com/globe-and-page/assets/icon.png",
-    "installUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=id",
-    "offers": {
-      "@type": "Offer",
-      "price": 0,
-      "priceCurrency": "IDR",
-      "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=id"
-    }
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://hinomaru-labs.com/globe-and-page/id/#page",
+        "url": "https://hinomaru-labs.com/globe-and-page/id/",
+        "name": "Atlas Dunia 3D | Peta Dunia, Peringkat Populasi dan PDB",
+        "inLanguage": "id",
+        "mainEntity": {
+          "@id": "https://hinomaru-labs.com/globe-and-page/id/#app"
+        },
+        "hasPart": {
+          "@id": "https://hinomaru-labs.com/globe-and-page/id/#faq"
+        }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://hinomaru-labs.com/globe-and-page/id/#app",
+        "name": "Atlas Dunia - Globe 3D",
+        "alternateName": "Globe & Page",
+        "url": "https://hinomaru-labs.com/globe-and-page/id/",
+        "description": "Jelajahi 199 negara dan wilayah dengan Atlas Dunia, aplikasi globe 3D gratis untuk Android. Cari ibu kota dan industri, lalu bandingkan populasi dan PDB secara offline.",
+        "applicationCategory": "ReferenceApplication",
+        "operatingSystem": "Android",
+        "inLanguage": [
+          "ja",
+          "en",
+          "zh-Hans",
+          "zh-Hant",
+          "id",
+          "hi",
+          "pt-BR",
+          "ko"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Hinomaru Labs",
+          "url": "https://hinomaru-labs.com/"
+        },
+        "image": "https://hinomaru-labs.com/globe-and-page/assets/icon.png",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=id",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "IDR",
+          "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=id"
+        },
+        "isAccessibleForFree": true,
+        "screenshot": [
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/id/home.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/id/overview.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/id/related.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/id/gdp.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/id/compare.webp"
+        ],
+        "featureList": [
+          "Profil negara",
+          "Telusuri industri",
+          "Peringkat dunia",
+          "Bandingkan negara"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://hinomaru-labs.com/globe-and-page/id/#faq",
+        "inLanguage": "id",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Apa itu Atlas Dunia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Atlas Dunia adalah aplikasi geografi untuk Android. Putar globe 3D untuk menjelajahi 199 negara dan wilayah, membaca profil, melihat lima jenis peringkat dunia, dan membandingkan dua negara."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bagaimana jika saya tidak tahu letak suatu negara?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Masukkan nama negara atau ibu kotanya di kolom pencarian di atas globe. Misalnya, cari “Santiago de Chile” untuk menemukan Cile dan membuka profilnya."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah aplikasi ini bisa digunakan secara offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bisa. Globe, profil negara, peringkat, dan perbandingan tersedia secara offline. Koneksi internet dibutuhkan untuk membuka situs sumber data dan memuat iklan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bagaimana peringkat dunia dihitung?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pilih populasi, PDB nominal, PDB per kapita, luas wilayah, atau kepadatan penduduk. Data tahun yang sama diurutkan dari nilai tertinggi. Negara dan wilayah tanpa data yang sebanding tidak dihitung, sehingga jumlahnya dapat berbeda untuk setiap indikator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah Atlas Dunia gratis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ya, Anda bisa mengunduhnya secara gratis di Google Play. Aplikasi ini menampilkan iklan. Tidak perlu mendaftar dan tidak ada pembelian dalam aplikasi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bahasa apa saja yang tersedia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Di pengaturan, Anda bisa memilih bahasa Indonesia, Jepang, Inggris, Mandarin dengan aksara sederhana atau tradisional, Hindi, Portugis (Brasil), dan Korea."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
 <body id="top">
-  <a class="skip" href="#main">Lewati ke isi</a>
-  <div class="opening">
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="#top">
-          <img src="../assets/icon.png" alt="" width="42" height="42">
-          <span>Atlas Dunia</span>
-        </a>
-        <div class="header-tools">
-          <nav aria-label="Navigasi halaman">
-            <a href="#features">Fitur</a>
-            <a href="#sources">Sumber data</a>
-            <a href="#faq">FAQ</a>
-          </nav>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="earth" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2.8 8.5h18.4M2.8 15.5h18.4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="photo" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><circle cx="8" cy="8.5" r="1.7"/><path d="m2 18 6-5 4 3 5-6 5 5"/></symbol>
+    <symbol id="industry" viewBox="0 0 24 24"><path d="M2 21V10l6 3V9l6 3V8l4 2 .5-7h3l.5 18zM6 17h1m4 0h1m4 0h1"/></symbol>
+    <symbol id="trophy" viewBox="0 0 24 24"><path d="M6 3h12v4c0 5-3 8-6 8s-6-3-6-8V3ZM6 5H2q0 7 6 7m10-7h4q0 7-6 7m-4 3v5m-5 1h10"/></symbol>
+    <symbol id="balance" viewBox="0 0 24 24"><path d="M12 2v19m-5 0h10M3 6h18M5 6l-4 9a5 5 0 0 0 8 0zM19 6l-4 9a5 5 0 0 0 8 0zM1 15h8m6 0h8"/></symbol>
+  </svg>
+  <a class="skip" href="#features">Lewati ke isi</a>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro">
+      <div class="scenes" aria-hidden="true">
+        <img src="../assets/atlas/pukaki.webp" srcset="../assets/atlas/pukaki-s.webp 950w, ../assets/atlas/pukaki.webp 1672w" sizes="(max-width:700px) 155vh,100vw" alt="" fetchpriority="high" class="current" data-country="Selandia Baru" data-place="Danau Pukaki">
+        <img data-src="../assets/atlas/miscanti.webp" alt="" data-country="Cile" data-place="Laguna Miscanti">
+        <img data-src="../assets/atlas/manarola.webp" alt="" data-country="Italia" data-place="Manarola">
+      </div>
+      <header>
+        <a href="#top" class="brand"><img src="../assets/icon.png" width="50" height="50" alt="">Atlas Dunia</a>
+        <nav aria-label="Navigasi halaman">
+          <button class="menuButton" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+          <div id="navLinks"><a href="#features">Fitur</a><a href="#sources">Sumber data</a><a href="#faq">FAQ</a></div>
           <details class="language-menu">
-            <summary><span class="sr-only">Bahasa halaman </span><span>ID</span></summary>
-            <ul aria-label="Bahasa halaman">
-            <li><a href=".././" hreflang="ja" lang="ja">日本語</a></li>
+            <summary aria-label="Bahasa halaman Bahasa Indonesia"><svg aria-hidden="true"><use href="#earth"/></svg><span>Bahasa Indonesia</span></summary>
+            <ul>
+            <li><a href="../" hreflang="ja" lang="ja">日本語</a></li>
             <li><a href="../en/" hreflang="en" lang="en">English</a></li>
             <li><a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
             <li><a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
@@ -93,124 +203,131 @@
             <li><a href="../ko/" hreflang="ko" lang="ko">한국어</a></li>
             </ul>
           </details>
+        </nav>
+      </header>
+      <div class="cover">
+        <div class="copy">
+          <h1 id="intro"><span class="sr">Atlas Dunia </span>Putar globe.<br>Jelajahi dunia.</h1>
+          <p>Lihat 199 negara dan wilayah di globe 3D.<br>Kenali kehidupan dan industri setempat.</p>
+          <div class="actions">
+            <a class="badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=id" aria-label="Buka Atlas Dunia di Google Play"><img src="../assets/atlas/id/google-play.png" width="180" height="53" alt="Buka Atlas Dunia di Google Play"></a>
+          </div>
         </div>
-        <a class="store-link store-link-outline" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=id" aria-label="Buka Atlas Dunia di Google Play">
-          <span class="play-symbol" aria-hidden="true"></span><span>Google Play</span>
-        </a>
+        <div class="showcase">
+          <div class="postcards" aria-hidden="true">
+            <div class="print chile"><img src="../assets/atlas/miscanti-print.webp" alt=""><span lang="es">Chile</span></div>
+            <div class="print italy"><img src="../assets/atlas/manarola-print.webp" alt=""><span lang="it">Italia</span></div>
+            <svg class="route" viewBox="0 0 200 95">
+              <path d="M2 91C46 53 93 60 106 35C115 15 87 12 88 30S124 52 162 19" stroke-dasharray="3 4" stroke-width="1.45"/>
+              <path fill="white" stroke="none" d="m155 10 40-8-25 26-4-11 20-11-22 9z"/>
+            </svg>
+          </div>
+          <div class="device">
+            <video id="preview" width="610" height="1322" poster="../assets/atlas/id/film-cover.webp" src="../assets/atlas/id/tour.mp4" playsinline muted loop preload="none"
+              aria-label="Video demo 24 detik dengan teks tanpa suara. Putar globe, jelajahi industri di Cile, dan lihat peringkat dunia."></video>
+          </div>
+        </div>
       </div>
-    </header>
-    <main id="main">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="container hero-inner">
-          <div class="hero-copy">
-            <h1 id="hero-title"><span>Putar globe.</span><span>Jelajahi dunia.</span></h1>
-            <p class="hero-description">Jelajahi 199 negara dan wilayah dengan globe 3D.<br>Cari tahu bendera, ibu kota, industri, populasi, dan PDB.</p>
-            <a class="store-link store-link-fill" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=id">
-              <span class="play-symbol" aria-hidden="true"></span><span>Dapatkan di Google Play</span>
-            </a>
-          </div>
-          <div class="hero-art">
-            <div class="orbits" aria-hidden="true"><i></i><i></i><i></i></div>
-            <img class="hero-globe" src="../assets/globe.webp" alt="Globe 3D berpusat di Samudra Atlantik, menampilkan Benua Amerika, Eropa, dan Afrika" width="960" height="960" fetchpriority="high">
-          </div>
-        </div>
-      </section>
-      <div class="paper">
-        <div class="container">
-          <section id="features" class="feature-section" aria-labelledby="features-title">
-            <div class="section-title">
-              <h2 id="features-title">Tiga cara mengenal dunia</h2>
-            </div>
-            <div class="features">
-              <article class="feature">
-                <div class="device-stage">
-                  <img src="../assets/id/explore.webp" alt="Tampilan globe di Android dengan kolom pencarian dan penanda lokasi negara" width="540" height="960" loading="lazy" decoding="async">
-                </div>
-                <h3>Temukan negara di globe</h3>
-                <p>Putar globe 3D dengan jari dan ketuk negara yang ingin Anda pelajari. Jika belum tahu letaknya, cari berdasarkan nama.</p>
-              </article>
-              <article class="feature">
-                <div class="device-stage">
-                  <img src="../assets/id/country.webp" alt="Profil Cile yang menampilkan industri utama seperti pertambangan tembaga, serta populasi dan PDB" width="540" height="960" loading="lazy" decoding="async">
-                </div>
-                <h3>Kenali kehidupan dan industri</h3>
-                <p>Lihat bendera, ibu kota, bahasa, dan mata uang. Lewat industri tambang Cile, misalnya, Anda bisa mengenal asal dan perdagangan tembaga yang digunakan dalam kabel listrik.</p>
-              </article>
-              <article class="feature">
-                <div class="device-stage">
-                  <img src="../assets/id/rankings.webp" alt="Peringkat PDB dunia dengan pilihan populasi, PDB per kapita, luas wilayah, dan kepadatan penduduk" width="540" height="960" loading="lazy" decoding="async">
-                </div>
-                <h3>Bandingkan lewat peringkat dunia</h3>
-                <p>Lihat peringkat populasi, PDB, PDB per kapita, luas wilayah, dan kepadatan penduduk. Pilih dua negara, misalnya Cile dan Argentina, untuk melihat angkanya berdampingan.</p>
-              </article>
-            </div>
-          </section>
-          <section id="sources" class="data-section" aria-labelledby="sources-title">
-            <div class="data-intro">
-              <h2 id="sources-title">Cara membaca data dan sumbernya</h2>
-              <p>Tahun statistik yang tersedia berbeda untuk tiap negara dan wilayah. Untuk setiap indikator, peringkat dunia mencakup negara dan wilayah yang memiliki data pada tahun acuan. Tahun, satuan, dan sumber dicantumkan bersama angkanya.</p>
-            </div>
-            <dl class="data-list">
-              <div>
-                <dt>Peta dan relief</dt>
-                <dd><a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-cross-blend-hypso/" lang="en">Natural Earth</a></dd>
-              </div>
-              <div>
-                <dt>Penduduk dan ekonomi</dt>
-                <dd><a href="https://datatopics.worldbank.org/world-development-indicators/" lang="en">World Development Indicators</a></dd>
-              </div>
-              <div>
-                <dt>Data industri</dt>
-                <dd><a href="https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information" lang="en">USGS</a>, <a href="https://www.fao.org/faostat/en/#data/QCL" lang="en">FAOSTAT</a>, <a href="https://wits.worldbank.org/" lang="en">World Bank WITS</a>, dan lainnya</dd>
-              </div>
-              <div>
-                <dt>Data yang belum tersedia</dt>
-                <dd>Jika tidak ada angka yang bisa ditampilkan, aplikasi menulis “Data tidak tersedia”.</dd>
-              </div>
-            </dl>
-          </section>
-          <section id="faq" class="faq-section" aria-labelledby="faq-title">
-            <div class="faq-heading">
-              <h2 id="faq-title">Pertanyaan umum</h2>
-            </div>
-            <div class="faq-list">
-              <details open>
+      <div class="sceneControls" role="group" aria-label="Pemandangan dunia">
+        <button type="button" aria-label="Pemandangan sebelumnya"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button type="button" aria-label="Pemandangan berikutnya"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <span aria-live="polite"><b>01 / 03</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C8 16 4 13 4 9a8 8 0 1 1 16 0c0 4-4 7-8 13Z"/><circle cx="12" cy="9" r="2.6"/></svg><span><span class="country">Selandia Baru</span><span class="place">Danau Pukaki</span></span></span>
+      </div>
+      <div class="movieTools" role="group" aria-label="Demo aplikasi">
+        <button type="button" aria-controls="preview" aria-label="Putar video" class="toggleVideo" data-play="Putar video" data-pause="Jeda video">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pauseMark" d="M8 5v14m8-14v14" stroke-width="3"/><path class="playMark" d="M6 4v16l13-8Z" fill="currentColor"/></svg>
+        </button>
+        <button class="expandVideo" type="button" aria-haspopup="dialog" aria-label="Perbesar video">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+        </button>
+      </div>
+    </section>
+    <section class="features wrap" id="features" aria-labelledby="featureTitle">
+      <h2 id="featureTitle">Kenali dunia, mulai dari satu negara.</h2>
+      <div class="tour">
+        <article>
+          <div class="folio" aria-hidden="true"><span>01</span><svg><use href="#photo"/></svg></div>
+          <h3>Profil negara</h3>
+          <p>Gurun Atacama terbentang di utara Cile, sedangkan gletser berada di selatan. Ketuk negara untuk melihat foto, bendera, ibu kota, bahasa, dan mata uangnya.</p>
+          <div class="screen"><img src="../assets/atlas/id/overview.webp" alt="Profil Cile dengan foto Gurun Atacama dan ibu kota Santiago de Chile" width="780" height="1387" loading="lazy"></div>
+        </article>
+        <article>
+          <div class="folio" aria-hidden="true"><span>02</span><svg><use href="#industry"/></svg></div>
+          <h3>Telusuri industri</h3>
+          <p>Dari mana asal tembaga dalam kabel listrik? Mulailah dari tambang di Cile, lalu temukan negara penghasil tembaga lain seperti Peru dan Mongolia.</p>
+          <div class="screen"><img src="../assets/atlas/id/related.webp" alt="Globe dan daftar negara penghasil tembaga" width="780" height="1387" loading="lazy"></div>
+        </article>
+        <article>
+          <div class="folio" aria-hidden="true"><span>03</span><svg><use href="#trophy"/></svg></div>
+          <h3>Peringkat dunia</h3>
+          <p>Pada 2024, PDB nominal Jepang sekitar US$4,19 triliun, urutan keempat dari 188 negara dan wilayah. Lihat peringkat berdasarkan lima indikator.</p>
+          <div class="screen"><img src="../assets/atlas/id/gdp.webp" alt="Jepang di peringkat keempat untuk PDB nominal tahun 2024" width="780" height="1387" loading="lazy"></div>
+        </article>
+        <article>
+          <div class="folio" aria-hidden="true"><span>04</span><svg><use href="#balance"/></svg></div>
+          <h3>Bandingkan negara</h3>
+          <p>Pada 2024, jumlah penduduk Argentina sekitar 2,3 kali jumlah penduduk Cile. Pilih dua negara untuk membandingkan populasi dan PDB dalam grafik.</p>
+          <div class="screen"><img src="../assets/atlas/id/compare.webp" alt="Perbandingan populasi dan PDB Cile dengan Argentina" width="780" height="1387" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+    <section class="sources" id="sources" aria-labelledby="sourceTitle">
+      <div class="wrap split">
+        <div><h2 id="sourceTitle">Sumber data</h2><p>Setiap statistik mencantumkan tahun acuan. Peringkat dan perbandingan di halaman ini dihitung dari data populasi dan PDB nominal tahun 2024 milik Bank Dunia.</p></div>
+        <dl>
+          <div><dt>Populasi, PDB, dan kepadatan penduduk</dt><dd><a href="https://datatopics.worldbank.org/world-development-indicators/">World Development Indicators, Bank Dunia</a></dd></div>
+          <div><dt>Luas wilayah</dt><dd><a href="https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2024/table03.pdf">Buku Tahunan Demografi PBB, Tabel 3 (PDF)</a></dd></div>
+          <div><dt>Pertanian, mineral, dan perdagangan</dt><dd><a href="https://www.fao.org/faostat/en/#data/QCL">FAOSTAT</a> <a href="https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information">USGS</a> <a href="https://wits.worldbank.org/">WITS</a></dd></div>
+          <div><dt>Relief permukaan bumi</dt><dd><a href="https://www.naturalearthdata.com/">Natural Earth</a></dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="wrap split faq" id="faq" aria-labelledby="faqTitle">
+      <div><h2 id="faqTitle">Pertanyaan umum</h2><p>Cara menggunakan aplikasi, data yang tersedia, dan biaya.</p></div>
+      <div>
+              <details>
                 <summary>Apa itu Atlas Dunia?</summary>
-                <p>Atlas Dunia adalah atlas geografi untuk Android yang menampilkan 199 negara dan wilayah di globe 3D. Anda bisa melihat bendera, ibu kota, budaya, industri, populasi, dan PDB dalam satu aplikasi.</p>
+                <p>Atlas Dunia adalah aplikasi geografi untuk Android. Putar globe 3D untuk menjelajahi 199 negara dan wilayah, membaca profil, melihat lima jenis peringkat dunia, dan membandingkan dua negara.</p>
               </details>
               <details>
-                <summary>Peringkat dunia apa saja yang tersedia?</summary>
-                <p>Lima peringkat mencakup populasi, PDB (produk domestik bruto), PDB per kapita, luas wilayah, dan kepadatan penduduk. Anda juga bisa membandingkan indikator yang sama untuk dua wilayah.</p>
+                <summary>Bagaimana jika saya tidak tahu letak suatu negara?</summary>
+                <p>Masukkan nama negara atau ibu kotanya di kolom pencarian di atas globe. Misalnya, cari “Santiago de Chile” untuk menemukan Cile dan membuka profilnya.</p>
               </details>
               <details>
-                <summary>Apakah bisa digunakan tanpa internet?</summary>
-                <p>Bisa. Globe, profil negara, dan peringkat dunia sudah tersedia di dalam aplikasi. Koneksi internet dibutuhkan untuk membuka halaman sumber eksternal.</p>
+                <summary>Apakah aplikasi ini bisa digunakan secara offline?</summary>
+                <p>Bisa. Globe, profil negara, peringkat, dan perbandingan tersedia secara offline. Koneksi internet dibutuhkan untuk membuka situs sumber data dan memuat iklan.</p>
               </details>
               <details>
-                <summary>Apakah aplikasinya gratis?</summary>
-                <p>Aplikasi ini gratis diunduh dari Google Play dan mungkin menampilkan iklan.</p>
+                <summary>Bagaimana peringkat dunia dihitung?</summary>
+                <p>Pilih populasi, PDB nominal, PDB per kapita, luas wilayah, atau kepadatan penduduk. Data tahun yang sama diurutkan dari nilai tertinggi. Negara dan wilayah tanpa data yang sebanding tidak dihitung, sehingga jumlahnya dapat berbeda untuk setiap indikator.</p>
               </details>
-            </div>
-          </section>
-        </div>
+              <details>
+                <summary>Apakah Atlas Dunia gratis?</summary>
+                <p>Ya, Anda bisa mengunduhnya secara gratis di Google Play. Aplikasi ini menampilkan iklan. Tidak perlu mendaftar dan tidak ada pembelian dalam aplikasi.</p>
+              </details>
+              <details>
+                <summary>Bahasa apa saja yang tersedia?</summary>
+                <p>Di pengaturan, Anda bisa memilih bahasa Indonesia, Jepang, Inggris, Mandarin dengan aksara sederhana atau tradisional, Hindi, Portugis (Brasil), dan Korea.</p>
+              </details>
       </div>
-      <section class="closing" aria-labelledby="closing-title">
-        <div class="closing-map" aria-hidden="true"><i></i><i></i></div>
-        <div class="container closing-inner">
-          <img src="../assets/icon.png" alt="" width="78" height="78" loading="lazy" decoding="async">
-          <h2 id="closing-title">Mulai dari negara yang ingin Anda kenal.</h2>
-          <a class="store-link store-link-fill" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=id">
-            <span class="play-symbol" aria-hidden="true"></span><span>Dapatkan di Google Play</span>
-          </a>
-        </div>
-      </section>
-    </main>
-  </div>
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a href="https://hinomaru-labs.com/en/" lang="en">Hinomaru Labs</a>
-      <a href="https://hinomaru-labs.com/privacy.html" hreflang="en">Kebijakan privasi</a>
-    </div>
+    </section>
+    <aside aria-label="Unduh aplikasi">
+      <div class="wrap">
+        <a href="#top" class="brand"><img alt="" src="../assets/icon.png" width="86" height="86">Atlas Dunia</a>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=id" aria-label="Buka Atlas Dunia di Google Play"><img src="../assets/atlas/id/google-play.png" alt="Buka Atlas Dunia di Google Play" width="180" height="53"></a>
+      </div>
+    </aside>
+  </main>
+  <footer class="wrap">
+    <a href="https://hinomaru-labs.com/en/" lang="en">Hinomaru Labs</a>
+    <a href="https://hinomaru-labs.com/support.html">Hubungi kami</a>
+    <a href="https://hinomaru-labs.com/privacy.html">Kebijakan privasi</a>
+    <a href="../assets/atlas/id/credits.txt">Kredit</a>
+    <small>© Hinomaru Labs</small>
   </footer>
+  <dialog aria-label="Atlas Dunia — Demo aplikasi">
+    <button type="button" aria-label="Tutup video" autofocus>×</button>
+    <video preload="none" playsinline controls muted aria-label="Video demo 24 detik dengan teks tanpa suara. Putar globe, jelajahi industri di Cile, dan lihat peringkat dunia."></video>
+  </dialog>
 </body>
 </html>

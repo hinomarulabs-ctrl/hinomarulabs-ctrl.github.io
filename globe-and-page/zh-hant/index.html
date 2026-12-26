@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>旋轉世界圖鑑｜3D地球儀、各國人口與GDP全球排名</title>
-  <meta name="description" content="用3D地球儀探索199個國家與地區，查詢國旗、首都和主要產業，查看人口、GDP、面積等全球排名，也能離線比較兩地資料。">
-  <meta name="theme-color" content="#071c33">
+  <meta name="description" content="旋轉世界圖鑑是免費的Android世界地圖應用程式。轉動3D地球儀探索199個國家與地區，查看國旗、首都與主要產業，離線查詢人口和GDP排名、比較兩國資料。">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1">
+  <meta name="theme-color" content="#052f45">
   <link rel="canonical" href="https://hinomaru-labs.com/globe-and-page/zh-hant/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/globe-and-page/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/globe-and-page/en/">
@@ -17,9 +18,11 @@
   <link rel="alternate" hreflang="ko" href="https://hinomaru-labs.com/globe-and-page/ko/">
   <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/globe-and-page/en/">
   <link rel="icon" type="image/png" href="../assets/icon.png">
-  <link rel="preload" href="../assets/zh-hant/atlas-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../style.css">
-  <script src="../language-menu.js" defer></script>
+  <link rel="preload" href="../assets/atlas/zh-hant/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/atlas/atlas.css">
+  <noscript><style>.movieTools,.menuButton,.sceneControls{display:none}</style></noscript>
+  <script defer src="../language-menu.js"></script>
+  <script defer src="../assets/atlas/atlas.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:locale:alternate" content="ja_JP">
@@ -29,62 +32,168 @@
   <meta property="og:locale:alternate" content="hi_IN">
   <meta property="og:locale:alternate" content="pt_BR">
   <meta property="og:locale:alternate" content="ko_KR">
-  <meta property="og:site_name" content="旋轉世界圖鑑">
-  <meta property="og:title" content="旋轉世界圖鑑｜用3D地球儀探索199個國家與地區">
-  <meta property="og:description" content="用3D地球儀探索199個國家與地區，查詢國旗、首都和主要產業，查看人口、GDP、面積等全球排名，也能離線比較兩地資料。">
+  <meta property="og:site_name" content="Hinomaru Labs">
   <meta property="og:url" content="https://hinomaru-labs.com/globe-and-page/zh-hant/">
-  <meta property="og:image" content="https://hinomaru-labs.com/globe-and-page/assets/zh-hant/share.jpg">
+  <meta property="og:title" content="旋轉世界圖鑑 — 轉動地球儀，翻開世界圖鑑。">
+  <meta property="og:description" content="旋轉世界圖鑑是免費的Android世界地圖應用程式。轉動3D地球儀探索199個國家與地區，查看國旗、首都與主要產業，離線查詢人口和GDP排名、比較兩國資料。">
+  <meta property="og:image" content="https://hinomaru-labs.com/globe-and-page/assets/atlas/zh-hant/share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="藍色3D地球儀與旋轉世界圖鑑簡介">
+  <meta property="og:image:alt" content="普卡基湖畔，兩張旅行照片之間的手機顯示旋轉世界圖鑑的3D地球儀。">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="旋轉世界圖鑑 — 轉動地球儀，翻開世界圖鑑。">
+  <meta name="twitter:description" content="旋轉世界圖鑑是免費的Android世界地圖應用程式。轉動3D地球儀探索199個國家與地區，查看國旗、首都與主要產業，離線查詢人口和GDP排名、比較兩國資料。">
+  <meta name="twitter:image" content="https://hinomaru-labs.com/globe-and-page/assets/atlas/zh-hant/share.jpg">
+  <meta name="twitter:image:alt" content="普卡基湖畔，兩張旅行照片之間的手機顯示旋轉世界圖鑑的3D地球儀。">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "MobileApplication",
-    "@id": "https://hinomaru-labs.com/globe-and-page/#app",
-    "name": "旋轉世界圖鑑 - 3D地球儀",
-    "alternateName": "Globe & Page",
-    "url": "https://hinomaru-labs.com/globe-and-page/zh-hant/",
-    "description": "用3D地球儀探索199個國家與地區，查詢國旗、首都和主要產業，查看人口、GDP、面積等全球排名，也能離線比較兩地資料。",
-    "applicationCategory": "ReferenceApplication",
-    "operatingSystem": "Android",
-    "inLanguage": "zh-Hant",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Hinomaru Labs",
-      "url": "https://hinomaru-labs.com/"
-    },
-    "image": "https://hinomaru-labs.com/globe-and-page/assets/icon.png",
-    "installUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=zh-TW",
-    "offers": {
-      "@type": "Offer",
-      "price": 0,
-      "priceCurrency": "TWD",
-      "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=zh-TW"
-    }
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://hinomaru-labs.com/globe-and-page/zh-hant/#page",
+        "url": "https://hinomaru-labs.com/globe-and-page/zh-hant/",
+        "name": "旋轉世界圖鑑｜3D地球儀、各國人口與GDP全球排名",
+        "inLanguage": "zh-Hant",
+        "mainEntity": {
+          "@id": "https://hinomaru-labs.com/globe-and-page/zh-hant/#app"
+        },
+        "hasPart": {
+          "@id": "https://hinomaru-labs.com/globe-and-page/zh-hant/#faq"
+        }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://hinomaru-labs.com/globe-and-page/zh-hant/#app",
+        "name": "旋轉世界圖鑑 - 3D地球儀",
+        "alternateName": "Globe & Page",
+        "url": "https://hinomaru-labs.com/globe-and-page/zh-hant/",
+        "description": "旋轉世界圖鑑是免費的Android世界地圖應用程式。轉動3D地球儀探索199個國家與地區，查看國旗、首都與主要產業，離線查詢人口和GDP排名、比較兩國資料。",
+        "applicationCategory": "ReferenceApplication",
+        "operatingSystem": "Android",
+        "inLanguage": [
+          "ja",
+          "en",
+          "zh-Hans",
+          "zh-Hant",
+          "id",
+          "hi",
+          "pt-BR",
+          "ko"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Hinomaru Labs",
+          "url": "https://hinomaru-labs.com/"
+        },
+        "image": "https://hinomaru-labs.com/globe-and-page/assets/icon.png",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=zh-TW",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "TWD",
+          "url": "https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&hl=zh-TW"
+        },
+        "isAccessibleForFree": true,
+        "screenshot": [
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/zh-hant/home.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/zh-hant/overview.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/zh-hant/related.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/zh-hant/gdp.webp",
+          "https://hinomaru-labs.com/globe-and-page/assets/atlas/zh-hant/compare.webp"
+        ],
+        "featureList": [
+          "看照片，認識一個國家",
+          "從產業找國家",
+          "查詢世界排名",
+          "比較兩個國家"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://hinomaru-labs.com/globe-and-page/zh-hant/#faq",
+        "inLanguage": "zh-Hant",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "旋轉世界圖鑑是什麼？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "這是一款Android地理應用程式。透過3D地球儀探索199個國家與地區，閱讀國家概況、查詢5種世界排名，也能比較兩國的資料。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "不知道國家在哪裡也能搜尋嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以。在地球儀上方輸入國名或首都名稱。例如，搜尋「聖地亞哥」就能找到智利，查看位置與相關資訊。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "可以離線使用嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "地球儀、國家概況、世界排名和兩國比較都能離線使用。開啟外部資料來源或載入廣告時需要網路連線。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "世界排名如何計算？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可依人口、名目GDP、人均GDP、面積或人口密度查詢。各項指標都按同一年的數值由高至低排列。缺少可比較資料的國家與地區不列入排名，所以每項指標涵蓋的數量可能不同。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "使用需要付費嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可從Google Play免費下載。應用程式內含廣告，不需要註冊，也沒有應用程式內購買項目。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "支援哪些語言？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可在設定中切換繁體中文、簡體中文、日文、英文、印尼文、印地文、葡萄牙文（巴西）及韓文，共8種語言。"
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
 <body id="top">
-  <a class="skip" href="#main">跳至主要內容</a>
-  <div class="opening">
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="#top">
-          <img src="../assets/icon.png" alt="" width="42" height="42">
-          <span>旋轉世界圖鑑</span>
-        </a>
-        <div class="header-tools">
-          <nav aria-label="頁面導覽">
-            <a href="#features">功能</a>
-            <a href="#sources">資料來源</a>
-            <a href="#faq">常見問題</a>
-          </nav>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="earth" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2.8 8.5h18.4M2.8 15.5h18.4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="photo" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><circle cx="8" cy="8.5" r="1.7"/><path d="m2 18 6-5 4 3 5-6 5 5"/></symbol>
+    <symbol id="industry" viewBox="0 0 24 24"><path d="M2 21V10l6 3V9l6 3V8l4 2 .5-7h3l.5 18zM6 17h1m4 0h1m4 0h1"/></symbol>
+    <symbol id="trophy" viewBox="0 0 24 24"><path d="M6 3h12v4c0 5-3 8-6 8s-6-3-6-8V3ZM6 5H2q0 7 6 7m10-7h4q0 7-6 7m-4 3v5m-5 1h10"/></symbol>
+    <symbol id="balance" viewBox="0 0 24 24"><path d="M12 2v19m-5 0h10M3 6h18M5 6l-4 9a5 5 0 0 0 8 0zM19 6l-4 9a5 5 0 0 0 8 0zM1 15h8m6 0h8"/></symbol>
+  </svg>
+  <a class="skip" href="#features">跳至主要內容</a>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro">
+      <div class="scenes" aria-hidden="true">
+        <img src="../assets/atlas/pukaki.webp" srcset="../assets/atlas/pukaki-s.webp 950w, ../assets/atlas/pukaki.webp 1672w" sizes="(max-width:700px) 155vh,100vw" alt="" fetchpriority="high" class="current" data-country="紐西蘭" data-place="普卡基湖">
+        <img data-src="../assets/atlas/miscanti.webp" alt="" data-country="智利" data-place="米斯坎蒂湖">
+        <img data-src="../assets/atlas/manarola.webp" alt="" data-country="義大利" data-place="馬納羅拉">
+      </div>
+      <header>
+        <a href="#top" class="brand"><img src="../assets/icon.png" width="50" height="50" alt="">旋轉世界圖鑑</a>
+        <nav aria-label="頁面導覽">
+          <button class="menuButton" type="button" aria-label="選單" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+          <div id="navLinks"><a href="#features">功能</a><a href="#sources">資料來源</a><a href="#faq">常見問題</a></div>
           <details class="language-menu">
-            <summary><span class="sr-only">頁面語言 </span><span>繁體</span></summary>
-            <ul aria-label="頁面語言">
-            <li><a href=".././" hreflang="ja" lang="ja">日本語</a></li>
+            <summary aria-label="頁面語言 繁體中文"><svg aria-hidden="true"><use href="#earth"/></svg><span>繁體中文</span></summary>
+            <ul>
+            <li><a href="../" hreflang="ja" lang="ja">日本語</a></li>
             <li><a href="../en/" hreflang="en" lang="en">English</a></li>
             <li><a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
             <li><a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a></li>
@@ -94,124 +203,131 @@
             <li><a href="../ko/" hreflang="ko" lang="ko">한국어</a></li>
             </ul>
           </details>
+        </nav>
+      </header>
+      <div class="cover">
+        <div class="copy">
+          <h1 id="intro"><span class="sr">旋轉世界圖鑑 </span>轉動地球儀，<br>翻開世界圖鑑。</h1>
+          <p>用3D地球儀探索199個國家與地區。<br>從照片與數據認識當地生活和產業。</p>
+          <div class="actions">
+            <a class="badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=zh-TW" aria-label="在 Google Play 開啟旋轉世界圖鑑"><img src="../assets/atlas/zh-hant/google-play.svg" width="180" height="53" alt="在 Google Play 開啟旋轉世界圖鑑"></a>
+          </div>
         </div>
-        <a class="store-link store-link-outline" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=zh-TW" aria-label="在 Google Play 開啟旋轉世界圖鑑">
-          <span class="play-symbol" aria-hidden="true"></span><span>Google Play</span>
-        </a>
+        <div class="showcase">
+          <div class="postcards" aria-hidden="true">
+            <div class="print chile"><img src="../assets/atlas/miscanti-print.webp" alt=""><span lang="es">Chile</span></div>
+            <div class="print italy"><img src="../assets/atlas/manarola-print.webp" alt=""><span lang="it">Italia</span></div>
+            <svg class="route" viewBox="0 0 200 95">
+              <path d="M2 91C46 53 93 60 106 35C115 15 87 12 88 30S124 52 162 19" stroke-dasharray="3 4" stroke-width="1.45"/>
+              <path fill="white" stroke="none" d="m155 10 40-8-25 26-4-11 20-11-22 9z"/>
+            </svg>
+          </div>
+          <div class="device">
+            <video id="preview" width="610" height="1322" poster="../assets/atlas/zh-hant/film-cover.webp" src="../assets/atlas/zh-hant/tour.mp4" playsinline muted loop preload="none"
+              aria-label="24秒無聲示範影片，附繁體中文字幕。轉動地球儀，查看智利的主要產業和世界排名。"></video>
+          </div>
+        </div>
       </div>
-    </header>
-    <main id="main">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="container hero-inner">
-          <div class="hero-copy">
-            <h1 id="hero-title"><span>轉動地球儀，</span><span>探索全世界。</span></h1>
-            <p class="hero-description">轉動3D地球儀，探索199個國家與地區。<br>查詢國旗、首都、產業、人口與GDP。</p>
-            <a class="store-link store-link-fill" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=zh-TW">
-              <span class="play-symbol" aria-hidden="true"></span><span>在 Google Play 下載</span>
-            </a>
-          </div>
-          <div class="hero-art">
-            <div class="orbits" aria-hidden="true"><i></i><i></i><i></i></div>
-            <img class="hero-globe" src="../assets/globe.webp" alt="以大西洋為中心的3D地球儀，可看見美洲、歐洲與非洲" width="960" height="960" fetchpriority="high">
-          </div>
-        </div>
-      </section>
-      <div class="paper">
-        <div class="container">
-          <section id="features" class="feature-section" aria-labelledby="features-title">
-            <div class="section-title">
-              <h2 id="features-title">認識世界的三種方式</h2>
-            </div>
-            <div class="features">
-              <article class="feature">
-                <div class="device-stage">
-                  <img src="../assets/zh-hant/explore.webp" alt="Android地球儀畫面，顯示搜尋欄和各國位置標記" width="540" height="960" loading="lazy" decoding="async">
-                </div>
-                <h3>從地球儀上找國家</h3>
-                <p>用手指轉動3D地球儀，點一下感興趣的國家即可開啟介紹，也能搜尋國家或地區的名稱。</p>
-              </article>
-              <article class="feature">
-                <div class="device-stage">
-                  <img src="../assets/zh-hant/country.webp" alt="智利資料頁顯示銅礦業等主要產業，以及人口與GDP" width="540" height="960" loading="lazy" decoding="async">
-                </div>
-                <h3>認識當地生活與產業</h3>
-                <p>查看國旗、首都、語言和貨幣。以智利的銅礦業為例，看看電線用的銅在哪裡開採，又如何透過貿易流通。</p>
-              </article>
-              <article class="feature">
-                <div class="device-stage">
-                  <img src="../assets/zh-hant/rankings.webp" alt="GDP全球排名畫面，可切換到人口、人均GDP、面積或人口密度" width="540" height="960" loading="lazy" decoding="async">
-                </div>
-                <h3>用全球排名比較各國</h3>
-                <p>查看人口、GDP、人均GDP、面積和人口密度的排名。選擇智利和阿根廷等任意兩地，即可並排比較數據。</p>
-              </article>
-            </div>
-          </section>
-          <section id="sources" class="data-section" aria-labelledby="sources-title">
-            <div class="data-intro">
-              <h2 id="sources-title">如何閱讀資料與來源</h2>
-              <p>各國與地區可查到的統計年份不盡相同。全球排名採用相同的基準年，每項指標皆納入當年有資料的國家與地區。每筆數值旁都標示年份、單位與來源。</p>
-            </div>
-            <dl class="data-list">
-              <div>
-                <dt>地圖與地形</dt>
-                <dd><a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-cross-blend-hypso/" lang="en">Natural Earth</a></dd>
-              </div>
-              <div>
-                <dt>人口與經濟</dt>
-                <dd><a href="https://datatopics.worldbank.org/world-development-indicators/" lang="en">World Development Indicators</a></dd>
-              </div>
-              <div>
-                <dt>產業資料</dt>
-                <dd><a href="https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information" lang="en">USGS</a>、<a href="https://www.fao.org/faostat/en/#data/QCL" lang="en">FAOSTAT</a>、<a href="https://wits.worldbank.org/" lang="en">World Bank WITS</a> 等</dd>
-              </div>
-              <div>
-                <dt>缺漏資料</dt>
-                <dd>沒有可用資料時，App 會顯示「無資料」。</dd>
-              </div>
-            </dl>
-          </section>
-          <section id="faq" class="faq-section" aria-labelledby="faq-title">
-            <div class="faq-heading">
-              <h2 id="faq-title">常見問題</h2>
-            </div>
-            <div class="faq-list">
-              <details open>
-                <summary>旋轉世界圖鑑是什麼 App？</summary>
-                <p>這是一款 Android 地理圖鑑，可在3D地球儀上探索199個國家與地區，查看國旗、首都、文化、產業、人口和GDP等資訊。</p>
+      <div class="sceneControls" role="group" aria-label="世界風景">
+        <button type="button" aria-label="上一處風景"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button type="button" aria-label="下一處風景"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <span aria-live="polite"><b>01 / 03</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C8 16 4 13 4 9a8 8 0 1 1 16 0c0 4-4 7-8 13Z"/><circle cx="12" cy="9" r="2.6"/></svg><span><span class="country">紐西蘭</span><span class="place">普卡基湖</span></span></span>
+      </div>
+      <div class="movieTools" role="group" aria-label="操作示範">
+        <button type="button" aria-controls="preview" aria-label="播放影片" class="toggleVideo" data-play="播放影片" data-pause="暫停影片">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pauseMark" d="M8 5v14m8-14v14" stroke-width="3"/><path class="playMark" d="M6 4v16l13-8Z" fill="currentColor"/></svg>
+        </button>
+        <button class="expandVideo" type="button" aria-haspopup="dialog" aria-label="放大影片">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+        </button>
+      </div>
+    </section>
+    <section class="features wrap" id="features" aria-labelledby="featureTitle">
+      <h2 id="featureTitle">從一個國家出發，<wbr>認識世界。</h2>
+      <div class="tour">
+        <article>
+          <div class="folio" aria-hidden="true"><span>01</span><svg><use href="#photo"/></svg></div>
+          <h3>看照片，認識一個國家</h3>
+          <p>智利北部有阿塔卡馬沙漠，南部則有冰河。輕點地球儀上的國家，欣賞當地風景，查看國旗、首都、語言和貨幣。</p>
+          <div class="screen"><img src="../assets/atlas/zh-hant/overview.webp" alt="智利概況，顯示阿塔卡馬沙漠與首都聖地亞哥的資訊" width="780" height="1387" loading="lazy"></div>
+        </article>
+        <article>
+          <div class="folio" aria-hidden="true"><span>02</span><svg><use href="#industry"/></svg></div>
+          <h3>從產業找國家</h3>
+          <p>電線裡的銅從哪裡來？從智利的銅礦開採業出發，在地球儀上找到秘魯、蒙古等同樣開採銅礦的國家。</p>
+          <div class="screen"><img src="../assets/atlas/zh-hant/related.webp" alt="在地球儀和清單上查看開採銅礦的國家" width="780" height="1387" loading="lazy"></div>
+        </article>
+        <article>
+          <div class="folio" aria-hidden="true"><span>03</span><svg><use href="#trophy"/></svg></div>
+          <h3>查詢世界排名</h3>
+          <p>2024年日本的名目GDP約為4.19兆美元，在188個國家與地區中排名第四。還能切換人口、面積等5項指標，看看排名有什麼變化。</p>
+          <div class="screen"><img src="../assets/atlas/zh-hant/gdp.webp" alt="2024年名目GDP排名，日本位居第四" width="780" height="1387" loading="lazy"></div>
+        </article>
+        <article>
+          <div class="folio" aria-hidden="true"><span>04</span><svg><use href="#balance"/></svg></div>
+          <h3>比較兩個國家</h3>
+          <p>2024年阿根廷的人口約為智利的2.3倍。選擇兩個國家，透過並排圖表比較人口與經濟規模。</p>
+          <div class="screen"><img src="../assets/atlas/zh-hant/compare.webp" alt="智利和阿根廷的人口與GDP比較" width="780" height="1387" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+    <section class="sources" id="sources" aria-labelledby="sourceTitle">
+      <div class="wrap split">
+        <div><h2 id="sourceTitle">資料來源</h2><p>每項統計都會標示資料年份。本頁的排名與比例依世界銀行公布的2024年人口及名目GDP資料計算。</p></div>
+        <dl>
+          <div><dt>人口、GDP與人口密度</dt><dd><a href="https://datatopics.worldbank.org/world-development-indicators/">世界銀行《世界發展指標》</a></dd></div>
+          <div><dt>國家與地區面積</dt><dd><a href="https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2024/table03.pdf">聯合國《人口統計年鑑》表3（PDF）</a></dd></div>
+          <div><dt>農產品、礦產與貿易</dt><dd><a href="https://www.fao.org/faostat/en/#data/QCL">FAOSTAT</a> <a href="https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information">USGS</a> <a href="https://wits.worldbank.org/">WITS</a></dd></div>
+          <div><dt>地球儀地形</dt><dd><a href="https://www.naturalearthdata.com/">Natural Earth</a></dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="wrap split faq" id="faq" aria-labelledby="faqTitle">
+      <div><h2 id="faqTitle">常見問題</h2><p>了解使用方式、收錄資料與費用。</p></div>
+      <div>
+              <details>
+                <summary>旋轉世界圖鑑是什麼？</summary>
+                <p>這是一款Android地理應用程式。透過3D地球儀探索199個國家與地區，閱讀國家概況、查詢5種世界排名，也能比較兩國的資料。</p>
               </details>
               <details>
-                <summary>可以查看哪些全球排名？</summary>
-                <p>可查看人口、GDP（國內生產毛額）、人均GDP、面積和人口密度共五種排名。也能選擇兩地，比較相同的指標。</p>
+                <summary>不知道國家在哪裡也能搜尋嗎？</summary>
+                <p>可以。在地球儀上方輸入國名或首都名稱。例如，搜尋「聖地亞哥」就能找到智利，查看位置與相關資訊。</p>
               </details>
               <details>
                 <summary>可以離線使用嗎？</summary>
-                <p>可以。地球儀、國家與地區資料及全球排名已內建於 App。開啟外部來源網頁時需要連線。</p>
+                <p>地球儀、國家概況、世界排名和兩國比較都能離線使用。開啟外部資料來源或載入廣告時需要網路連線。</p>
               </details>
               <details>
-                <summary>這款 App 免費嗎？</summary>
-                <p>可在 Google Play 免費下載，使用時可能顯示廣告。</p>
+                <summary>世界排名如何計算？</summary>
+                <p>可依人口、名目GDP、人均GDP、面積或人口密度查詢。各項指標都按同一年的數值由高至低排列。缺少可比較資料的國家與地區不列入排名，所以每項指標涵蓋的數量可能不同。</p>
               </details>
-            </div>
-          </section>
-        </div>
+              <details>
+                <summary>使用需要付費嗎？</summary>
+                <p>可從Google Play免費下載。應用程式內含廣告，不需要註冊，也沒有應用程式內購買項目。</p>
+              </details>
+              <details>
+                <summary>支援哪些語言？</summary>
+                <p>可在設定中切換繁體中文、簡體中文、日文、英文、印尼文、印地文、葡萄牙文（巴西）及韓文，共8種語言。</p>
+              </details>
       </div>
-      <section class="closing" aria-labelledby="closing-title">
-        <div class="closing-map" aria-hidden="true"><i></i><i></i></div>
-        <div class="container closing-inner">
-          <img src="../assets/icon.png" alt="" width="78" height="78" loading="lazy" decoding="async">
-          <h2 id="closing-title">從你有興趣的國家開始探索。</h2>
-          <a class="store-link store-link-fill" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=zh-TW">
-            <span class="play-symbol" aria-hidden="true"></span><span>在 Google Play 下載</span>
-          </a>
-        </div>
-      </section>
-    </main>
-  </div>
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a href="https://hinomaru-labs.com/en/" lang="en">Hinomaru Labs</a>
-      <a href="https://hinomaru-labs.com/privacy.html" hreflang="en">隱私權政策</a>
-    </div>
+    </section>
+    <aside aria-label="下載應用程式">
+      <div class="wrap">
+        <a href="#top" class="brand"><img alt="" src="../assets/icon.png" width="86" height="86">旋轉世界圖鑑</a>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.world_atlas&amp;hl=zh-TW" aria-label="在 Google Play 開啟旋轉世界圖鑑"><img src="../assets/atlas/zh-hant/google-play.svg" alt="在 Google Play 開啟旋轉世界圖鑑" width="180" height="53"></a>
+      </div>
+    </aside>
+  </main>
+  <footer class="wrap">
+    <a href="https://hinomaru-labs.com/en/" lang="en">Hinomaru Labs</a>
+    <a href="https://hinomaru-labs.com/support.html">聯絡我們</a>
+    <a href="https://hinomaru-labs.com/privacy.html">隱私權政策</a>
+    <a href="../assets/atlas/zh-hant/credits.txt">素材來源</a>
+    <small>© Hinomaru Labs</small>
   </footer>
+  <dialog aria-label="旋轉世界圖鑑 — 操作示範">
+    <button type="button" aria-label="關閉影片" autofocus>×</button>
+    <video preload="none" playsinline controls muted aria-label="24秒無聲示範影片，附繁體中文字幕。轉動地球儀，查看智利的主要產業和世界排名。"></video>
+  </dialog>
 </body>
 </html>
