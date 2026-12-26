@@ -1,20 +1,12 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PELSTPYCRK"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-PELSTPYCRK');
-  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trader Timer｜ローソク足確定を音声で知らせるトレード用タイマーアプリ</title>
-  <meta name="description" content="Trader Timerは株・FX・CFD・仮想通貨トレーダー向けの無料タイマーアプリです。1分足・3分足・5分足・15分足・30分足・1時間足など複数時間足のローソク足確定を音声通知・アラートで知らせ、チャート分析に集中できます。">
-  <meta name="theme-color" content="#111315">
-  <meta name="robots" content="index,follow">
+  <title>ローソク足タイマー Trader Timer｜株・FXの足確定を音声で通知</title>
+  <meta name="description" content="Trader Timerは株・FXのデイトレ向け無料タイマーアプリ。1分足・5分足・15分足の確定までの残り時間を同時に表示し、音声でカウントダウンします。iPhone・iPad・Android対応。">
+  <meta name="theme-color" content="#00100d">
+  <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://hinomaru-labs.com/trader-timer/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/trader-timer/">
   <link rel="alternate" hreflang="en" href="https://hinomaru-labs.com/trader-timer/en/">
@@ -29,259 +21,304 @@
   <link rel="icon" href="favicon-16x16.png" type="image/png" sizes="16x16">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preload" as="image" href="images/hero-device.webp" type="image/webp">
-  <link rel="preload" as="image" href="images/trader-timer-app-icon.webp" type="image/webp">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="preload" as="image" href="images/ja/chart.webp">
+  <link rel="stylesheet" href="css/clock-1017.css">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
   <meta property="og:site_name" content="Trader Timer">
-  <meta property="og:title" content="Trader Timer｜ローソク足確定を音声通知">
-  <meta property="og:description" content="株・FX・CFD・仮想通貨のローソク足確定を音声通知。1分足から1時間足まで複数タイマーで管理し、チャート分析に集中できます。">
+  <meta property="og:title" content="ローソク足タイマー Trader Timer｜株・FXの足確定を音声で通知">
+  <meta property="og:description" content="Trader Timerは株・FXのデイトレ向け無料タイマーアプリ。1分足・5分足・15分足の確定までの残り時間を同時に表示し、音声でカウントダウンします。iPhone・iPad・Android対応。">
   <meta property="og:url" content="https://hinomaru-labs.com/trader-timer/">
-  <meta property="og:image" content="https://hinomaru-labs.com/trader-timer/images/x-card/ja.jpg">
+  <meta property="og:image" content="https://hinomaru-labs.com/trader-timer/images/x-card/ja-1017.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Trader Timer。1分・5分・15分足のタイマーと、ローソク足確定の音声通知。">
+  <meta property="og:image:alt" content="Trader Timerのコックピットで1分足・5分足・15分足の残り時間と確定時刻を表示">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Trader Timer｜ローソク足確定を音声通知">
-  <meta name="twitter:description" content="株・FX・CFD・仮想通貨のローソク足確定を音声通知。複数時間足を管理し、チャート分析に集中できます。">
-  <meta name="twitter:image" content="https://hinomaru-labs.com/trader-timer/images/x-card/ja.jpg">
-  <meta name="twitter:image:alt" content="Trader Timer。1分・5分・15分足のタイマーと、ローソク足確定の音声通知。">
+  <meta name="twitter:title" content="ローソク足タイマー Trader Timer｜株・FXの足確定を音声で通知">
+  <meta name="twitter:description" content="Trader Timerは株・FXのデイトレ向け無料タイマーアプリ。1分足・5分足・15分足の確定までの残り時間を同時に表示し、音声でカウントダウンします。iPhone・iPad・Android対応。">
+  <meta name="twitter:image" content="https://hinomaru-labs.com/trader-timer/images/x-card/ja-1017.jpg">
+  <meta name="twitter:image:alt" content="Trader Timerのコックピットで1分足・5分足・15分足の残り時間と確定時刻を表示">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Trader Timer",
-      "applicationCategory": "FinanceApplication",
-      "operatingSystem": "iOS, Android",
-      "url": "https://hinomaru-labs.com/trader-timer/",
-      "description": "Trader Timerは株・FX・CFD・仮想通貨のローソク足確定を音声通知・アラートで知らせる無料のトレード用タイマーアプリです。1分足・3分足・5分足・15分足・30分足・1時間足など複数時間足に対応しています。",
-      "image": "https://hinomaru-labs.com/trader-timer/images/x-card/ja.jpg",
-      "screenshot": [
-        "https://hinomaru-labs.com/trader-timer/images/trader-timer-home.webp",
-        "https://hinomaru-labs.com/trader-timer/images/trader-timer-timer-settings.webp",
-        "https://hinomaru-labs.com/trader-timer/images/trader-timer-profile.webp",
-        "https://hinomaru-labs.com/trader-timer/images/trader-timer-notification-settings.webp"
-      ],
-      "featureList": [
-        "ローソク足確定の音声通知",
-        "1分足・3分足・5分足・15分足・30分足・1時間足など複数時間足の管理",
-        "複数タイマーとカスタムタイマー",
-        "株・FX・CFD・仮想通貨向けプロファイル切り替え"
-      ],
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "JPY"
-      },
-      "downloadUrl": [
-        "https://apps.apple.com/jp/app/trader-timer/id6782052104",
-        "https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer"
-      ],
-      "publisher": {
-        "@type": "Organization",
-        "name": "Hinomaru Labs"
-      }
-    }
-  </script>
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "ローソク足確定を音で知らせるアプリはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "Trader Timerはローソク足確定や経過時間を音声通知・アラートで知らせるトレード用タイマーアプリです。時計画面で、確定のタイミングを耳で把握できます。"}},
-        {"@type": "Question", "name": "株のデイトレードでも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "利用できます。株のデイトレードで、1分足・3分足・5分足・15分足など複数時間足の確認を補助します。"}},
-        {"@type": "Question", "name": "FXでも利用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "利用できます。FXのスキャルピングやデイトレードで、短い時間足のローソク足確定を音で確認したい場面に向いています。"}},
-        {"@type": "Question", "name": "CFDでも利用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "利用できます。CFD向けのプロファイルを作成し、指数や商品など見る市場に合わせてタイマーを切り替えられます。"}},
-        {"@type": "Question", "name": "仮想通貨でも利用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "利用できます。24時間動く仮想通貨でも、1分足・5分足・15分足・1時間足などの節目を把握しやすくなります。"}},
-        {"@type": "Question", "name": "1分足以外も設定できますか？", "acceptedAnswer": {"@type": "Answer", "text": "設定できます。1分足・3分足・5分足・15分足・30分足・1時間足のほか、トレードスタイルに合わせたカスタムタイマーも作成できます。"}},
-        {"@type": "Question", "name": "音声通知は利用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "利用できます。通知音だけでなく音声案内を使えるため、Trader Timerの時計画面でローソク足通知やローソク足アラートを確認できます。"}}
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://hinomaru-labs.com/#organization",
+          "name": "Hinomaru Labs",
+          "url": "https://hinomaru-labs.com/"
+        },
+        {
+          "@type": [
+            "SoftwareApplication",
+            "MobileApplication"
+          ],
+          "@id": "https://hinomaru-labs.com/trader-timer/#app",
+          "name": "Trader Timer",
+          "url": "https://hinomaru-labs.com/trader-timer/",
+          "description": "Trader Timerは株・FXのデイトレ向け無料タイマーアプリ。1分足・5分足・15分足の確定までの残り時間を同時に表示し、音声でカウントダウンします。iPhone・iPad・Android対応。",
+          "operatingSystem": [
+            "iOS",
+            "iPadOS",
+            "Android"
+          ],
+          "applicationCategory": "FinanceApplication",
+          "publisher": {
+            "@id": "https://hinomaru-labs.com/#organization"
+          },
+          "image": "https://hinomaru-labs.com/trader-timer/images/x-card/ja-1017.jpg",
+          "screenshot": [
+            "https://hinomaru-labs.com/trader-timer/images/ja/standard.webp",
+            "https://hinomaru-labs.com/trader-timer/images/ja/cockpit.webp",
+            "https://hinomaru-labs.com/trader-timer/images/ja/lane.webp",
+            "https://hinomaru-labs.com/trader-timer/images/ja/market.webp",
+            "https://hinomaru-labs.com/trader-timer/images/ja/android-settings.webp",
+            "https://hinomaru-labs.com/trader-timer/images/ja/alert.webp"
+          ],
+          "featureList": [
+            "複数の時間足の残り時間を同時表示",
+            "ローソク足確定前の音声カウントダウンと確定時のアラート",
+            "3つの時計テーマ",
+            "市場別の取引時間テンプレート",
+            "用途ごとの取引時間と通知設定",
+            "Android限定のバックグラウンド動作と画面オフ時の音声通知"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "JPY"
+          },
+          "downloadUrl": [
+            "https://apps.apple.com/jp/app/trader-timer/id6782052104",
+            "https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://hinomaru-labs.com/trader-timer/#page",
+          "url": "https://hinomaru-labs.com/trader-timer/",
+          "name": "ローソク足タイマー Trader Timer｜株・FXの足確定を音声で通知",
+          "inLanguage": "ja",
+          "description": "Trader Timerは株・FXのデイトレ向け無料タイマーアプリ。1分足・5分足・15分足の確定までの残り時間を同時に表示し、音声でカウントダウンします。iPhone・iPad・Android対応。",
+          "mainEntity": {
+            "@id": "https://hinomaru-labs.com/trader-timer/#app"
+          },
+          "hasPart": {
+            "@id": "https://hinomaru-labs.com/trader-timer/#faq"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://hinomaru-labs.com/trader-timer/#faq",
+          "url": "https://hinomaru-labs.com/trader-timer/#faq",
+          "inLanguage": "ja",
+          "about": {
+            "@id": "https://hinomaru-labs.com/trader-timer/#app"
+          },
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Trader Timerは無料で使えますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。Trader Timerは、株やFXのローソク足の確定を音で知らせる無料タイマーアプリです。音声カウントダウンも3つのテーマも無料です。起動時の広告はアプリ内購入で非表示にできます。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "証券会社やチャートアプリとの連携は必要ですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "連携は不要です。Trader Timerは市場の取引時間と時間足の設定をもとに、次の確定時刻までをカウントダウンします。価格や売買シグナルは配信しません。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "5分足の確定まで、あと何秒か分かりますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。たとえば9時を基準にした5分足なら、10時06分48秒の時点で次の確定は10時10分、残りは3分12秒です。1分足や15分足も同時に表示できます。間隔は秒・分・時間で指定できます。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "5分足だけ音を鳴らすには？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "5分足のアラート編集で「音声案内」と「カウントダウン」をオンにし、開始を5秒に設定します。ほかの時間足は音声案内とカウントダウンをオフにし、サウンドを「なし」にすると、残り時間だけを確認できます。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "秒読みは何秒前から始められますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "5分足なら、1〜5秒前のほか、10秒前から60秒前まで10秒刻みで開始時点を選べます。初期設定は30秒前です。開始時点は時間足ごとに変更できます。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "画面を消しても音声やアラートは鳴りますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "画面オフで使えるのはAndroid版のみです。通知を許可して「バックグラウンドで動作」をオンにしてください。省電力設定で音が遅れる場合があります。iPhone・iPadでは画面を点灯したままアプリを開いてください。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "日本株の昼休みに通知を止められますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。「日本株」のテンプレートには前場と後場の取引時間が設定されています。用途編集で「通知する時間」を「取引時間内のみ」にして保存します。米国株、FX、CFD、暗号資産なども、用途ごとに取引時間やアラートを保存して切り替えられます。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "チャートの確定時刻とずれる場合は？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "用途編集でチャートに合う市場のテンプレートを選び、基準タイムゾーン、取引時間、時間足の開始基準を確認してください。休場日や短縮取引は自動で反映されません。"
+              }
+            }
+          ]
+        }
       ]
     }
   </script>
+  <script defer src="js/clock-1017.js"></script>
+  <script>
+    if (location.hostname === 'hinomaru-labs.com') {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){window.dataLayer.push(arguments)}
+      gtag('js', new Date());
+      gtag('config', 'G-PELSTPYCRK');
+      const tag = document.createElement('script');
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-PELSTPYCRK';
+      document.head.append(tag);
+    }
+  </script>
 </head>
-<body>
-  <header class="header" data-header>
-    <div class="container header__inner">
-      <a class="brand" href="#top" aria-label="Trader Timer ホーム">
-        <span class="brand__mark" aria-hidden="true"><img src="images/trader-timer-app-icon.webp" width="48" height="48" alt=""></span>
-        <span>Trader Timer</span>
-      </a>
-      <nav class="header__nav" aria-label="メインナビゲーション" data-nav>
-        <a href="#features">機能</a>
-        <a href="#faq">FAQ</a>
-        <div class="language-switcher" role="group" aria-label="表示言語を選択">
-          <a href="./" lang="ja" aria-current="page">JA</a>
-          <a href="en/" lang="en">EN</a>
-          <a href="zh-Hans/" lang="zh-Hans">简体</a>
-          <a href="zh-Hant/" lang="zh-Hant">繁體</a>
-          <a href="ko/" lang="ko">KO</a>
-          <a href="pt-BR/" lang="pt-BR">PT-BR</a>
-          <a href="hi/" lang="hi-IN">हिन्दी</a>
-        </div>
-        <a class="header__download" href="#download">ダウンロード</a>
-      </nav>
-      <button class="header__menu" type="button" aria-label="メニューを開く" aria-expanded="false" data-menu>
-        <span></span><span></span>
-      </button>
-    </div>
+<body id="top">
+  <header>
+    <a class="brand" href="#top"><img src="images/trader-timer-app-icon.webp" alt="" width="44" height="44">Trader Timer</a>
+    <nav aria-label="メイン">
+      <a href="#themes">テーマ</a><a href="#features">使い方</a><a href="#background">画面オフ時</a><a href="#faq">よくある質問</a>
+    </nav>
+    <details class="languages">
+      <summary aria-label="言語を選択"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>日本語</span></summary>
+      <div><a href="./" lang="ja" aria-current="page">日本語</a><a href="en/" lang="en">English</a><a href="zh-Hans/" lang="zh-Hans">简体中文</a><a href="zh-Hant/" lang="zh-Hant">繁體中文</a><a href="ko/" lang="ko">한국어</a><a href="pt-BR/" lang="pt-BR">Português (BR)</a><a href="hi/" lang="hi-IN">हिन्दी</a></div>
+    </details>
+    <a class="get" href="#download">ダウンロード<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.7" aria-hidden="true"><path d="M12 2v15m-7-7 7 7 7-7M3 21h18"/></svg></a>
   </header>
-
-  <main id="top">
-    <section class="hero section" aria-labelledby="hero-title">
-      <div class="container hero__inner">
-        <div class="hero__content reveal is-visible">
-          <p class="eyebrow">Trader Timer</p>
-          <h1 id="hero-title">ローソク足確定を<br class="mobile-break">音声で知らせる<br><span>トレード専用タイマー</span></h1>
-          <p class="hero__lead">株・FX・CFD・仮想通貨のローソク足確定と経過時間を音声でお知らせ。1分足・3分足・5分足・15分足・30分足・1時間足に加え、1秒から自由に設定できるカスタムタイマーでチャート分析に集中できます。</p>
-          <div class="store-actions" role="group" aria-label="アプリダウンロード">
-            <a class="store-badge-link" href="https://apps.apple.com/jp/app/trader-timer/id6782052104" aria-label="App StoreでTrader Timerをダウンロード">
-              <img src="images/badges/app-store-badge.svg" width="250" height="83" alt="App Storeからダウンロード">
-            </a>
-            <a class="store-badge-link store-badge-link--play" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer" aria-label="Google PlayでTrader Timerをダウンロード">
-              <img src="images/badges/google-play-badge.png" width="646" height="250" alt="Google Playで手に入れよう">
-            </a>
-          </div>
-          <p class="availability">無料 <span aria-hidden="true">|</span> iPhone・Android対応</p>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title">ローソク足の確定を、<br><em>音で知らせる。</em></h1>
+        <p>株・FXの1分足、5分足、15分足を同時表示。<br>チャートを見たまま、残り時間を耳で確認。</p>
+        <div class="stores">
+          <a href="https://apps.apple.com/jp/app/trader-timer/id6782052104"><img src="images/badges/app-store-badge.svg" width="109" height="40" alt="App Storeからダウンロード"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer"><img src="images/badges/google-play-badge.png" width="646" height="250" alt="Google Playで手に入れよう"></a>
         </div>
-        <div class="hero__visual reveal is-visible">
-          <img class="hero__device" src="images/hero-device.webp" width="1030" height="1086" alt="Trader Timerの最新版アプリUIを立体的なデバイスビジュアルとして表示。1分、5分、15分、60分、4時間のタイマー残り時間を確認できます。" loading="eager" fetchpriority="high" decoding="async">
+        <p class="availability">iPhone・iPad・Android <span>基本無料（アプリ内購入あり）</span></p>
+        <div class="sample">
+          <button class="listen" type="button" hidden data-stop="再生を止める" data-remaining="あと%秒" data-close="確定"><i aria-hidden="true"></i><span>5秒前からの音声を試聴</span><strong aria-hidden="true" hidden></strong>
+            <span class="wave" aria-hidden="true"><b style="height:12%"></b><b style="height:16%"></b><b style="height:18%"></b><b style="height:20%"></b><b style="height:35%"></b><b style="height:62%"></b><b style="height:100%"></b><b style="height:73%"></b><b style="height:43%"></b><b style="height:22%"></b><b style="height:31%"></b><b style="height:52%"></b><b style="height:39%"></b><b style="height:22%"></b><b style="height:16%"></b><b style="height:14%"></b><b style="height:9%"></b><b style="height:8%"></b></span>
+          </button>
+          <audio preload="none" controls src="audio/countdown-ja.mp3" aria-label="5秒前からのカウントダウンと確定音"></audio>
         </div>
+      </div>
+      <div class="hero-phone"><div class="device cockpit"><img width="740" height="1531" src="images/ja/cockpit.webp" alt="Trader Timerのコックピットで1分足・5分足・15分足の残り時間と確定時刻を表示" fetchpriority="high"></div></div>
+    </section>
+    <section class="row themes" id="themes" aria-labelledby="themes-title">
+      <h2 id="themes-title">3つのテーマから選べます。</h2>
+      <p>「設定」の「テーマ」から無料で切り替え。<br>縦向きでも横向きでも同じテーマを使えます。</p>
+      <div class="theme-gallery">
+        <figure>
+          <a class="device standard" href="images/ja/standard.webp" aria-label="スタンダードの画面を拡大"><img width="740" height="1531" src="images/ja/standard.webp" alt="1分足・5分足・15分足・30分足を円形タイマーで並べたスタンダードの全画面表示" loading="lazy"></a>
+          <figcaption><h3>スタンダード</h3><p>円形タイマーで<br>複数の足を一覧</p></figcaption>
+        </figure>
+        <figure>
+          <a class="device cockpit" href="images/ja/cockpit.webp" aria-label="コックピットの画面を拡大"><img width="740" height="1531" src="images/ja/cockpit.webp" alt="1分足・5分足・15分足の残り時間と確定時刻を表示したコックピット" loading="lazy"></a>
+          <figcaption><h3>コックピット</h3><p>残り時間と<br>確定時刻を確認</p></figcaption>
+        </figure>
+        <figure>
+          <a class="device lane" href="images/ja/lane.webp" aria-label="タイムレーンの画面を拡大"><img width="740" height="1531" src="images/ja/lane.webp" alt="タイムレーンで1分足・5分足・15分足が確定に近づく様子" loading="lazy"></a>
+          <figcaption><h3>タイムレーン</h3><p>色分けした線で<br>足の進みを比較</p></figcaption>
+        </figure>
+      </div>
+      <p class="zoom-hint"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M6 10h8M10 6v8"/></svg>画像を選ぶと拡大できます</p>
+    </section>
+    <section class="row setup" id="features" aria-labelledby="how">
+      <h2 id="how">使い方</h2>
+      <p>5分足の確定を5秒前から音声で知らせる例です。<br>日本語の初期設定は「日本株」です。<wbr>そのまま使う方は<a href="#five-minute">手順2へ</a>。</p>
+      <ol class="steps">
+        <li>
+          <h3>市場のテンプレートを選ぶ</h3>
+          <div class="detail market"><img src="images/ja/market.webp" alt="市場テンプレートの「株式」で日本株（TSE・通常取引）を選択" width="740" height="1531" loading="lazy"></div>
+          <p>時計画面左上の用途名をタップし、鉛筆マークから「変更」を開きます。市場を選び、「この設定を使う」をタップして保存します。</p>
+        </li>
+        <li id="five-minute" tabindex="-1">
+          <h3>5分足の設定を開く</h3>
+          <div class="detail interval"><img src="images/ja/alert.webp" alt="アラートの名前は5分、間隔は0時間5分0秒。開始基準は東京の9時" width="740" height="1531" loading="lazy"></div>
+          <p>時計画面の「5分」をタップします。全画面表示中は一度タップしてメニューを戻します。「5分」がなければ「アラートを追加」で間隔を5分にします。</p>
+        </li>
+        <li>
+          <h3>5秒前から読み上げる</h3>
+          <div class="detail countdown"><img src="images/ja/alert.webp" alt="音声案内とカウントダウンをオンにし、開始を5秒に設定。下にサウンドテストボタン" width="740" height="1531" loading="lazy"></div>
+          <p>「音声案内」と「カウントダウン」をオンにし、開始を初期値の「30秒」から「5秒」に変更。「サウンドテスト」で試聴して保存します。</p>
+        </li>
+      </ol>
+    </section>
+    <section class="row background" id="background" aria-labelledby="background-title">
+      <div>
+        <h2 id="background-title"><span>Android限定</span>画面を消しても、<br>音でお知らせ。</h2>
+        <p>ほかのアプリでチャートを見ているときも、画面を消しているときも、音声カウントダウンと確定音が鳴ります。</p>
+      </div>
+      <div>
+        <div class="android-settings"><img src="images/ja/android-settings.webp" width="796" height="1560" alt="Android版の設定画面で「バックグラウンドで動作」がオンになっている例" loading="lazy"></div>
+        <p>端末でTrader Timerの通知を許可し、アプリの「設定」→「動作」で「バックグラウンドで動作」をオンにします。アプリを履歴から消すと停止します。</p>
+      </div>
+      <p class="ios-note"><strong>iPhone・iPad</strong>では、画面を点灯したままTrader Timerを開いてください。自動ロックを防ぐには「設定」で「画面を常に表示」をオンにします。</p>
+    </section>
+    <section class="row faq" id="faq" aria-labelledby="questions">
+      <h2 id="questions">よくある質問</h2>
+      <div>
+        <details><summary>Trader Timerは無料で使えますか？</summary><p>はい。Trader Timerは、株やFXのローソク足の確定を音で知らせる無料タイマーアプリです。音声カウントダウンも3つのテーマも無料です。起動時の広告はアプリ内購入で非表示にできます。</p></details>
+        <details><summary>証券会社やチャートアプリとの連携は必要ですか？</summary><p>連携は不要です。Trader Timerは市場の取引時間と時間足の設定をもとに、次の確定時刻までをカウントダウンします。価格や売買シグナルは配信しません。</p></details>
+        <details><summary>5分足の確定まで、あと何秒か分かりますか？</summary><p>はい。たとえば9時を基準にした5分足なら、10時06分48秒の時点で次の確定は10時10分、残りは3分12秒です。1分足や15分足も同時に表示できます。間隔は秒・分・時間で指定できます。</p></details>
+        <details><summary>5分足だけ音を鳴らすには？</summary><p>5分足のアラート編集で「音声案内」と「カウントダウン」をオンにし、開始を5秒に設定します。ほかの時間足は音声案内とカウントダウンをオフにし、サウンドを「なし」にすると、残り時間だけを確認できます。</p></details>
+        <details><summary>秒読みは何秒前から始められますか？</summary><p>5分足なら、1〜5秒前のほか、10秒前から60秒前まで10秒刻みで開始時点を選べます。初期設定は30秒前です。開始時点は時間足ごとに変更できます。</p></details>
+        <details><summary>画面を消しても音声やアラートは鳴りますか？</summary><p>画面オフで使えるのはAndroid版のみです。通知を許可して「バックグラウンドで動作」をオンにしてください。省電力設定で音が遅れる場合があります。iPhone・iPadでは画面を点灯したままアプリを開いてください。</p></details>
+        <details><summary>日本株の昼休みに通知を止められますか？</summary><p>はい。「日本株」のテンプレートには前場と後場の取引時間が設定されています。用途編集で「通知する時間」を「取引時間内のみ」にして保存します。米国株、FX、CFD、暗号資産なども、用途ごとに取引時間やアラートを保存して切り替えられます。</p></details>
+        <details><summary>チャートの確定時刻とずれる場合は？</summary><p>用途編集でチャートに合う市場のテンプレートを選び、基準タイムゾーン、取引時間、時間足の開始基準を確認してください。休場日や短縮取引は自動で反映されません。</p></details>
       </div>
     </section>
-
-    <section class="feature section" id="features" aria-labelledby="feature-1-title">
-      <div class="container feature__inner">
-        <div class="feature__visual reveal">
-          <div class="phone-frame"><img src="images/trader-timer-feature-home.webp" width="740" height="1201" alt="複数時間足の残り時間を同時に確認できるホーム画面。" loading="lazy" decoding="async"></div>
+    <section class="row download" id="download" aria-labelledby="download-title">
+      <div><h2 id="download-title">今すぐダウンロード</h2><p>iPhone・iPad・Android対応　基本無料（アプリ内購入あり）</p></div>
+      <div class="stores">
+          <a href="https://apps.apple.com/jp/app/trader-timer/id6782052104"><img src="images/badges/app-store-badge.svg" width="109" height="40" alt="App Storeからダウンロード"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer"><img src="images/badges/google-play-badge.png" width="646" height="250" alt="Google Playで手に入れよう"></a>
         </div>
-        <div class="feature__content reveal">
-          <p class="feature__number">01</p>
-          <h2 id="feature-1-title">1分足から1時間足まで、<br class="mobile-break">同時に管理。</h2>
-          <p>1分足・3分足・5分足・15分足・30分足・1時間足など、複数のローソク足を使うトレーダー向けに、必要な時間足をまとめて確認できます。</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="feature feature--reverse section" aria-labelledby="feature-2-title">
-      <div class="container feature__inner">
-        <div class="feature__content reveal">
-          <p class="feature__number">02</p>
-          <h2 id="feature-2-title">カスタムタイマーで、<br class="mobile-break">見る足に合わせる。</h2>
-          <p>1秒から数時間まで、株・CFD・FXなどのトレードスタイルに合わせて自由にタイマーを設定できます。</p>
-        </div>
-        <div class="feature__visual reveal">
-          <div class="phone-frame"><img src="images/trader-timer-timer-settings.webp" width="740" height="1604" alt="FX向けアラート一覧画面。1分、5分、15分、60分、4時間のタイマーを管理しています。" loading="lazy" decoding="async"></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="feature section" aria-labelledby="feature-3-title">
-      <div class="container feature__inner">
-        <div class="feature__visual reveal">
-          <div class="phone-frame"><img src="images/trader-timer-profile.webp" width="740" height="1604" alt="株、CFD、FX、仮想通貨の用途別タイマー設定を切り替える画面。" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="feature__content reveal">
-          <p class="feature__number">03</p>
-          <h2 id="feature-3-title">株、FX、CFD、仮想通貨をすぐ切り替え。</h2>
-          <p>株、CFD、FX、仮想通貨など、用途ごとの設定を保存できます。ワンタップで、今見るチャートに合わせられます。</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="feature feature--reverse section" aria-labelledby="feature-4-title">
-      <div class="container feature__inner">
-        <div class="feature__content reveal">
-          <p class="feature__number">04</p>
-          <h2 id="feature-4-title">ローソク足通知は、耳でわかる。</h2>
-          <p>ローソク足確定、ローソク足アラート、経過時間を通知音・音声案内でお知らせ。時計画面で次の節目を確認しながら、トレードのリズムを整えられます。</p>
-        </div>
-        <div class="feature__visual reveal">
-          <div class="phone-frame"><img src="images/trader-timer-notification-settings.webp" width="740" height="1604" alt="5分アラートの編集画面。通知音と音声案内を設定できます。" loading="lazy" decoding="async"></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="recommend section" aria-labelledby="recommend-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <h2 id="recommend-title">こんなトレーダーにおすすめ</h2>
-        </div>
-        <div class="trader-grid">
-          <article class="trader-card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg><h3>デイトレーダー</h3><p>複数タイマーで時間足を同時に管理して、ローソク足確定の節目を逃しません。</p></article>
-          <article class="trader-card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 2-9 13h7l-1 7 9-13h-7Z"/></svg><h3>スキャルピング</h3><p>短い時間足でも、音声案内で確定と経過をすばやく把握できます。</p></article>
-          <article class="trader-card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10"/><path d="M9 20V4"/><path d="M14 20v-7"/><path d="M19 20V7"/></svg><h3>スイングトレード</h3><p>15分足・30分足・1時間足など、長い時間足の確定を落ち着いて待てます。</p></article>
-          <article class="trader-card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 0 20"/><path d="M12 2a15.3 15.3 0 0 0 0 20"/></svg><h3>FX・CFD</h3><p>FXやCFDの値動きに合わせて、必要なローソク足アラートを柔軟に設定。</p></article>
-          <article class="trader-card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 8h4.5a2.5 2.5 0 0 1 0 5H9V8Z"/><path d="M9 13h5a2.5 2.5 0 0 1 0 5H9v-5Z"/><path d="M11 6v2"/><path d="M14 6v2"/><path d="M11 18v2"/><path d="M14 18v2"/></svg><h3>仮想通貨</h3><p>24時間動き続ける市場でも、5分足や1時間足の節目を見失いにくくします。</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="screens section" aria-labelledby="screens-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <h2 id="screens-title">アプリ画面</h2>
-          <p>時計画面、タイマー設定、プロファイル、通知設定をまとめて確認できます。</p>
-        </div>
-        <div class="screens__grid">
-          <figure class="screen-card reveal"><img src="images/trader-timer-home.webp" width="740" height="1201" alt="Trader Timer メイン画面。複数時間足のローソク足タイマーアプリとして残り時間を表示。" loading="lazy" decoding="async"><figcaption>時計画面</figcaption></figure>
-          <figure class="screen-card reveal"><img src="images/trader-timer-timer-settings.webp" width="740" height="1604" alt="Trader Timer タイマー設定。1分足・5分足・15分足などの複数タイマーを管理。" loading="lazy" decoding="async"><figcaption>タイマー設定</figcaption></figure>
-          <figure class="screen-card reveal"><img src="images/trader-timer-profile.webp" width="740" height="1604" alt="Trader Timer プロファイル。株、FX、CFD、仮想通貨向けの設定を切り替え。" loading="lazy" decoding="async"><figcaption>プロファイル</figcaption></figure>
-          <figure class="screen-card reveal"><img src="images/trader-timer-notification-settings.webp" width="740" height="1604" alt="Trader Timer 通知設定。ローソク足確定の音声通知と音声案内を設定。" loading="lazy" decoding="async"><figcaption>通知設定</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="article-section section" id="candle-close" aria-labelledby="candle-close-title">
-      <div class="container article-section__inner reveal">
-        <p class="eyebrow">Guide</p>
-        <h2 id="candle-close-title">ローソク足確定とは？</h2>
-        <div class="article-body">
-          <p>ローソク足確定とは、決められた時間の中で動いていた価格が締め切られ、始値・高値・安値・終値がひとつのローソク足として固定されることです。たとえば1分足なら1分ごと、5分足なら5分ごと、15分足なら15分ごと、1時間足なら1時間ごとに足が確定します。確定前のローソク足は途中経過なので、上に伸びていたヒゲが消えたり、陽線が陰線に変わったりすることがあります。</p>
-          <p>多くのトレーダーがローソク足確定を待つのは、判断の基準を安定させるためです。確定前の値動きだけでエントリーすると、一時的な急騰や急落に反応してしまい、いわゆるダマシに巻き込まれる可能性があります。特に株、FX、CFD、仮想通貨のデイトレードやスキャルピングでは、数秒の判断差が結果に影響するため、足が確定したかどうかを明確に意識することが重要です。</p>
-          <p>時間足の使い方もトレードスタイルによって変わります。1分足や3分足は短期の勢いや細かなエントリー確認に向いています。5分足は短期売買の基準として使いやすく、15分足や30分足は相場の流れを少し広く見るときに役立ちます。1時間足は大きな方向感や重要な節目を確認する際に使われます。複数時間足を見比べることで、短期の動きが上位足の流れに沿っているかを確認しやすくなります。</p>
-          <p>一方で、複数の時間足を意識しながら時間を管理し続けるのは負担になります。Trader Timerは、ローソク足確定、ローソク足通知、ローソク足アラートを通知音や音声案内で知らせるため、時計画面で次の節目を把握しやすくなります。複数タイマー、カスタムタイマー、プロファイル切り替えを活用すれば、見る市場や時間足に合わせて判断のタイミングを整えられます。大切なのは、予測そのものではなく、判断する瞬間を整えることです。</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="faq section" id="faq" aria-labelledby="faq-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <h2 id="faq-title">よくある質問</h2>
-        </div>
-        <div class="faq__grid reveal" data-faq>
-          <details open><summary>ローソク足確定を音で知らせるアプリはありますか？</summary><p>Trader Timerはローソク足確定や経過時間を音声通知・アラートで知らせるトレード用タイマーアプリです。時計画面で、確定のタイミングを耳で把握できます。</p></details>
-          <details><summary>株のデイトレードでも使えますか？</summary><p>利用できます。株のデイトレードで、1分足・3分足・5分足・15分足など複数時間足の確認を補助します。</p></details>
-          <details><summary>FXでも利用できますか？</summary><p>利用できます。FXのスキャルピングやデイトレードで、短い時間足のローソク足確定を音で確認したい場面に向いています。</p></details>
-          <details><summary>CFDでも利用できますか？</summary><p>利用できます。CFD向けのプロファイルを作成し、指数や商品など見る市場に合わせてタイマーを切り替えられます。</p></details>
-          <details><summary>仮想通貨でも利用できますか？</summary><p>利用できます。24時間動く仮想通貨でも、1分足・5分足・15分足・1時間足などの節目を把握しやすくなります。</p></details>
-          <details><summary>1分足以外も設定できますか？</summary><p>設定できます。1分足・3分足・5分足・15分足・30分足・1時間足のほか、トレードスタイルに合わせたカスタムタイマーも作成できます。</p></details>
-          <details><summary>音声通知は利用できますか？</summary><p>利用できます。通知音だけでなく音声案内を使えるため、Trader Timerの時計画面でローソク足通知やローソク足アラートを確認できます。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="download-cta section" id="download" aria-labelledby="download-title">
-      <div class="container download-cta__inner reveal">
-        <div>
-          <p class="eyebrow">Download</p>
-          <h2 id="download-title">今すぐ、<br>チャートだけに<span>集中</span>しよう。</h2>
-          <p>ローソク足のタイミングをTrader Timerに任せて、目の前のチャートに集中できます。</p>
-        </div>
-        <div>
-          <div class="store-actions store-actions--end">
-            <a class="store-badge-link" href="https://apps.apple.com/jp/app/trader-timer/id6782052104" aria-label="App StoreでTrader Timerをダウンロード">
-              <img src="images/badges/app-store-badge.svg" width="250" height="83" alt="App Storeからダウンロード" loading="lazy" decoding="async">
-            </a>
-            <a class="store-badge-link store-badge-link--play" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer" aria-label="Google PlayでTrader Timerをダウンロード">
-              <img src="images/badges/google-play-badge.png" width="646" height="250" alt="Google Playで手に入れよう" loading="lazy" decoding="async">
-            </a>
-          </div>
-          <p class="availability availability--end">無料 <span aria-hidden="true">|</span> iPhone・Android対応</p>
-        </div>
-      </div>
     </section>
   </main>
-  <script src="js/main.js" defer></script>
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head">
+      <h2 id="viewer-title" aria-live="polite"></h2>
+      <form method="dialog"><button aria-label="閉じる" autofocus>×</button></form>
+    </div>
+    <img src="images/ja/standard.webp" loading="lazy" alt="" width="740" height="1531">
+    <div class="viewer-controls">
+      <button type="button" data-move="-1">‹ 前へ</button>
+      <span></span>
+      <button type="button" data-move="1">次へ ›</button>
+    </div>
+  </dialog>
+  <footer>
+    <a href="https://hinomaru-labs.com/">© Hinomaru Labs</a>
+    <a href="https://hinomaru-labs.com/support.html">サポート</a>
+    <a href="https://sites.google.com/view/hinomaru-labs-tt-terms/%E3%83%9B%E3%83%BC%E3%83%A0">利用規約</a>
+    <a href="https://hinomaru-labs.com/privacy.html">プライバシーポリシー</a>
+    <a class="to-top" href="#top">ページ上部へ ↑</a>
+  </footer>
 </body>
 </html>

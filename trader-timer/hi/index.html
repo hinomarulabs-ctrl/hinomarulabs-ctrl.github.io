@@ -1,11 +1,10 @@
 <!DOCTYPE html>
-<html lang="hi-IN">
-<head>
+<html lang="hi-IN"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trader Timer | ट्रेडिंग टाइमर और हिंदी में काउंटडाउन</title>
-  <meta name="description" content="Trader Timer से चार्ट पर ध्यान दें और काउंटडाउन हिंदी में सुनें। 1, 5, 15 मिनट या अपने अंतराल चुनें। ऐप की आवाज़ सुनकर देखें। iPhone और Android पर मुफ़्त डाउनलोड।">
-  <meta name="theme-color" content="#0b100d">
+  <title>Trader Timer – शेयर और फ़ॉरेक्स के लिए कैंडल टाइमर</title>
+  <meta name="description" content="1, 5 और 15 मिनट की कैंडल बंद होने तक बचा समय साथ देखें। Trader Timer में आवाज़ में उलटी गिनती और अलर्ट सुनें। iPhone, iPad और Android के लिए मुफ़्त।">
+  <meta name="theme-color" content="#00100d">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://hinomaru-labs.com/trader-timer/hi/">
   <link rel="alternate" hreflang="ja" href="https://hinomaru-labs.com/trader-timer/">
@@ -18,214 +17,308 @@
   <link rel="alternate" hreflang="x-default" href="https://hinomaru-labs.com/trader-timer/">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" href="../favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="../favicon-16x16.png" type="image/png" sizes="16x16">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="preload" href="../fonts/noto-sans-devanagari.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/locale-lp.css">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preload" as="image" href="../images/ja/chart.webp">
+  <link rel="stylesheet" href="../css/clock-1017.css">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Trader Timer">
   <meta property="og:locale" content="hi_IN">
-  <meta property="og:title" content="Trader Timer | कैंडल क्लोज़ अलर्ट">
-  <meta property="og:description" content="Trader Timer से चार्ट पर ध्यान दें और काउंटडाउन हिंदी में सुनें। 1, 5, 15 मिनट या अपने अंतराल चुनें। ऐप की आवाज़ सुनकर देखें। iPhone और Android पर मुफ़्त डाउनलोड।">
+  <meta property="og:site_name" content="Trader Timer">
+  <meta property="og:title" content="Trader Timer – शेयर और फ़ॉरेक्स के लिए कैंडल टाइमर">
+  <meta property="og:description" content="1, 5 और 15 मिनट की कैंडल बंद होने तक बचा समय साथ देखें। Trader Timer में आवाज़ में उलटी गिनती और अलर्ट सुनें। iPhone, iPad और Android के लिए मुफ़्त।">
   <meta property="og:url" content="https://hinomaru-labs.com/trader-timer/hi/">
-  <meta property="og:image" content="https://hinomaru-labs.com/trader-timer/images/x-card/hi-IN.jpg">
+  <meta property="og:image" content="https://hinomaru-labs.com/trader-timer/images/x-card/hi-1017.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Trader Timer में कैंडल क्लोज़ के वॉइस अलर्ट और 1, 5, 15 मिनट के टाइमर।">
+  <meta property="og:image:alt" content="मीटर पर 1, 5 और 15 मिनट की कैंडल का बचा समय और बंद होने का समय">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Trader Timer | कैंडल क्लोज़ अलर्ट">
-  <meta name="twitter:description" content="Trader Timer से चार्ट पर ध्यान दें और काउंटडाउन हिंदी में सुनें। 1, 5, 15 मिनट या अपने अंतराल चुनें। ऐप की आवाज़ सुनकर देखें। iPhone और Android पर मुफ़्त डाउनलोड।">
-  <meta name="twitter:image" content="https://hinomaru-labs.com/trader-timer/images/x-card/hi-IN.jpg">
-  <meta name="twitter:image:alt" content="Trader Timer में कैंडल क्लोज़ के वॉइस अलर्ट और 1, 5, 15 मिनट के टाइमर।">
-  <script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
+  <meta name="twitter:title" content="Trader Timer – शेयर और फ़ॉरेक्स के लिए कैंडल टाइमर">
+  <meta name="twitter:description" content="1, 5 और 15 मिनट की कैंडल बंद होने तक बचा समय साथ देखें। Trader Timer में आवाज़ में उलटी गिनती और अलर्ट सुनें। iPhone, iPad और Android के लिए मुफ़्त।">
+  <meta name="twitter:image" content="https://hinomaru-labs.com/trader-timer/images/x-card/hi-1017.jpg">
+  <meta name="twitter:image:alt" content="मीटर पर 1, 5 और 15 मिनट की कैंडल का बचा समय और बंद होने का समय">
+  <script type="application/ld+json">
     {
-      "@type": "Organization",
-      "@id": "https://hinomaru-labs.com/#organization",
-      "name": "Hinomaru Labs",
-      "url": "https://hinomaru-labs.com/"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://hinomaru-labs.com/trader-timer/hi/#app",
-      "name": "Trader Timer",
-      "url": "https://hinomaru-labs.com/trader-timer/hi/",
-      "inLanguage": "hi-IN",
-      "applicationCategory": "FinanceApplication",
-      "operatingSystem": "iOS, Android",
-      "description": "Trader Timer से चार्ट पर ध्यान दें और काउंटडाउन हिंदी में सुनें। 1, 5, 15 मिनट या अपने अंतराल चुनें। ऐप की आवाज़ सुनकर देखें। iPhone और Android पर मुफ़्त डाउनलोड।",
-      "image": "https://hinomaru-labs.com/trader-timer/images/x-card/hi-IN.jpg",
-      "screenshot": "https://hinomaru-labs.com/trader-timer/images/hi-IN/01_clock.webp",
-      "featureList": [
-        "एक साथ कई अंतराल: 1, 5, 15 मिनट या अपनी पसंद का अंतराल चुनें। एक ही स्क्रीन पर कई टाइमर देखें।",
-        "आख़िरी सेकंड हिंदी में सुनें: आवाज़ कब शुरू हो, यह चुनें। बाकी समय सुनते हुए नज़र चार्ट पर रखें।",
-        "सेटिंग दोबारा करने से बचें: शेयर, फ़ॉरेक्स और क्रिप्टो की सेटिंग अलग सहेजें। प्रोफ़ाइल बदलें, अलर्ट दोबारा सेट न करें।"
-      ],
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "INR",
-        "description": "डाउनलोड मुफ़्त है। ऐप खुलते समय के विज्ञापन हटाने के लिए एक बार खरीदारी का विकल्प है।"
-      },
-      "downloadUrl": [
-        "https://apps.apple.com/in/app/trader-timer/id6782052104?l=hi",
-        "https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer&hl=hi&gl=IN"
-      ],
-      "publisher": {
-        "@id": "https://hinomaru-labs.com/#organization"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://hinomaru-labs.com/trader-timer/hi/#webpage",
-      "url": "https://hinomaru-labs.com/trader-timer/hi/",
-      "name": "Trader Timer | ट्रेडिंग टाइमर और हिंदी में काउंटडाउन",
-      "description": "Trader Timer से चार्ट पर ध्यान दें और काउंटडाउन हिंदी में सुनें। 1, 5, 15 मिनट या अपने अंतराल चुनें। ऐप की आवाज़ सुनकर देखें। iPhone और Android पर मुफ़्त डाउनलोड।",
-      "inLanguage": "hi-IN",
-      "about": {
-        "@id": "https://hinomaru-labs.com/trader-timer/hi/#app"
-      },
-      "publisher": {
-        "@id": "https://hinomaru-labs.com/#organization"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://hinomaru-labs.com/trader-timer/hi/#faq",
-      "url": "https://hinomaru-labs.com/trader-timer/hi/#faq",
-      "inLanguage": "hi-IN",
-      "mainEntity": [
+      "@context": "https://schema.org",
+      "@graph": [
         {
-          "@type": "Question",
-          "name": "क्या उलटी गिनती हिंदी में सुन सकते हैं?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "हाँ। ऐप का इंटरफ़ेस और आवाज़ में उलटी गिनती हिंदी में उपलब्ध हैं। आप चुन सकते हैं कि कितने सेकंड पहले गिनती शुरू हो।"
+          "@type": "Organization",
+          "@id": "https://hinomaru-labs.com/#organization",
+          "name": "Hinomaru Labs",
+          "url": "https://hinomaru-labs.com/"
+        },
+        {
+          "@type": [
+            "SoftwareApplication",
+            "MobileApplication"
+          ],
+          "@id": "https://hinomaru-labs.com/trader-timer/#app",
+          "name": "Trader Timer",
+          "url": "https://hinomaru-labs.com/trader-timer/",
+          "description": "1, 5 और 15 मिनट की कैंडल बंद होने तक बचा समय साथ देखें। Trader Timer में आवाज़ में उलटी गिनती और अलर्ट सुनें। iPhone, iPad और Android के लिए मुफ़्त।",
+          "operatingSystem": [
+            "iOS",
+            "iPadOS",
+            "Android"
+          ],
+          "applicationCategory": "FinanceApplication",
+          "publisher": {
+            "@id": "https://hinomaru-labs.com/#organization"
+          },
+          "image": "https://hinomaru-labs.com/trader-timer/images/x-card/hi-1017.jpg",
+          "screenshot": [
+            "https://hinomaru-labs.com/trader-timer/images/clock-1017/hi/standard.webp",
+            "https://hinomaru-labs.com/trader-timer/images/clock-1017/hi/cockpit.webp",
+            "https://hinomaru-labs.com/trader-timer/images/clock-1017/hi/lane.webp",
+            "https://hinomaru-labs.com/trader-timer/images/clock-1017/hi/market.webp",
+            "https://hinomaru-labs.com/trader-timer/images/clock-1017/hi/android-settings.webp",
+            "https://hinomaru-labs.com/trader-timer/images/clock-1017/hi/alert.webp"
+          ],
+          "featureList": [
+            "कई टाइमफ़्रेम एक साथ",
+            "आवाज़ में उलटी गिनती और अलर्ट",
+            "तीन मुफ़्त थीम",
+            "बाज़ार के हिसाब से समय और अलर्ट",
+            "Android पर स्क्रीन बंद होने पर अलर्ट"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "INR"
+          },
+          "downloadUrl": [
+            "https://apps.apple.com/in/app/trader-timer/id6782052104?l=hi",
+            "https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer&hl=hi"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://hinomaru-labs.com/trader-timer/hi/#page",
+          "url": "https://hinomaru-labs.com/trader-timer/hi/",
+          "name": "Trader Timer – शेयर और फ़ॉरेक्स के लिए कैंडल टाइमर",
+          "inLanguage": "hi-IN",
+          "description": "1, 5 और 15 मिनट की कैंडल बंद होने तक बचा समय साथ देखें। Trader Timer में आवाज़ में उलटी गिनती और अलर्ट सुनें। iPhone, iPad और Android के लिए मुफ़्त।",
+          "mainEntity": {
+            "@id": "https://hinomaru-labs.com/trader-timer/#app"
+          },
+          "hasPart": {
+            "@id": "https://hinomaru-labs.com/trader-timer/hi/#faq"
           }
         },
         {
-          "@type": "Question",
-          "name": "क्या इसे 1, 5 और 15 मिनट के कैंडल चार्ट के साथ इस्तेमाल कर सकते हैं?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "हाँ। अपने चार्ट के हिसाब से 1, 5, 15 मिनट या अपनी पसंद का अंतराल सेट करें। Trader Timer तय किए गए समय की उलटी गिनती दिखाता है। यह आपके ब्रोकर से नहीं जुड़ता और कीमतें नहीं लेता।"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "क्या ऐप मुफ़्त है?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "हाँ। ऐप मुफ़्त में डाउनलोड कर सकते हैं। ऐप खुलते समय विज्ञापन दिखाए जा सकते हैं। इन्हें हटाने के लिए एक बार खरीदारी का विकल्प है। कीमत स्टोर में दिखाई जाती है।"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "क्या अलर्ट बैकग्राउंड में चलते हैं?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Android पर दूसरे ऐप इस्तेमाल करते समय या स्क्रीन बंद होने पर अलर्ट सुनने के लिए बैकग्राउंड में चलाने का विकल्प चालू करें। बैटरी बचत की सेटिंग से अलर्ट में देरी हो सकती है। iPhone पर अलर्ट इस्तेमाल करते समय ऐप खुला रखें।"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "क्या Trader Timer खरीदने या बेचने के संकेत देता है?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "नहीं। Trader Timer समय के अंतराल पर नज़र रखने का ऐप है। यह कीमतों का विश्लेषण नहीं करता और कोई ट्रेड नहीं करता।"
-          }
+          "@type": "FAQPage",
+          "@id": "https://hinomaru-labs.com/trader-timer/hi/#faq",
+          "url": "https://hinomaru-labs.com/trader-timer/hi/#faq",
+          "inLanguage": "hi-IN",
+          "about": {
+            "@id": "https://hinomaru-labs.com/trader-timer/#app"
+          },
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "क्या Trader Timer मुफ़्त है?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हाँ। आवाज़ में उलटी गिनती और तीनों थीम मुफ़्त हैं। ऐप खोलते समय दिखने वाला विज्ञापन हटाने के लिए ऐप में खरीदारी कर सकते हैं।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "क्या ब्रोकर या चार्ट ऐप से जोड़ना ज़रूरी है?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "नहीं। Trader Timer बाज़ार के समय और चुने हुए अंतराल से कैंडल बंद होने का समय निकालता है। इसमें भाव या खरीदने और बेचने के संकेत नहीं मिलते।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "5 मिनट की कैंडल बंद होने में कितना समय बाकी है?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "अगर शुरुआत 9:15 पर हुई, तो 10:06:48 पर अगले बंद होने के समय 10:10 तक 3 मिनट 12 सेकंड बचेंगे। एक साथ कई टाइमफ़्रेम देखें और अंतराल सेकंड, मिनट या घंटों में तय करें।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "सिर्फ़ 5 मिनट का अलर्ट कैसे सुनूँ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "5 मिनट के अलर्ट में आवाज़ में सूचना और उलटी गिनती चालू रखें। बाकी अलर्ट में दोनों बंद करें और ध्वनि के लिए ‘कोई नहीं’ चुनें। उनके टाइमर दिखते रहेंगे।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "कितने सेकंड पहले गिनती शुरू कर सकते हैं?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "5 मिनट की कैंडल के लिए 1 से 5 सेकंड या 10, 20, 30, 40, 50 या 60 सेकंड चुनें। डिफ़ॉल्ट 30 सेकंड है। हर टाइमफ़्रेम की सेटिंग अलग हो सकती है।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "क्या स्क्रीन लॉक होने पर भी आवाज़ आएगी?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "सिर्फ़ Android पर। सूचनाओं की अनुमति दें और ‘बैकग्राउंड में चलाएँ’ चालू करें। बैटरी बचाने की सेटिंग से आवाज़ देर से आ सकती है। iPhone और iPad पर ऐप खुला और स्क्रीन चालू रखें।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "क्या सिर्फ़ बाज़ार खुला होने पर अलर्ट मिल सकता है?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हाँ। भारतीय शेयर बाज़ार का वह विकल्प चुनें जो आपके चार्ट से मेल खाता हो। सूचनाएँ सिर्फ़ ट्रेडिंग के समय के लिए रखें। शेयर, फ़ॉरेक्स और क्रिप्टो के लिए अलग प्रोफ़ाइल सहेज सकते हैं।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "टाइमर का समय चार्ट से अलग क्यों है?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "बाज़ार, समय क्षेत्र, ट्रेडिंग का समय और कैंडल की शुरुआत चार्ट से मिलाएँ। छुट्टियों और समय से पहले बाज़ार बंद होने पर सेटिंग अपने आप नहीं बदलती।"
+              }
+            }
+          ]
         }
       ]
     }
-  ]
-}</script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PELSTPYCRK"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-PELSTPYCRK');
   </script>
-  <script defer src="../js/locale-lp.js"></script>
+  <script defer="" src="../js/clock-1017.js"></script>
+  <script>
+    if (location.hostname === 'hinomaru-labs.com') {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){window.dataLayer.push(arguments)}
+      gtag('js', new Date());
+      gtag('config', 'G-PELSTPYCRK');
+      const tag = document.createElement('script');
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-PELSTPYCRK';
+      document.head.append(tag);
+    }
+  </script>
+<link rel="preload" href="../fonts/noto-sans-devanagari.woff2" as="font" type="font/woff2" crossorigin="">
 </head>
-<body>
-  <a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="wordmark" href="#top" lang="en">Trader <span>Timer</span></a>
-      <nav class="main-nav" id="main-nav" aria-label="मुख्य नेविगेशन"><a href="#features">सुविधाएँ</a>
-<a href="#how">इस्तेमाल कैसे करें</a>
-<a href="#faq">सवाल-जवाब</a></nav>
-      <details class="language-menu"><summary aria-label="भाषा चुनें: हिन्दी">हिन्दी</summary><ul><li><a href="/trader-timer/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/trader-timer/en/" lang="en" hreflang="en">English</a></li><li><a href="/trader-timer/zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/trader-timer/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="/trader-timer/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/trader-timer/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/trader-timer/hi/" lang="hi-IN" hreflang="hi-IN" aria-current="page">हिन्दी</a></li></ul></details>
-      <button class="menu-toggle" type="button" aria-label="नेविगेशन खोलें" aria-controls="main-nav" aria-expanded="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
-    </div>
+<body id="top">
+  <header>
+    <a class="brand" href="#top"><img src="../images/trader-timer-app-icon.webp" alt="" width="44" height="44">Trader Timer</a>
+    <nav aria-label="मुख्य मेन्यू">
+      <a href="#themes">थीम</a><a href="#features">इस्तेमाल</a><a href="#background">स्क्रीन बंद</a><a href="#faq">आम सवाल</a>
+    </nav>
+    <details class="languages">
+      <summary aria-label="भाषा चुनें"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4.5" ry="10"></ellipse><path d="M2 12h20"></path></svg><span>हिन्दी</span></summary>
+      <div><a href="../" lang="ja">日本語</a><a href="../en/" lang="en">English</a><a href="../zh-Hans/" lang="zh-Hans">简体中文</a><a href="../zh-Hant/" lang="zh-Hant">繁體中文</a><a href="../ko/" lang="ko">한국어</a><a href="../pt-BR/" lang="pt-BR">Português (BR)</a><a href="../hi/" lang="hi-IN" aria-current="page">हिन्दी</a></div>
+    </details>
+    <a class="get" href="#download">डाउनलोड<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.7" aria-hidden="true"><path d="M12 2v15m-7-7 7 7 7-7M3 21h18"></path></svg></a>
   </header>
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title"><div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1 id="hero-title"><span>चार्ट पर फ़ोकस करें।</span><span class="accent">काउंटडाउन सुनें।</span></h1>
-        <p class="hero-lead">1, 5, 15 मिनट या अपने चुने हुए अंतराल के लिए ट्रेडिंग टाइमर। आख़िरी सेकंड की गिनती हिंदी में सुनें, ताकि बार-बार घड़ी देखे बिना चार्ट पर ध्यान दे सकें।</p>
-        <div class="store-links">
-      <a class="apple" href="https://apps.apple.com/in/app/trader-timer/id6782052104?l=hi" aria-label="App Store से Trader Timer डाउनलोड करें"><img src="../images/badges/app-store-hi.svg" width="156" height="52" alt="App Store से डाउनलोड करें"></a>
-      <a class="google" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer&amp;hl=hi&amp;gl=IN" aria-label="Google Play से Trader Timer डाउनलोड करें"><img src="../images/badges/google-play-hi.png" width="176" height="68" alt="Google Play पर पाएँ"></a>
-    </div>
-        <p class="availability">डाउनलोड मुफ़्त है। ऐप खुलते समय के विज्ञापन हटाने के लिए एक बार खरीदारी का विकल्प है।</p>
-        <div class="voice-preview">
-          <audio id="countdown-preview" controls preload="none" aria-label="काउंटडाउन सुनें · 5 सेकंड"><source src="../audio/countdown-hi.mp3" type="audio/mpeg"><a href="../audio/countdown-hi.mp3">ऑडियो फ़ाइल खोलें</a></audio>
-          <button class="voice-preview__button" type="button" aria-controls="countdown-preview" aria-pressed="false" data-play-label="काउंटडाउन सुनें · 5 सेकंड" data-pause-label="आवाज़ रोकें" data-error-label="आवाज़ नहीं चल सकी। ऑडियो फ़ाइल खोलें।" hidden>काउंटडाउन सुनें · 5 सेकंड</button>
-          <span class="voice-preview__note">ऐप की असली हिंदी आवाज़।</span>
-          <span class="voice-preview__error" role="status" data-audio-status></span>
-          <a class="voice-preview__fallback" href="../audio/countdown-hi.mp3" hidden>ऑडियो फ़ाइल खोलें</a>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title">चार्ट पर नज़र रखें।<br><em>उलटी गिनती सुनें।</em></h1>
+        <p>1, 5 और 15 मिनट की कैंडल एक साथ देखें।<br>कैंडल बंद होने से पहले बचे सेकंड सुनें।</p>
+        <div class="stores">
+          <a href="https://apps.apple.com/in/app/trader-timer/id6782052104?l=hi"><img src="../images/badges/app-store-hi.svg" width="109" height="40" alt="App Store से डाउनलोड करें"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer&amp;hl=hi"><img src="../images/badges/google-play-hi.png" width="646" height="250" alt="Google Play से पाएं"></a>
+        </div>
+        <p class="availability">iPhone・iPad・Android <span>मुफ़्त · ऐप में खरीदारी</span></p>
+        <div class="sample">
+          <button class="listen" type="button" hidden="" data-stop="आवाज़ रोकें" data-remaining="% सेकंड" data-close="समय पूरा"><i aria-hidden="true"></i><span>आखिरी 5 सेकंड सुनें</span><strong aria-hidden="true" hidden=""></strong>
+            <span class="wave" aria-hidden="true"><b style="height:12%"></b><b style="height:16%"></b><b style="height:18%"></b><b style="height:20%"></b><b style="height:35%"></b><b style="height:62%"></b><b style="height:100%"></b><b style="height:73%"></b><b style="height:43%"></b><b style="height:22%"></b><b style="height:31%"></b><b style="height:52%"></b><b style="height:39%"></b><b style="height:22%"></b><b style="height:16%"></b><b style="height:14%"></b><b style="height:9%"></b><b style="height:8%"></b></span>
+          </button>
+          <audio preload="none" controls="" src="../audio/clock-hi.mp3" aria-label="पाँच से एक तक गिनती और कैंडल बंद होने का अलर्ट"></audio>
         </div>
       </div>
-      <figure class="hero-visual"><img src="../images/hi-IN/hero-phone-v3.webp" width="1086" height="1448" alt="छह काउंटडाउन टाइमर के साथ Trader Timer की हिंदी स्क्रीन दिखाता स्मार्टफ़ोन।" fetchpriority="high" decoding="async"></figure>
-    </div></section>
-    <section class="features" id="features" aria-labelledby="features-title"><div class="wrap">
-      <h2 class="section-title" id="features-title">घड़ी पर कम नज़र। चार्ट पर ज़्यादा ध्यान।</h2>
-      <div class="feature-grid"><article class="feature">
-      <div class="feature-copy"><span class="feature-number" aria-hidden="true">01</span>
-      <h3>एक साथ कई अंतराल</h3><p>1, 5, 15 मिनट या अपनी पसंद का अंतराल चुनें। एक ही स्क्रीन पर कई टाइमर देखें।</p></div>
-      <div class="phone"><img src="../images/hi-IN/02_intervals.webp" width="720" height="1279" alt="Trader Timer में घंटे, मिनट और सेकंड के अंतराल की हिंदी सेटिंग।" loading="lazy" decoding="async"></div>
-    </article>
-<article class="feature">
-      <div class="feature-copy"><span class="feature-number" aria-hidden="true">02</span>
-      <h3>आख़िरी सेकंड हिंदी में सुनें</h3><p>आवाज़ कब शुरू हो, यह चुनें। बाकी समय सुनते हुए नज़र चार्ट पर रखें।</p></div>
-      <div class="phone"><img src="../images/hi-IN/03_voice.webp" width="720" height="1279" alt="Trader Timer में हिंदी आवाज़ में उलटी गिनती की सेटिंग।" loading="lazy" decoding="async"></div>
-    </article>
-<article class="feature">
-      <div class="feature-copy"><span class="feature-number" aria-hidden="true">03</span>
-      <h3>सेटिंग दोबारा करने से बचें</h3><p>शेयर, फ़ॉरेक्स और क्रिप्टो की सेटिंग अलग सहेजें। प्रोफ़ाइल बदलें, अलर्ट दोबारा सेट न करें।</p></div>
-      <div class="phone"><img src="../images/hi-IN/04_profiles.webp" width="720" height="1279" alt="Trader Timer में अपनी सेटिंग व्यवस्थित रखने के लिए हिंदी प्रोफ़ाइल सूची।" loading="lazy" decoding="async"></div>
-    </article></div>
-    </div></section>
-    <section class="how" id="how" aria-labelledby="how-title"><div class="wrap">
-      <h2 id="how-title">तीन चरणों में, अपनी पसंद से।</h2><ol class="steps"><li><div><h3>प्रोफ़ाइल चुनें।</h3><p>मौजूदा प्रोफ़ाइल इस्तेमाल करें या अपने बाज़ार के लिए नई बनाएँ।</p></div></li><li><div><h3>अंतराल सेट करें।</h3><p>समय, अलर्ट की आवाज़ और काउंटडाउन शुरू होने का समय चुनें।</p></div></li><li><div><h3>घड़ी खोलें।</h3><p>अपने प्लेटफ़ॉर्म पर चार्ट देखें और Trader Timer के अलर्ट सुनें।</p></div></li></ol>
-      <div class="use-example"><h3>उदाहरण: 5 मिनट का चार्ट।</h3><p>5 मिनट का अंतराल चुनें और आख़िरी 10 सेकंड के लिए आवाज़ में गिनती चालू करें। चार्ट के साथ Trader Timer खुला रखें और तय समय पर गिनती सुनें।</p></div>
-    </div></section>
-    <section class="faq" id="faq" aria-labelledby="faq-title"><div class="wrap faq-grid">
-      <div class="faq-intro"><h2 class="section-title" id="faq-title">अक्सर पूछे जाने वाले सवाल।</h2><p>शुरू करने से पहले, ज़रूरी बातें।</p></div>
-      <div class="faq-list"><details class="faq-item" open><summary>क्या उलटी गिनती हिंदी में सुन सकते हैं?</summary><p>हाँ। ऐप का इंटरफ़ेस और आवाज़ में उलटी गिनती हिंदी में उपलब्ध हैं। आप चुन सकते हैं कि कितने सेकंड पहले गिनती शुरू हो।</p></details>
-<details class="faq-item"><summary>क्या इसे 1, 5 और 15 मिनट के कैंडल चार्ट के साथ इस्तेमाल कर सकते हैं?</summary><p>हाँ। अपने चार्ट के हिसाब से 1, 5, 15 मिनट या अपनी पसंद का अंतराल सेट करें। Trader Timer तय किए गए समय की उलटी गिनती दिखाता है। यह आपके ब्रोकर से नहीं जुड़ता और कीमतें नहीं लेता।</p></details>
-<details class="faq-item"><summary>क्या ऐप मुफ़्त है?</summary><p>हाँ। ऐप मुफ़्त में डाउनलोड कर सकते हैं। ऐप खुलते समय विज्ञापन दिखाए जा सकते हैं। इन्हें हटाने के लिए एक बार खरीदारी का विकल्प है। कीमत स्टोर में दिखाई जाती है।</p></details>
-<details class="faq-item"><summary>क्या अलर्ट बैकग्राउंड में चलते हैं?</summary><p>Android पर दूसरे ऐप इस्तेमाल करते समय या स्क्रीन बंद होने पर अलर्ट सुनने के लिए बैकग्राउंड में चलाने का विकल्प चालू करें। बैटरी बचत की सेटिंग से अलर्ट में देरी हो सकती है। iPhone पर अलर्ट इस्तेमाल करते समय ऐप खुला रखें।</p></details>
-<details class="faq-item"><summary>क्या Trader Timer खरीदने या बेचने के संकेत देता है?</summary><p>नहीं। Trader Timer समय के अंतराल पर नज़र रखने का ऐप है। यह कीमतों का विश्लेषण नहीं करता और कोई ट्रेड नहीं करता।</p></details></div>
-    </div></section>
-    <section class="download" id="download" aria-labelledby="download-title"><div class="wrap download-grid">
-      <div><h2 id="download-title">अगले ट्रेडिंग सेशन में आज़माएँ।</h2><p>iPhone या Android पर मुफ़्त डाउनलोड करें और अपना पहला अंतराल सेट करें।</p></div><div class="store-links">
-      <a class="apple" href="https://apps.apple.com/in/app/trader-timer/id6782052104?l=hi" aria-label="App Store से Trader Timer डाउनलोड करें"><img src="../images/badges/app-store-hi.svg" width="156" height="52" alt="App Store से डाउनलोड करें"></a>
-      <a class="google" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer&amp;hl=hi&amp;gl=IN" aria-label="Google Play से Trader Timer डाउनलोड करें"><img src="../images/badges/google-play-hi.png" width="176" height="68" alt="Google Play पर पाएँ"></a>
-    </div>
-    </div></section>
+      <div class="hero-phone"><div class="device cockpit"><img width="740" height="1531" src="../images/clock-1017/hi/cockpit.webp" alt="मीटर पर 1, 5 और 15 मिनट की कैंडल का बचा समय और बंद होने का समय" fetchpriority="high"></div></div>
+    </section>
+    <section class="row themes" id="themes" aria-labelledby="themes-title">
+      <h2 id="themes-title">तीन मुफ़्त थीम</h2>
+      <p>सेटिंग में अपनी पसंद की थीम चुनें। <br>फ़ोन घुमाने पर भी वही थीम दिखेगी।</p>
+      <div class="theme-gallery">
+        <figure>
+          <a class="device standard" href="../images/clock-1017/hi/standard.webp" aria-label="स्टैंडर्ड की स्क्रीन बड़ी करें"><img width="740" height="1531" src="../images/clock-1017/hi/standard.webp" alt="1, 5, 15 और 30 मिनट की कैंडल के गोल टाइमर" loading="lazy"></a>
+          <figcaption><h3>स्टैंडर्ड</h3><p>कई गोल टाइमर<br>एक साथ</p></figcaption>
+        </figure>
+        <figure>
+          <a class="device cockpit" href="../images/clock-1017/hi/cockpit.webp" aria-label="कॉकपिट की स्क्रीन बड़ी करें"><img width="740" height="1531" src="../images/clock-1017/hi/cockpit.webp" alt="मीटर पर 1, 5 और 15 मिनट की कैंडल का बचा समय और बंद होने का समय" loading="lazy"></a>
+          <figcaption><h3>कॉकपिट</h3><p>बचा समय और<br>बंद होने का समय</p></figcaption>
+        </figure>
+        <figure>
+          <a class="device lane" href="../images/clock-1017/hi/lane.webp" aria-label="टाइम लेन की स्क्रीन बड़ी करें"><img width="740" height="1531" src="../images/clock-1017/hi/lane.webp" alt="रंगीन लाइनों से पता चलता है कि कौन सी कैंडल पहले बंद होगी" loading="lazy"></a>
+          <figcaption><h3>टाइम लेन</h3><p>अलग रंगों में<br>हर कैंडल की प्रगति</p></figcaption>
+        </figure>
+      </div>
+      <p class="zoom-hint"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="M15 15l6 6M6 10h8M10 6v8"></path></svg>बड़ा करने के लिए तस्वीर पर टैप करें</p>
+    </section>
+    <section class="row setup" id="features" aria-labelledby="how">
+      <h2 id="how">इस्तेमाल कैसे करें</h2>
+      <p>5 मिनट की कैंडल बंद होने से 5 सेकंड पहले उलटी गिनती शुरू करें।<br>हिन्दी में पहली बार ऐप खोलने पर भारतीय शेयर बाज़ार पहले से चुना है। इसके लिए सीधे <a href="#five-minute">चरण 2</a> पर जाएँ।</p>
+      <ol class="steps">
+        <li>
+          <h3>बाज़ार चुनें</h3>
+          <div class="detail market"><img src="../images/clock-1017/hi/market.webp" alt="भारतीय शेयर बाज़ार के लिए NSE का बिना CAS वाला विकल्प चुना गया है" width="740" height="1531" loading="lazy"></div>
+          <p>घड़ी के ऊपर बाईं ओर प्रोफ़ाइल के नाम पर टैप करें। पेंसिल दबाकर ‘बदलें’ चुनें। बाज़ार चुनें, ‘यह सेटिंग इस्तेमाल करें’ दबाएँ और सहेजें।</p>
+        </li>
+        <li id="five-minute" tabindex="-1">
+          <h3>5 मिनट का टाइमर खोलें</h3>
+          <div class="detail interval"><img src="../images/clock-1017/hi/alert.webp" alt="भारतीय समय के अनुसार 5 मिनट के अंतराल वाला अलर्ट" width="740" height="1531" loading="lazy"></div>
+          <p>घड़ी पर ‘5 मिनट’ चुनें। फ़ुल स्क्रीन में मेन्यू के लिए एक बार टैप करें। टाइमर न हो तो ‘अलर्ट जोड़ें’ चुनकर अंतराल 5 मिनट रखें।</p>
+        </li>
+        <li>
+          <h3>5 सेकंड पहले शुरू करें</h3>
+          <div class="detail countdown"><img src="../images/clock-1017/hi/alert.webp" alt="आवाज़ में सूचना और उलटी गिनती चालू हैं। शुरुआत 5 सेकंड पहले होती है।" width="740" height="1531" loading="lazy"></div>
+          <p>‘आवाज़ में सूचना’ और ‘उलटी गिनती’ चालू करें। शुरुआत का समय 30 की जगह 5 सेकंड रखें। ‘आवाज़ जाँचें’ पर टैप करें और सेटिंग सहेजें।</p>
+        </li>
+      </ol>
+    </section>
+    <section class="row background" id="background" aria-labelledby="background-title">
+      <div>
+        <h2 id="background-title"><span>सिर्फ़ Android पर</span>स्क्रीन बंद हो,<br>तब भी अलर्ट सुनें।</h2>
+        <p>दूसरे ऐप में चार्ट देखते समय या स्क्रीन बंद होने पर भी उलटी गिनती और कैंडल बंद होने का अलर्ट सुन सकते हैं।</p>
+      </div>
+      <div>
+        <div class="android-settings"><img src="../images/clock-1017/hi/android-settings.webp" width="796" height="1560" alt="Android की सेटिंग में बैकग्राउंड में चलाना चालू है" loading="lazy"></div>
+        <p>Trader Timer को सूचनाएँ भेजने की अनुमति दें। सेटिंग में ‘संचालन’ के तहत ‘बैकग्राउंड में चलाएँ’ चालू करें। हाल के ऐप्स की सूची से ऐप हटाने पर टाइमर रुक जाएगा।</p>
+      </div>
+      <p class="ios-note"><strong>iPhone और iPad</strong> पर Trader Timer खुला रखें और स्क्रीन चालू रखें। स्क्रीन अपने आप लॉक न हो, इसके लिए सेटिंग में ‘स्क्रीन चालू रखें’ चुनें।</p>
+    </section>
+    <section class="row faq" id="faq" aria-labelledby="questions">
+      <h2 id="questions">आम सवाल</h2>
+      <div>
+        <details><summary>क्या Trader Timer मुफ़्त है?</summary><p>हाँ। आवाज़ में उलटी गिनती और तीनों थीम मुफ़्त हैं। ऐप खोलते समय दिखने वाला विज्ञापन हटाने के लिए ऐप में खरीदारी कर सकते हैं।</p></details>
+        <details><summary>क्या ब्रोकर या चार्ट ऐप से जोड़ना ज़रूरी है?</summary><p>नहीं। Trader Timer बाज़ार के समय और चुने हुए अंतराल से कैंडल बंद होने का समय निकालता है। इसमें भाव या खरीदने और बेचने के संकेत नहीं मिलते।</p></details>
+        <details><summary>5 मिनट की कैंडल बंद होने में कितना समय बाकी है?</summary><p>अगर शुरुआत 9:15 पर हुई, तो 10:06:48 पर अगले बंद होने के समय 10:10 तक 3 मिनट 12 सेकंड बचेंगे। एक साथ कई टाइमफ़्रेम देखें और अंतराल सेकंड, मिनट या घंटों में तय करें।</p></details>
+        <details><summary>सिर्फ़ 5 मिनट का अलर्ट कैसे सुनूँ?</summary><p>5 मिनट के अलर्ट में आवाज़ में सूचना और उलटी गिनती चालू रखें। बाकी अलर्ट में दोनों बंद करें और ध्वनि के लिए ‘कोई नहीं’ चुनें। उनके टाइमर दिखते रहेंगे।</p></details>
+        <details><summary>कितने सेकंड पहले गिनती शुरू कर सकते हैं?</summary><p>5 मिनट की कैंडल के लिए 1 से 5 सेकंड या 10, 20, 30, 40, 50 या 60 सेकंड चुनें। डिफ़ॉल्ट 30 सेकंड है। हर टाइमफ़्रेम की सेटिंग अलग हो सकती है।</p></details>
+        <details><summary>क्या स्क्रीन लॉक होने पर भी आवाज़ आएगी?</summary><p>सिर्फ़ Android पर। सूचनाओं की अनुमति दें और ‘बैकग्राउंड में चलाएँ’ चालू करें। बैटरी बचाने की सेटिंग से आवाज़ देर से आ सकती है। iPhone और iPad पर ऐप खुला और स्क्रीन चालू रखें।</p></details>
+        <details><summary>क्या सिर्फ़ बाज़ार खुला होने पर अलर्ट मिल सकता है?</summary><p>हाँ। भारतीय शेयर बाज़ार का वह विकल्प चुनें जो आपके चार्ट से मेल खाता हो। सूचनाएँ सिर्फ़ ट्रेडिंग के समय के लिए रखें। शेयर, फ़ॉरेक्स और क्रिप्टो के लिए अलग प्रोफ़ाइल सहेज सकते हैं।</p></details>
+        <details><summary>टाइमर का समय चार्ट से अलग क्यों है?</summary><p>बाज़ार, समय क्षेत्र, ट्रेडिंग का समय और कैंडल की शुरुआत चार्ट से मिलाएँ। छुट्टियों और समय से पहले बाज़ार बंद होने पर सेटिंग अपने आप नहीं बदलती।</p></details>
+      </div>
+    </section>
+    <section class="row download" id="download" aria-labelledby="download-title">
+      <div><h2 id="download-title">Trader Timer डाउनलोड करें</h2><p>iPhone · iPad · Android — मुफ़्त · ऐप में खरीदारी</p></div>
+      <div class="stores">
+          <a href="https://apps.apple.com/in/app/trader-timer/id6782052104?l=hi"><img src="../images/badges/app-store-hi.svg" width="109" height="40" alt="App Store से डाउनलोड करें"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tradertimer&amp;hl=hi"><img src="../images/badges/google-play-hi.png" width="646" height="250" alt="Google Play से पाएं"></a>
+        </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="wrap">
-    <div class="footer-top"><div class="footer-brand"><img src="../images/trader-timer-app-icon.webp" width="44" height="44" alt="" loading="lazy"><div><strong lang="en">Trader Timer</strong><a href="/" lang="en">Hinomaru Labs</a></div></div><div class="footer-links"><a href="/privacy.html">गोपनीयता</a><a href="/support.html">सहायता</a></div></div>
-    <nav class="footer-languages" aria-label="भाषा चुनें"><a href="/trader-timer/" lang="ja" hreflang="ja">日本語</a>
-<a href="/trader-timer/en/" lang="en" hreflang="en">English</a>
-<a href="/trader-timer/zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
-<a href="/trader-timer/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
-<a href="/trader-timer/ko/" lang="ko" hreflang="ko">한국어</a>
-<a href="/trader-timer/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (BR)</a>
-<a href="/trader-timer/hi/" lang="hi-IN" hreflang="hi-IN" aria-current="page">हिन्दी</a></nav>
-  </div></footer>
-</body>
-</html>
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head">
+      <h2 id="viewer-title" aria-live="polite"></h2>
+      <form method="dialog"><button aria-label="बंद करें" autofocus="">×</button></form>
+    </div>
+    <img src="../images/clock-1017/hi/standard.webp" loading="lazy" alt="" width="740" height="1531">
+    <div class="viewer-controls">
+      <button type="button" data-move="-1">‹ पिछला</button>
+      <span></span>
+      <button type="button" data-move="1"> अगला ›</button>
+    </div>
+  </dialog>
+  <footer>
+    <a href="https://hinomaru-labs.com/">© Hinomaru Labs</a>
+    <a href="https://hinomaru-labs.com/support.html">सहायता</a>
+    <a href="https://sites.google.com/view/hinomaru-labs-tt-terms/%E3%83%9B%E3%83%BC%E3%83%A0">उपयोग की शर्तें</a>
+    <a href="https://hinomaru-labs.com/privacy.html">गोपनीयता नीति</a>
+    <a class="to-top" href="#top">ऊपर जाएँ ↑</a>
+  </footer>
+
+
+</body></html>
