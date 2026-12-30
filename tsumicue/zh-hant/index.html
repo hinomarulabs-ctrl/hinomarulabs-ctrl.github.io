@@ -35,7 +35,7 @@
       "alternateName": "Tsumicue",
       "description": "用家裡的積木陪孩子蓋房子、組火車或搭城堡。Tsumicue 列出需要的積木，並用可旋轉的 3D 模型和語音提示，一步步告訴你每塊積木要放哪裡。",
       "applicationCategory": "EducationalApplication",
-      "operatingSystem": "Android",
+      "operatingSystem": ["iOS", "iPadOS", "Android"],
       "inLanguage": [
         "ja",
         "en",
@@ -43,7 +43,7 @@
         "zh-Hant",
         "hi"
       ],
-      "installUrl": "https://play.google.com/store/apps/details?id=com.hinomarulabs.tsumiki&hl=zh-TW",
+      "installUrl": ["https://apps.apple.com/tw/app/id6838206521", "https://play.google.com/store/apps/details?id=com.hinomarulabs.tsumiki&hl=zh-TW"],
       "offers": {
         "@type": "Offer",
         "price": 0
@@ -66,7 +66,7 @@
       </a>
       <nav class="site-nav" aria-label="主要選單">
         <a href="#guide">怎麼玩</a>
-        <a class="header-store-link" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tsumiki&amp;hl=zh-TW">Google Play</a>
+        <a class="header-store-link" href="#download">下載</a>
         <details class="language-menu">
           <summary aria-label="繁體中文 · 切換語言">繁體中文</summary>
           <ul>
@@ -91,10 +91,13 @@
           </h1>
           <p>Tsumicue 是親子一起玩的積木組裝指南。用家裡的積木蓋房子、組火車或搭城堡，下一塊要用哪個、放哪裡，看 3D 模型就知道。</p>
           <div class="store-action">
+            <a class="store-link" href="https://apps.apple.com/tw/app/id6838206521">
+              <img src="../assets/app-store-zh-hant.svg" width="109" height="40" alt="在 App Store 下載">
+            </a>
             <a class="store-link" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tsumiki&amp;hl=zh-TW">
               <img src="../assets/google-play-badge-zh-hant.png" width="478" height="142" alt="在 Google Play 下載">
             </a>
-            <span class="store-note">Android 免費下載</span>
+            <span class="store-note">支援 iPhone、iPad 和 Android，免費下載</span>
           </div>
         </div>
         <img
@@ -170,12 +173,17 @@
       </div>
     </section>
 
-    <section class="download" aria-labelledby="download-title">
+    <section class="download" id="download" aria-labelledby="download-title">
       <div class="container download-inner">
         <h2 id="download-title"><span>下一個造型，</span><wbr><span>和孩子一起搭。</span></h2>
-        <a class="store-link" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tsumiki&amp;hl=zh-TW">
-          <img src="../assets/google-play-badge-zh-hant.png" width="478" height="142" alt="在 Google Play 下載">
-        </a>
+        <div class="store-action">
+          <a class="store-link" href="https://apps.apple.com/tw/app/id6838206521">
+            <img src="../assets/app-store-zh-hant.svg" width="109" height="40" alt="在 App Store 下載">
+          </a>
+          <a class="store-link" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.tsumiki&amp;hl=zh-TW">
+            <img src="../assets/google-play-badge-zh-hant.png" width="478" height="142" alt="在 Google Play 下載">
+          </a>
+        </div>
       </div>
     </section>
   </main>

@@ -283,27 +283,33 @@ h1:lang(hi), h2:lang(hi), h3:lang(hi) {
 }
 
 .store-link {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
   flex: none;
-  width: clamp(11.5rem, 17vw, 16.5rem);
+  min-height: 44px;
   max-width: 100%;
-  padding-inline: 1rem;
-  margin-inline: -1rem;
 }
 
 .store-link img {
-  width: 100%;
-  height: auto;
+  height: 44px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+:lang(hi) .store-link img[src*="google-play-badge"] {
+  height: 57px;
 }
 
 .store-action {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: .75rem 1.25rem;
+  gap: .5rem .75rem;
 }
 
 .store-note {
+  flex-basis: 100%;
   color: var(--text);
   font-size: .875rem;
   font-weight: 650;
@@ -558,6 +564,10 @@ h1:lang(hi), h2:lang(hi), h3:lang(hi) {
   .download-inner {
     flex-direction: column;
     text-align: center;
+  }
+
+  .download .store-action {
+    justify-content: center;
   }
 
   .download h2 {
