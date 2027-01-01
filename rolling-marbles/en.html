@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Rolling Marbles: Rail Puzzle | Free marble logic game</title>
+<meta content="Guide each marble to its matching hole in Rolling Marbles: Rail Puzzle. Play 3 puzzles in your browser, then try all 120 offline in the free Android game." name="description"/>
+<meta content="#fff3c1" name="theme-color"/>
+<meta content="max-image-preview:large" name="robots"/>
+<link href="https://hinomaru-labs.com/rolling-marbles/en.html" rel="canonical"/>
+<link href="./assets/favicon.webp" rel="icon" type="image/webp"/>
+<link href="./assets/icon.png" rel="apple-touch-icon"/>
+<meta content="Hinomaru Labs" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="website" property="og:type"/>
+<meta content="Rolling Marbles: Rail Puzzle | Free marble logic game" property="og:title"/>
+<meta content="Guide each marble to its matching hole in Rolling Marbles: Rail Puzzle. Play 3 puzzles in your browser, then try all 120 offline in the free Android game." property="og:description"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/en.html" property="og:url"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/assets/share-en.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Crossed tracks guide the red heart to the right and the blue star to the left." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link as="image" href="./assets/toy.webp" media="(width &gt; 700px)" rel="preload"/>
+<link as="image" href="./assets/toy-small.webp" media="(max-width:700px)" rel="preload"/>
+<link href="./style.css" rel="stylesheet"/>
+<script defer="" src="./game.js"></script>
+<script defer="" src="./marbles.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hinomaru-labs.com/#organization","name":"Hinomaru Labs","url":"https://hinomaru-labs.com/"},{"@type":"WebPage","@id":"https://hinomaru-labs.com/rolling-marbles/en.html#page","url":"https://hinomaru-labs.com/rolling-marbles/en.html","name":"Rolling Marbles: Rail Puzzle | Free marble logic game","inLanguage":"en","mainEntity":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://hinomaru-labs.com/rolling-marbles/assets/share-en.jpg","width":1200,"height":630},"hasPart":{"@id":"https://hinomaru-labs.com/rolling-marbles/en.html#try"},"description":"Guide each marble to its matching hole in Rolling Marbles: Rail Puzzle. Play 3 puzzles in your browser, then try all 120 offline in the free Android game."},{"@type":["MobileApplication","VideoGame"],"@id":"https://hinomaru-labs.com/rolling-marbles/#game","name":"Rolling Marbles: Rail Puzzle","alternateName":"ずらして！レールパズル","url":"https://hinomaru-labs.com/rolling-marbles/en.html","image":"https://hinomaru-labs.com/rolling-marbles/assets/icon.png","description":"Guide each marble to its matching hole in Rolling Marbles: Rail Puzzle. Play 3 puzzles in your browser, then try all 120 offline in the free Android game.","applicationCategory":"GameApplication","genre":"Marble puzzle","playMode":"https://schema.org/SinglePlayer","isAccessibleForFree":true,"author":{"@id":"https://hinomaru-labs.com/#organization"},"inLanguage":["ja","en","ko","zh-Hans","zh-Hant","es","pt-BR","de","id"],"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"operatingSystem":"Android","downloadUrl":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"},"screenshot":["https://hinomaru-labs.com/rolling-marbles/assets/en-0.webp","https://hinomaru-labs.com/rolling-marbles/assets/en-1.webp","https://hinomaru-labs.com/rolling-marbles/assets/en-2.webp"]},{"@type":"WebPageElement","@id":"https://hinomaru-labs.com/rolling-marbles/en.html#try","name":"Play 3 puzzles here","description":"Try three puzzles here to play Easy 1, Easy 2 and Medium 1. You’ll learn to tap, slide and pass a flag. Browser progress doesn't carry over to the app.","about":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"inLanguage":"en"}]}</script>
+<link href="https://hinomaru-labs.com/rolling-marbles/" hreflang="ja" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="en" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/ko.html" hreflang="ko" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hans.html" hreflang="zh-Hans" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hant.html" hreflang="zh-Hant" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/es.html" hreflang="es" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/pt-br.html" hreflang="pt-BR" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/de.html" hreflang="de" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/id.html" hreflang="id" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="x-default" rel="alternate"/><link href="./global.css" rel="stylesheet"/><script id="messages" type="application/json">{"board":["Slide left","Slide right","Cross the tracks","Cross the upper tracks","Cross the lower tracks","Marbles from left","Holes from left","The heart flag is in the middle, below the top bridge."],"names":["heart","star","moon"],"demo":"Puzzle","source":["Easy Level 1","Easy Level 2","Medium Level 1"],"how":["Tap the green bridge to cross the tracks.","Tap the arrow to move the bridge one lane to the right.","Get the heart marble past the flag in the middle."],"hint":["Heart to the right, star to the left.","Swap the paths of the star and the moon.","Pass the heart flag and match all three holes."],"objective":["Tap Roll. Each marble needs to land in the hole with its symbol.","Two bridges. Which paths need to cross for everyone to get home?"],"tip":["Two Easy puzzles and one Medium puzzle, right here in your browser. No install needed.","You can also drag the bridge sideways. Tap the bridge itself to switch between straight and crossed tracks.","Slide the upper bridge or tap either bridge to change its tracks. A check mark appears when the heart passes its flag."],"end":"Next up, <br>four marbles.","roll":"Roll","edit":"Edit route","move":["Bridge","Upper bridge","Lower bridge","Tracks crossed","Tracks straight"],"won":["Perfect match! Now try three marbles.","Nice! A flag is up next.","Flag passed. All three puzzles solved!","Puzzle 2","Puzzle 3","Results"],"miss":["The holes match, but the heart missed its flag. Cross the two left lanes on the upper bridge.","The heart missed its flag. Cross the two tracks on the left at the top.","Tap the green bridge to cross the tracks.","Slide the bridge right and cross the star and moon tracks.","Flag passed! Straighten the lower tracks."],"pause":"Pause animation","resume":"Play animation"}</script><meta content="ja_JP" property="og:locale:alternate"/><meta content="ko_KR" property="og:locale:alternate"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="zh_TW" property="og:locale:alternate"/><meta content="es_ES" property="og:locale:alternate"/><meta content="pt_BR" property="og:locale:alternate"/><meta content="de_DE" property="og:locale:alternate"/><meta content="id_ID" property="og:locale:alternate"/><script defer="" src="./language.js"></script></head>
+<body>
+<a class="skip" href="#try">Skip to the demo</a>
+<div class="sun" id="top">
+<header class="wrap">
+<a class="brand" href="#top"><img alt="" height="56" src="./assets/icon.webp" width="56"/>Rolling Marbles</a>
+<nav aria-label="Main menu"><a href="#try">How to play</a><a href="#levels">Levels</a><a href="#faq">FAQ</a></nav>
+<details class="languages"><summary aria-label="Language · English" title="Language"><svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4.6" ry="10"></ellipse><path d="M2 12h20"></path></svg><span>EN</span></summary><div><a href="./index.html" hreflang="ja" lang="ja">日本語</a><a aria-current="page" href="./en.html" hreflang="en" lang="en">English</a><a href="./ko.html" hreflang="ko" lang="ko">한국어</a><a href="./zh-hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="./zh-hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="./es.html" hreflang="es" lang="es">Español</a><a href="./pt-br.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="./de.html" hreflang="de" lang="de">Deutsch</a><a href="./id.html" hreflang="id" lang="id">Bahasa Indonesia</a></div></details><a class="download" href="#download"><svg aria-hidden="true" height="21" viewbox="0 0 24 24" width="21"><path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5"></path></svg>Download</a>
+</header>
+<div class="hero wrap">
+<div class="intro">
+<h1><span>Rolling Marbles:<i class="burst"></i></span> <span>Rail Puzzle</span></h1>
+<p>Shift the rails. Match the symbols.<br/>Can you solve all 120 puzzles?</p>
+</div>
+<div class="visual"><div class="diorama"><picture><source media="(max-width:700px)" srcset="./assets/toy-small.webp"/><img alt="Crossed tracks guide the red heart to the right and the blue star to the left." fetchpriority="high" height="1254" src="./assets/toy.webp" width="1254"/></picture>
+<canvas aria-hidden="true" height="1000" width="1000"></canvas>
+</div>
+<div aria-hidden="true" class="decor"><i></i><i></i><i></i><i></i><i></i></div>
+<button aria-label="Pause animation" class="motion" hidden="" title="Pause animation" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M8 5V19M16 5V19"></path></svg></button></div>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Get it on Google Play" height="250" src="./assets/google-play-badge-en.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>Coming soon</b></span></span>
+</div>
+</div>
+<div class="edge"><svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 1440 74"><path d="M0 45 Q146 -6 326 29 T623 28 T972 44 T1262 46 Q1375 18 1440 31 V74 H0Z"></path></svg></div>
+<a aria-label="Play 3 puzzles here" class="scroll" href="#try"><svg aria-hidden="true" height="16" viewbox="0 0 32 18" width="28"><path d="M3 3l13 12L29 3"></path></svg>Play 3 puzzles here</a>
+</div>
+<main>
+<section aria-labelledby="try-title" id="try">
+<div class="how wrap">
+<h2 id="try-title"><span>Ready to<i class="burst"></i></span> <br/>roll?</h2>
+<div class="guide">
+<div class="after-game" hidden=""><p>You crossed paths, moved bridges and picked up the flag.</p><p>Hard levels bring four marbles and two flags into play. Which pair would you swap first?</p><a class="textlink" href="#levels" id="see-hard">See a Hard puzzle <span>↓</span></a></div>
+<p class="steps"><span id="stepNo">Puzzle 1 / 3</span><span id="sourceLevel">Easy Level 1</span></p>
+<ol>
+<li><span id="instruction">Tap the green bridge to cross the tracks.</span></li>
+<li><span id="objective">Tap Roll. Each marble needs to land in the hole with its symbol.</span></li>
+</ol>
+<p class="tip" id="tip">Two Easy puzzles and one Medium puzzle, right here in your browser. No install needed.</p>
+</div>
+<div aria-label="Play 3 puzzles here" class="game" hidden="" role="group">
+<div class="board" role="group">
+<svg aria-hidden="true" class="rails" preserveaspectratio="none" viewbox="0 0 100 100">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="groove" x1="0" x2="0" y1="28" y2="75"><stop stop-color="#003831"></stop><stop offset=".5" stop-color="#007061"></stop><stop offset="1" stop-color="#004439"></stop></lineargradient>
+</defs>
+<g fill="none" id="paths" stroke="url(#groove)" stroke-linecap="round" stroke-width="8"></g>
+</svg>
+<button aria-label="Cross the tracks" aria-pressed="false" id="bridge" type="button"><span aria-hidden="true" class="finger"><svg viewbox="0 0 56 62"><path d="M20 36V11c0-7 10-7 10 0v15c1-6 9-6 10 0 3-4 8-2 8 3q7-1 6 8l-2 11q-1 11-13 11H28q-8 0-12-6L6 39c-5-6 2-12 7-8l7 6" fill="#fff6dc" stroke="#003e35" stroke-width="3.5"></path><path d="M10 8l3 4M4 20h6M36 11l4-5" stroke="#ff9500" stroke-width="4"></path></svg></span></button>
+<button aria-label="Slide right" hidden="" id="side" type="button">→</button>
+<button aria-label="Cross the lower tracks" aria-pressed="true" hidden="" id="lower" type="button"></button>
+<div aria-hidden="true" hidden="" id="flag"><i></i><span>♥</span></div>
+<div aria-hidden="true" class="goals"></div><div aria-hidden="true" class="balls"></div>
+</div>
+<div class="finish" hidden="">
+<h3 tabindex="-1">You did it!</h3>
+<p>Three puzzles solved. Keep playing in the app.</p>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Get it on Google Play" height="250" src="./assets/google-play-badge-en.png" width="646"/></a>
+<small>120 free puzzles · Contains ads</small>
+<button id="again" type="button">Play again</button>
+</div>
+<div class="controls"><button aria-label="Reset this puzzle" id="reset" type="button"><svg aria-hidden="true" viewbox="0 0 32 32"><path d="M26 12a11 11 0 1 0 0 9M26 4v8h-8"></path></svg></button><button id="roll" type="button">Roll</button></div>
+<p aria-atomic="true" id="result" role="status">Heart to the right, star to the left.</p>
+</div>
+<noscript><img alt="Easy level 3 with a heart, star, moon and two bridges" src="./assets/en-0.webp" width="260"/><p>Enable JavaScript to play the three puzzles.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="level-title" id="levels">
+<div class="wrap">
+<h2 id="level-title"><span>120 puzzles.</span> <span>Start anywhere.</span></h2>
+<div class="showcase">
+<div class="choice">
+<div aria-label="Choose a difficulty" class="switch" hidden="" role="group">
+<button aria-controls="easy" aria-pressed="false">Easy <small>30</small></button>
+<button aria-controls="medium" aria-pressed="true">Medium <small>60</small></button>
+<button aria-controls="hard" aria-pressed="false">Hard <small>30</small></button>
+</div>
+<div aria-live="polite" class="descriptions">
+<article id="easy"><h3>Switch two paths.</h3><p>30 Easy puzzles. Follow the heart from the top. Move one bridge and the star takes a different path too.</p></article>
+<article id="medium"><h3>Don't miss the flag.</h3><p>60 Medium puzzles. The heart has to pass its flag before it reaches the heart hole. Can you get the other two marbles home too?</p></article>
+<article id="hard"><h3>Work backwards.</h3><p>30 Hard puzzles. Four marbles, two flags and bridges you can't move. Start at the holes and trace the paths back up.</p></article>
+</div>
+<a class="textlink" href="#download">Play in the app <span>→</span></a>
+</div>
+<div class="phone">
+<img alt="Easy level 3 with a heart, star, moon and two bridges" height="1550" hidden="" loading="lazy" src="./assets/en-0.webp" width="780"/>
+<img alt="Medium level 1 with the heart flag in the middle lane" height="1550" loading="lazy" src="./assets/en-1.webp" width="780"/>
+<img alt="Hard level 30 with four marbles, two flags and seven bridges" height="1550" hidden="" loading="lazy" src="./assets/en-2.webp" width="780"/>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="feature-title" id="features">
+<h2 id="feature-title">A break at your own pace</h2>
+<div class="reasons wrap">
+<div><i aria-hidden="true"></i><div><h3>No timer</h3><p>Think it through. Try again as often as you like.</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>Play offline</h3><p>On a train or off the grid? Pick up where you left off.</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>All 120 are free</h3><p>Every level is open from the start, even the hardest ones.</p></div></div>
+</div>
+</section>
+<div aria-hidden="true" class="scroll-rail"><i>♥</i></div>
+<section aria-labelledby="faq-title" id="faq">
+<h2 id="faq-title">Frequently asked questions</h2>
+<details><summary>What is Rolling Marbles: Rail Puzzle?</summary><p>It's a single-player logic game. Tap green bridges to cross or straighten the tracks, then slide bridges with arrows sideways. Make every marble roll into the hole with its symbol.</p></details>
+<details><summary>Can I play without downloading the app?</summary><p><a href="#try">Try three puzzles here</a> to play Easy 1, Easy 2 and Medium 1. You’ll learn to tap, slide and pass a flag. Browser progress doesn't carry over to the app.</p></details>
+<details><summary>Is the entire game free?</summary><p>Yes. All 30 Easy, 60 Medium and 30 Hard puzzles are free. No account or in-app purchases. There are banner and app open ads. No app open ads appear for 24 hours after your first launch or after one is shown.</p></details>
+<details><summary>Can I play without Wi-Fi?</summary><p>Yes. Once installed, the app lets you play all 120 puzzles without internet access. It saves the bridge positions for each puzzle on your device.</p></details>
+<details><summary>Why didn't I win if all the holes match?</summary><p>Every flag is a required checkpoint. In the third demo puzzle, the heart marble must pass the heart flag before reaching its hole. With two flags, each must be passed by its matching marble.</p></details>
+<details><summary>How do hints work?</summary><p>Tap Hint to see which bridge to focus on. Next move shows what to do. You can also slow the marbles down in Settings.</p></details>
+<details><summary>Which devices and languages are supported?</summary><p>Get the game on Google Play for Android phones and tablets. The iPhone and iPad version is coming soon. Languages include English, Japanese, Korean, Simplified and Traditional Chinese, Spanish, Brazilian Portuguese, German and Indonesian.</p></details>
+</section>
+</main>
+<footer class="sun" id="download">
+<h2><img alt="" height="104" src="./assets/icon.webp" width="104"/><span>Rolling Marbles:<br/>Rail Puzzle</span></h2>
+<p>120 free puzzles · Contains ads</p>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Get it on Google Play" height="250" src="./assets/google-play-badge-en.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>Coming soon</b></span></span>
+</div>
+<div class="links"><a href="https://hinomaru-labs.com/en/">About us</a><a href="https://hinomaru-labs.com/support.html">Support</a><a href="https://hinomaru-labs.com/privacy.html">Privacy policy</a></div>
+<small>© Hinomaru Labs　/　Rolling Marbles: Rail Puzzle</small>
+</footer>
+</body>
+</html>

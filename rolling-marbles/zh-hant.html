@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Rolling Marbles: Rail Puzzle | 免費彈珠軌道益智遊戲</title>
+<meta content="輕點小橋切換軌道，左右滑動讓彈珠滾進圖案相同的洞。在瀏覽器免費試玩 3 關，再用 Android 版離線挑戰全部 120 關，沒有時間限制。" name="description"/>
+<meta content="#fff3c1" name="theme-color"/>
+<meta content="max-image-preview:large" name="robots"/>
+<link href="https://hinomaru-labs.com/rolling-marbles/zh-hant.html" rel="canonical"/>
+<link href="./assets/favicon.webp" rel="icon" type="image/webp"/>
+<link href="./assets/icon.png" rel="apple-touch-icon"/>
+<meta content="Hinomaru Labs" property="og:site_name"/>
+<meta content="zh_TW" property="og:locale"/>
+<meta content="website" property="og:type"/>
+<meta content="Rolling Marbles: Rail Puzzle | 免費彈珠軌道益智遊戲" property="og:title"/>
+<meta content="輕點小橋切換軌道，左右滑動讓彈珠滾進圖案相同的洞。在瀏覽器免費試玩 3 關，再用 Android 版離線挑戰全部 120 關，沒有時間限制。" property="og:description"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/zh-hant.html" property="og:url"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/assets/share-zh-Hant.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="軌道交叉後，紅色愛心滾向右邊，藍色星星滾向左邊。" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link as="image" href="./assets/toy.webp" media="(width &gt; 700px)" rel="preload"/>
+<link as="image" href="./assets/toy-small.webp" media="(max-width:700px)" rel="preload"/>
+<link href="./style.css" rel="stylesheet"/>
+<script defer="" src="./game.js"></script>
+<script defer="" src="./marbles.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hinomaru-labs.com/#organization","name":"Hinomaru Labs","url":"https://hinomaru-labs.com/"},{"@type":"WebPage","@id":"https://hinomaru-labs.com/rolling-marbles/zh-hant.html#page","url":"https://hinomaru-labs.com/rolling-marbles/zh-hant.html","name":"Rolling Marbles: Rail Puzzle | 免費彈珠軌道益智遊戲","inLanguage":"zh-Hant","mainEntity":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://hinomaru-labs.com/rolling-marbles/assets/share-zh-Hant.jpg","width":1200,"height":630},"hasPart":{"@id":"https://hinomaru-labs.com/rolling-marbles/zh-hant.html#try"},"description":"輕點小橋切換軌道，左右滑動讓彈珠滾進圖案相同的洞。在瀏覽器免費試玩 3 關，再用 Android 版離線挑戰全部 120 關，沒有時間限制。"},{"@type":["MobileApplication","VideoGame"],"@id":"https://hinomaru-labs.com/rolling-marbles/#game","name":"Rolling Marbles: Rail Puzzle","alternateName":"ずらして！レールパズル","url":"https://hinomaru-labs.com/rolling-marbles/zh-hant.html","image":"https://hinomaru-labs.com/rolling-marbles/assets/icon.png","description":"輕點小橋切換軌道，左右滑動讓彈珠滾進圖案相同的洞。在瀏覽器免費試玩 3 關，再用 Android 版離線挑戰全部 120 關，沒有時間限制。","applicationCategory":"GameApplication","genre":"彈珠軌道益智遊戲","playMode":"https://schema.org/SinglePlayer","isAccessibleForFree":true,"author":{"@id":"https://hinomaru-labs.com/#organization"},"inLanguage":["ja","en","ko","zh-Hans","zh-Hant","es","pt-BR","de","id"],"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"operatingSystem":"Android","downloadUrl":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD","url":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"},"screenshot":["https://hinomaru-labs.com/rolling-marbles/assets/zh-Hant-0.webp","https://hinomaru-labs.com/rolling-marbles/assets/zh-Hant-1.webp","https://hinomaru-labs.com/rolling-marbles/assets/zh-Hant-2.webp"]},{"@type":"WebPageElement","@id":"https://hinomaru-labs.com/rolling-marbles/zh-hant.html#try","name":"免費試玩 3 關","description":"可以。用瀏覽器試玩 3 關，從初級第 1 關、第 2 關玩到中級第 1 關，依序學會輕點、滑動和通過旗子。試玩進度不會同步到 App。","about":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"inLanguage":"zh-Hant"}]}</script>
+<link href="https://hinomaru-labs.com/rolling-marbles/" hreflang="ja" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="en" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/ko.html" hreflang="ko" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hans.html" hreflang="zh-Hans" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hant.html" hreflang="zh-Hant" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/es.html" hreflang="es" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/pt-br.html" hreflang="pt-BR" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/de.html" hreflang="de" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/id.html" hreflang="id" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="x-default" rel="alternate"/><link href="./global.css" rel="stylesheet"/><script id="messages" type="application/json">{"board":["往左移","往右移","讓軌道交叉","讓上方的軌道交叉","讓下方的軌道交叉","彈珠從左到右","球洞從左到右","愛心旗在第一座橋下方的中間軌道上。"],"names":["愛心","星星","月亮"],"demo":"試玩","source":["初級 第1關","初級 第2關","中級 第1關"],"how":["輕點綠色小橋，讓兩條軌道交叉。","點箭頭，把小橋往右移一格。","讓愛心彈珠通過中間的旗子。"],"hint":["愛心往右，星星往左。","讓星星和月亮交換路線。","通過愛心旗，再讓三顆彈珠各自進洞。"],"objective":["點「出發」，讓每顆彈珠滾進圖案相同的洞。","這次有兩座橋。哪些軌道要交叉，才能讓所有彈珠都進對洞？"],"tip":["不用安裝 App，就能在這裡試玩兩關初級和一關中級。","有箭頭的小橋也能用手指左右拖曳。輕點橋面就能切換直行與交叉。","上方的小橋可以左右滑動。輕點任一座橋就能切換軌道。愛心彈珠通過旗子時會出現勾勾。"],"end":"接下來，<br>試試四顆彈珠。","roll":"出發","edit":"調整路線","move":["小橋","上方的小橋","下方的小橋","交叉","直行"],"won":["剛剛好！這次試試三顆彈珠。","好棒！下一關有旗子了。","成功通過旗子，三關都過了！","第 2 關","第 3 關","查看結果"],"miss":["洞都對了，但愛心彈珠沒通過旗子。讓上方左側的兩條軌道交叉。","愛心彈珠沒通過旗子。讓上方左邊的兩條軌道交叉。","輕點綠色小橋，讓軌道交叉。","把小橋往右移，讓星星和月亮的軌道交叉。","通過旗子了！把下方的小橋切回直行。"],"pause":"暫停動畫","resume":"播放動畫"}</script><meta content="ja_JP" property="og:locale:alternate"/><meta content="en_US" property="og:locale:alternate"/><meta content="ko_KR" property="og:locale:alternate"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="es_ES" property="og:locale:alternate"/><meta content="pt_BR" property="og:locale:alternate"/><meta content="de_DE" property="og:locale:alternate"/><meta content="id_ID" property="og:locale:alternate"/><script defer="" src="./language.js"></script></head>
+<body>
+<a class="skip" href="#try">跳到試玩區</a>
+<div class="sun" id="top">
+<header class="wrap">
+<a class="brand" href="#top"><img alt="" height="56" src="./assets/icon.webp" width="56"/>Rolling Marbles</a>
+<nav aria-label="主選單"><a href="#try">玩法介紹</a><a href="#levels">關卡介紹</a><a href="#faq">常見問題</a></nav>
+<details class="languages"><summary aria-label="語言 · 繁體中文" title="語言"><svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4.6" ry="10"></ellipse><path d="M2 12h20"></path></svg><span>繁</span></summary><div><a href="./index.html" hreflang="ja" lang="ja">日本語</a><a href="./en.html" hreflang="en" lang="en">English</a><a href="./ko.html" hreflang="ko" lang="ko">한국어</a><a href="./zh-hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a aria-current="page" href="./zh-hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="./es.html" hreflang="es" lang="es">Español</a><a href="./pt-br.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="./de.html" hreflang="de" lang="de">Deutsch</a><a href="./id.html" hreflang="id" lang="id">Bahasa Indonesia</a></div></details><a class="download" href="#download"><svg aria-hidden="true" height="21" viewbox="0 0 24 24" width="21"><path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5"></path></svg>下載遊戲</a>
+</header>
+<div class="hero wrap">
+<div class="intro">
+<h1><span>Rolling Marbles:<i class="burst"></i></span> <span>Rail Puzzle</span></h1>
+<p>移動小橋，讓彈珠各就各位。<br/>120 道軌道謎題，你能全部解開嗎？</p>
+</div>
+<div class="visual"><div class="diorama"><picture><source media="(max-width:700px)" srcset="./assets/toy-small.webp"/><img alt="軌道交叉後，紅色愛心滾向右邊，藍色星星滾向左邊。" fetchpriority="high" height="1254" src="./assets/toy.webp" width="1254"/></picture>
+<canvas aria-hidden="true" height="1000" width="1000"></canvas>
+</div>
+<div aria-hidden="true" class="decor"><i></i><i></i><i></i><i></i><i></i></div>
+<button aria-label="暫停動畫" class="motion" hidden="" title="暫停動畫" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M8 5V19M16 5V19"></path></svg></button></div>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="立即在 Google Play 下載" height="250" src="./assets/google-play-badge-zh-hant.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>即將推出</b></span></span>
+</div>
+</div>
+<div class="edge"><svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 1440 74"><path d="M0 45 Q146 -6 326 29 T623 28 T972 44 T1262 46 Q1375 18 1440 31 V74 H0Z"></path></svg></div>
+<a aria-label="免費試玩 3 關" class="scroll" href="#try"><svg aria-hidden="true" height="16" viewbox="0 0 32 18" width="28"><path d="M3 3l13 12L29 3"></path></svg>免費試玩 3 關</a>
+</div>
+<main>
+<section aria-labelledby="try-title" id="try">
+<div class="how wrap">
+<h2 id="try-title"><span>動動小橋，<i class="burst"></i></span> <br/>讓彈珠出發！</h2>
+<div class="guide">
+<div class="after-game" hidden=""><p>你已經學會切換軌道、移動小橋，還讓彈珠通過了旗子。</p><p>高級關卡有四顆彈珠和兩面旗子。你會先交換哪兩條路線？</p><a class="textlink" href="#levels" id="see-hard">看看高級關卡 <span>↓</span></a></div>
+<p class="steps"><span id="stepNo">試玩 1 / 3</span><span id="sourceLevel">初級 第1關</span></p>
+<ol>
+<li><span id="instruction">輕點綠色小橋，讓兩條軌道交叉。</span></li>
+<li><span id="objective">點「出發」，讓每顆彈珠滾進圖案相同的洞。</span></li>
+</ol>
+<p class="tip" id="tip">不用安裝 App，就能在這裡試玩兩關初級和一關中級。</p>
+</div>
+<div aria-label="免費試玩 3 關" class="game" hidden="" role="group">
+<div class="board" role="group">
+<svg aria-hidden="true" class="rails" preserveaspectratio="none" viewbox="0 0 100 100">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="groove" x1="0" x2="0" y1="28" y2="75"><stop stop-color="#003831"></stop><stop offset=".5" stop-color="#007061"></stop><stop offset="1" stop-color="#004439"></stop></lineargradient>
+</defs>
+<g fill="none" id="paths" stroke="url(#groove)" stroke-linecap="round" stroke-width="8"></g>
+</svg>
+<button aria-label="讓軌道交叉" aria-pressed="false" id="bridge" type="button"><span aria-hidden="true" class="finger"><svg viewbox="0 0 56 62"><path d="M20 36V11c0-7 10-7 10 0v15c1-6 9-6 10 0 3-4 8-2 8 3q7-1 6 8l-2 11q-1 11-13 11H28q-8 0-12-6L6 39c-5-6 2-12 7-8l7 6" fill="#fff6dc" stroke="#003e35" stroke-width="3.5"></path><path d="M10 8l3 4M4 20h6M36 11l4-5" stroke="#ff9500" stroke-width="4"></path></svg></span></button>
+<button aria-label="往右移" hidden="" id="side" type="button">→</button>
+<button aria-label="讓下方的軌道交叉" aria-pressed="true" hidden="" id="lower" type="button"></button>
+<div aria-hidden="true" hidden="" id="flag"><i></i><span>♥</span></div>
+<div aria-hidden="true" class="goals"></div><div aria-hidden="true" class="balls"></div>
+</div>
+<div class="finish" hidden="">
+<h3 tabindex="-1">太棒了！</h3>
+<p>三關都過了！到 App 裡繼續挑戰吧。</p>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="立即在 Google Play 下載" height="250" src="./assets/google-play-badge-zh-hant.png" width="646"/></a>
+<small>120 關免費玩 · 含廣告</small>
+<button id="again" type="button">再玩一次</button>
+</div>
+<div class="controls"><button aria-label="重設本關" id="reset" type="button"><svg aria-hidden="true" viewbox="0 0 32 32"><path d="M26 12a11 11 0 1 0 0 9M26 4v8h-8"></path></svg></button><button id="roll" type="button">出發</button></div>
+<p aria-atomic="true" id="result" role="status">愛心往右，星星往左。</p>
+</div>
+<noscript><img alt="初級第 3 關，愛心、星星、月亮和兩座橋" src="./assets/zh-Hant-0.webp" width="260"/><p>請開啟 JavaScript，即可試玩這三關。</p></noscript>
+</div>
+</section>
+<section aria-labelledby="level-title" id="levels">
+<div class="wrap">
+<h2 id="level-title"><span>共 120 關，</span> <span>想先玩哪關都可以。</span></h2>
+<div class="showcase">
+<div class="choice">
+<div aria-label="選擇難度" class="switch" hidden="" role="group">
+<button aria-controls="easy" aria-pressed="false">初級 <small>30關</small></button>
+<button aria-controls="medium" aria-pressed="true">中級 <small>60關</small></button>
+<button aria-controls="hard" aria-pressed="false">高級 <small>30關</small></button>
+</div>
+<div aria-live="polite" class="descriptions">
+<article id="easy"><h3>讓兩顆彈珠交換路線</h3><p>初級 30 關。先從上往下看看愛心彈珠的路線。只要移動一座橋，旁邊的星星也會跟著轉彎。</p></article>
+<article id="medium"><h3>別忘了通過旗子</h3><p>中級 60 關。愛心彈珠得先通過愛心旗，才能滾進愛心洞。你能讓另外兩顆彈珠也進對洞嗎？</p></article>
+<article id="hard"><h3>從終點往回推</h3><p>高級 30 關。遇到四顆彈珠、兩面旗子和固定的小橋時，試試從球洞開始，沿著軌道往回找。</p></article>
+</div>
+<a class="textlink" href="#download">到 App 裡玩 <span>→</span></a>
+</div>
+<div class="phone">
+<img alt="初級第 3 關，愛心、星星、月亮和兩座橋" height="1550" hidden="" loading="lazy" src="./assets/zh-Hant-0.webp" width="780"/>
+<img alt="中級第 1 關，愛心旗在中間軌道" height="1550" loading="lazy" src="./assets/zh-Hant-1.webp" width="780"/>
+<img alt="高級第 30 關，四顆彈珠、兩面旗子和七座橋" height="1550" hidden="" loading="lazy" src="./assets/zh-Hant-2.webp" width="780"/>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="feature-title" id="features">
+<h2 id="feature-title">休息一下，照自己的步調玩</h2>
+<div class="reasons wrap">
+<div><i aria-hidden="true"></i><div><h3>沒有時間限制</h3><p>慢慢想，想試幾次都可以。</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>離線也能玩</h3><p>就算搭車時沒訊號，也能從上次停下的地方繼續玩。</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>120 關全部免費</h3><p>所有關卡一開始都能選，也可以直接挑戰最難的一關。</p></div></div>
+</div>
+</section>
+<div aria-hidden="true" class="scroll-rail"><i>♥</i></div>
+<section aria-labelledby="faq-title" id="faq">
+<h2 id="faq-title">常見問題</h2>
+<details><summary>Rolling Marbles: Rail Puzzle 是什麼遊戲？</summary><p>這是一款單人彈珠軌道益智遊戲。輕點綠色小橋，讓軌道直行或交叉。有箭頭的小橋還能左右滑動。目標是讓每顆彈珠都滾進圖案相同的洞。</p></details>
+<details><summary>不下載 App 也能玩嗎？</summary><p>可以。<a href="#try">用瀏覽器試玩 3 關</a>，從初級第 1 關、第 2 關玩到中級第 1 關，依序學會輕點、滑動和通過旗子。試玩進度不會同步到 App。</p></details>
+<details><summary>每一關都免費嗎？</summary><p>是的。初級 30 關、中級 60 關、高級 30 關全部免費，不必註冊，也沒有 App 內購買項目。遊戲有橫幅廣告和開啟 App 時的廣告。首次開啟後 24 小時內，以及每次顯示開啟廣告後 24 小時內，都不會出現開啟廣告。</p></details>
+<details><summary>沒有網路也能玩嗎？</summary><p>可以。安裝 App 後，全部 120 關都能離線玩。每一關的小橋位置都會儲存在你的裝置上。</p></details>
+<details><summary>彈珠都進對洞了，為什麼還沒過關？</summary><p>旗子是一定要通過的檢查點。例如愛心彈珠必須先通過愛心旗，再滾進愛心洞。如果有兩面旗子，每面都得讓圖案相同的彈珠通過。</p></details>
+<details><summary>卡關了，怎麼看提示？</summary><p>點「提示」查看該留意哪座橋，再點「下一步」查看具體的移動方法。也可以在設定裡讓彈珠慢慢滾動。</p></details>
+<details><summary>支援哪些裝置和語言？</summary><p>Android 手機和平板電腦可從 Google Play 下載。iPhone 和 iPad 版即將推出。支援繁體中文、簡體中文、英文、日文、韓文、西班牙文、巴西葡萄牙文、德文和印尼文。</p></details>
+</section>
+</main>
+<footer class="sun" id="download">
+<h2><img alt="" height="104" src="./assets/icon.webp" width="104"/><span>Rolling Marbles:<br/>Rail Puzzle</span></h2>
+<p>120 關免費玩 · 含廣告</p>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="立即在 Google Play 下載" height="250" src="./assets/google-play-badge-zh-hant.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>即將推出</b></span></span>
+</div>
+<div class="links"><a href="https://hinomaru-labs.com/en/">關於我們</a><a href="https://hinomaru-labs.com/support.html">聯絡我們</a><a href="https://hinomaru-labs.com/privacy.html">隱私權政策</a></div>
+<small>© Hinomaru Labs　/　Rolling Marbles: Rail Puzzle</small>
+</footer>
+</body>
+</html>

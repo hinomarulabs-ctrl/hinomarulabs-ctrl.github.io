@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Rolling Marbles: Rail Puzzle | Game teka-teki kelereng gratis</title>
+<meta content="Geser jembatan dan arahkan kelereng ke lubang yang tepat. Coba 3 teka-teki di browser, lalu mainkan 120 level secara offline di aplikasi Android gratis." name="description"/>
+<meta content="#fff3c1" name="theme-color"/>
+<meta content="max-image-preview:large" name="robots"/>
+<link href="https://hinomaru-labs.com/rolling-marbles/id.html" rel="canonical"/>
+<link href="./assets/favicon.webp" rel="icon" type="image/webp"/>
+<link href="./assets/icon.png" rel="apple-touch-icon"/>
+<meta content="Hinomaru Labs" property="og:site_name"/>
+<meta content="id_ID" property="og:locale"/>
+<meta content="website" property="og:type"/>
+<meta content="Rolling Marbles: Rail Puzzle | Game teka-teki kelereng gratis" property="og:title"/>
+<meta content="Geser jembatan dan arahkan kelereng ke lubang yang tepat. Coba 3 teka-teki di browser, lalu mainkan 120 level secara offline di aplikasi Android gratis." property="og:description"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/id.html" property="og:url"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/assets/share-id.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Jalur yang bersilangan mengarahkan hati merah ke kanan dan bintang biru ke kiri." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link as="image" href="./assets/toy.webp" media="(width &gt; 700px)" rel="preload"/>
+<link as="image" href="./assets/toy-small.webp" media="(max-width:700px)" rel="preload"/>
+<link href="./style.css" rel="stylesheet"/>
+<script defer="" src="./game.js"></script>
+<script defer="" src="./marbles.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hinomaru-labs.com/#organization","name":"Hinomaru Labs","url":"https://hinomaru-labs.com/"},{"@type":"WebPage","@id":"https://hinomaru-labs.com/rolling-marbles/id.html#page","url":"https://hinomaru-labs.com/rolling-marbles/id.html","name":"Rolling Marbles: Rail Puzzle | Game teka-teki kelereng gratis","inLanguage":"id","mainEntity":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://hinomaru-labs.com/rolling-marbles/assets/share-id.jpg","width":1200,"height":630},"hasPart":{"@id":"https://hinomaru-labs.com/rolling-marbles/id.html#try"},"description":"Geser jembatan dan arahkan kelereng ke lubang yang tepat. Coba 3 teka-teki di browser, lalu mainkan 120 level secara offline di aplikasi Android gratis."},{"@type":["MobileApplication","VideoGame"],"@id":"https://hinomaru-labs.com/rolling-marbles/#game","name":"Rolling Marbles: Rail Puzzle","alternateName":"ずらして！レールパズル","url":"https://hinomaru-labs.com/rolling-marbles/id.html","image":"https://hinomaru-labs.com/rolling-marbles/assets/icon.png","description":"Geser jembatan dan arahkan kelereng ke lubang yang tepat. Coba 3 teka-teki di browser, lalu mainkan 120 level secara offline di aplikasi Android gratis.","applicationCategory":"GameApplication","genre":"Teka-teki kelereng","playMode":"https://schema.org/SinglePlayer","isAccessibleForFree":true,"author":{"@id":"https://hinomaru-labs.com/#organization"},"inLanguage":["ja","en","ko","zh-Hans","zh-Hant","es","pt-BR","de","id"],"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"operatingSystem":"Android","downloadUrl":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro","offers":{"@type":"Offer","price":"0","priceCurrency":"IDR","url":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"},"screenshot":["https://hinomaru-labs.com/rolling-marbles/assets/id-0.webp","https://hinomaru-labs.com/rolling-marbles/assets/id-1.webp","https://hinomaru-labs.com/rolling-marbles/assets/id-2.webp"]},{"@type":"WebPageElement","@id":"https://hinomaru-labs.com/rolling-marbles/id.html#try","name":"Coba 3 level di sini","description":"Bisa. Coba tiga level di sini. Di level Mudah 1, Mudah 2, dan Sedang 1, kamu akan belajar mengetuk, menggeser, dan melewati bendera. Progres di browser tidak dipindahkan ke aplikasi.","about":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"inLanguage":"id"}]}</script>
+<link href="https://hinomaru-labs.com/rolling-marbles/" hreflang="ja" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="en" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/ko.html" hreflang="ko" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hans.html" hreflang="zh-Hans" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hant.html" hreflang="zh-Hant" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/es.html" hreflang="es" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/pt-br.html" hreflang="pt-BR" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/de.html" hreflang="de" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/id.html" hreflang="id" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="x-default" rel="alternate"/><link href="./global.css" rel="stylesheet"/><script id="messages" type="application/json">{"board":["Geser ke kiri","Geser ke kanan","Silangkan jalur","Silangkan jalur di atas","Silangkan jalur di bawah","Kelereng dari kiri","Lubang dari kiri","Bendera hati ada di tengah, di bawah jembatan pertama."],"names":["hati","bintang","bulan"],"demo":"Demo","source":["Mudah Level 1","Mudah Level 2","Sedang Level 1"],"how":["Ketuk jembatan hijau agar kedua jalur bersilangan.","Ketuk panah untuk menggeser jembatan satu jalur ke kanan.","Arahkan kelereng hati melewati bendera di tengah."],"hint":["Hati ke kanan, bintang ke kiri.","Tukar jalur bintang dan bulan.","Lewati bendera hati dan masukkan ketiga kelereng ke lubang yang tepat."],"objective":["Ketuk “Mulai”. Setiap kelereng harus masuk ke lubang dengan simbol yang sama.","Ada dua jembatan. Jalur mana yang harus bersilangan agar semua kelereng sampai?"],"tip":["Coba dua level Mudah dan satu level Sedang di browser tanpa menginstal aplikasi.","Kamu juga bisa menggeser jembatan ke samping dengan jari. Ketuk jembatan untuk mengubah jalur lurus menjadi bersilangan atau sebaliknya.","Geser jembatan atas. Ketuk salah satu jembatan untuk mengubah jalur. Tanda centang muncul saat hati melewati benderanya."],"end":"Sekarang ada <br>empat kelereng.","roll":"Mulai","edit":"Ubah jalur","move":["Jembatan","Jembatan atas","Jembatan bawah","Jalur bersilangan","Jalur lurus"],"won":["Tepat! Sekarang coba tiga kelereng.","Bagus! Berikutnya ada bendera.","Bendera terlewati. Ketiga level selesai!","Level 2","Level 3","Hasil"],"miss":["Semua lubang benar, tapi hati melewatkan bendera. Silangkan dua jalur kiri di jembatan atas.","Hati belum melewati benderanya. Silangkan dua jalur kiri di jembatan atas.","Ketuk jembatan hijau agar jalurnya bersilangan.","Geser jembatan ke kanan dan silangkan jalur bintang dan bulan.","Bendera terlewati! Luruskan jalur di jembatan bawah."],"pause":"Jeda animasi","resume":"Putar animasi"}</script><meta content="ja_JP" property="og:locale:alternate"/><meta content="en_US" property="og:locale:alternate"/><meta content="ko_KR" property="og:locale:alternate"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="zh_TW" property="og:locale:alternate"/><meta content="es_ES" property="og:locale:alternate"/><meta content="pt_BR" property="og:locale:alternate"/><meta content="de_DE" property="og:locale:alternate"/><script defer="" src="./language.js"></script></head>
+<body>
+<a class="skip" href="#try">Langsung coba</a>
+<div class="sun" id="top">
+<header class="wrap">
+<a class="brand" href="#top"><img alt="" height="56" src="./assets/icon.webp" width="56"/>Rolling Marbles</a>
+<nav aria-label="Menu utama"><a href="#try">Cara bermain</a><a href="#levels">Level</a><a href="#faq">Tanya jawab</a></nav>
+<details class="languages"><summary aria-label="Bahasa · Bahasa Indonesia" title="Bahasa"><svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4.6" ry="10"></ellipse><path d="M2 12h20"></path></svg><span>ID</span></summary><div><a href="./index.html" hreflang="ja" lang="ja">日本語</a><a href="./en.html" hreflang="en" lang="en">English</a><a href="./ko.html" hreflang="ko" lang="ko">한국어</a><a href="./zh-hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="./zh-hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="./es.html" hreflang="es" lang="es">Español</a><a href="./pt-br.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="./de.html" hreflang="de" lang="de">Deutsch</a><a aria-current="page" href="./id.html" hreflang="id" lang="id">Bahasa Indonesia</a></div></details><a class="download" href="#download"><svg aria-hidden="true" height="21" viewbox="0 0 24 24" width="21"><path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5"></path></svg>Unduh</a>
+</header>
+<div class="hero wrap">
+<div class="intro">
+<h1><span>Rolling Marbles:<i class="burst"></i></span> <span>Rail Puzzle</span></h1>
+<p>Geser jembatan, silangkan jalurnya.<br/>Bisa selesaikan semua 120 level?</p>
+</div>
+<div class="visual"><div class="diorama"><picture><source media="(max-width:700px)" srcset="./assets/toy-small.webp"/><img alt="Jalur yang bersilangan mengarahkan hati merah ke kanan dan bintang biru ke kiri." fetchpriority="high" height="1254" src="./assets/toy.webp" width="1254"/></picture>
+<canvas aria-hidden="true" height="1000" width="1000"></canvas>
+</div>
+<div aria-hidden="true" class="decor"><i></i><i></i><i></i><i></i><i></i></div>
+<button aria-label="Jeda animasi" class="motion" hidden="" title="Jeda animasi" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M8 5V19M16 5V19"></path></svg></button></div>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Dapatkan di Google Play" height="250" src="./assets/google-play-badge-id.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>Segera hadir</b></span></span>
+</div>
+</div>
+<div class="edge"><svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 1440 74"><path d="M0 45 Q146 -6 326 29 T623 28 T972 44 T1262 46 Q1375 18 1440 31 V74 H0Z"></path></svg></div>
+<a aria-label="Coba 3 level di sini" class="scroll" href="#try"><svg aria-hidden="true" height="16" viewbox="0 0 32 18" width="28"><path d="M3 3l13 12L29 3"></path></svg>Coba 3 level di sini</a>
+</div>
+<main>
+<section aria-labelledby="try-title" id="try">
+<div class="how wrap">
+<h2 id="try-title"><span>Ayo gulirkan<i class="burst"></i></span> <br/>kelerengnya!</h2>
+<div class="guide">
+<div class="after-game" hidden=""><p>Kamu sudah menyilangkan jalur, menggeser jembatan, dan melewati bendera.</p><p>Di level Sulit ada empat kelereng dan dua bendera. Jalur mana yang akan kamu tukar dulu?</p><a class="textlink" href="#levels" id="see-hard">Lihat level Sulit <span>↓</span></a></div>
+<p class="steps"><span id="stepNo">Demo 1 / 3</span><span id="sourceLevel">Mudah Level 1</span></p>
+<ol>
+<li><span id="instruction">Ketuk jembatan hijau agar kedua jalur bersilangan.</span></li>
+<li><span id="objective">Ketuk “Mulai”. Setiap kelereng harus masuk ke lubang dengan simbol yang sama.</span></li>
+</ol>
+<p class="tip" id="tip">Coba dua level Mudah dan satu level Sedang di browser tanpa menginstal aplikasi.</p>
+</div>
+<div aria-label="Coba 3 level di sini" class="game" hidden="" role="group">
+<div class="board" role="group">
+<svg aria-hidden="true" class="rails" preserveaspectratio="none" viewbox="0 0 100 100">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="groove" x1="0" x2="0" y1="28" y2="75"><stop stop-color="#003831"></stop><stop offset=".5" stop-color="#007061"></stop><stop offset="1" stop-color="#004439"></stop></lineargradient>
+</defs>
+<g fill="none" id="paths" stroke="url(#groove)" stroke-linecap="round" stroke-width="8"></g>
+</svg>
+<button aria-label="Silangkan jalur" aria-pressed="false" id="bridge" type="button"><span aria-hidden="true" class="finger"><svg viewbox="0 0 56 62"><path d="M20 36V11c0-7 10-7 10 0v15c1-6 9-6 10 0 3-4 8-2 8 3q7-1 6 8l-2 11q-1 11-13 11H28q-8 0-12-6L6 39c-5-6 2-12 7-8l7 6" fill="#fff6dc" stroke="#003e35" stroke-width="3.5"></path><path d="M10 8l3 4M4 20h6M36 11l4-5" stroke="#ff9500" stroke-width="4"></path></svg></span></button>
+<button aria-label="Geser ke kanan" hidden="" id="side" type="button">→</button>
+<button aria-label="Silangkan jalur di bawah" aria-pressed="true" hidden="" id="lower" type="button"></button>
+<div aria-hidden="true" hidden="" id="flag"><i></i><span>♥</span></div>
+<div aria-hidden="true" class="goals"></div><div aria-hidden="true" class="balls"></div>
+</div>
+<div class="finish" hidden="">
+<h3 tabindex="-1">Hebat!</h3>
+<p>Tiga level selesai. Lanjutkan di aplikasi.</p>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Dapatkan di Google Play" height="250" src="./assets/google-play-badge-id.png" width="646"/></a>
+<small>120 level gratis · Berisi iklan</small>
+<button id="again" type="button">Main lagi</button>
+</div>
+<div class="controls"><button aria-label="Ulangi level ini" id="reset" type="button"><svg aria-hidden="true" viewbox="0 0 32 32"><path d="M26 12a11 11 0 1 0 0 9M26 4v8h-8"></path></svg></button><button id="roll" type="button">Mulai</button></div>
+<p aria-atomic="true" id="result" role="status">Hati ke kanan, bintang ke kiri.</p>
+</div>
+<noscript><img alt="Level Mudah 3 dengan hati, bintang, bulan, dan dua jembatan" src="./assets/id-0.webp" width="260"/><p>Aktifkan JavaScript untuk mencoba tiga level ini.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="level-title" id="levels">
+<div class="wrap">
+<h2 id="level-title"><span>120 level.</span> <span>Mulai dari mana saja.</span></h2>
+<div class="showcase">
+<div class="choice">
+<div aria-label="Pilih tingkat kesulitan" class="switch" hidden="" role="group">
+<button aria-controls="easy" aria-pressed="false">Mudah <small>30</small></button>
+<button aria-controls="medium" aria-pressed="true">Sedang <small>60</small></button>
+<button aria-controls="hard" aria-pressed="false">Sulit <small>30</small></button>
+</div>
+<div aria-live="polite" class="descriptions">
+<article id="easy"><h3>Tukar dua jalur</h3><p>Ada 30 level Mudah. Ikuti jalur hati dari atas. Geser satu jembatan dan jalur bintang pun ikut berubah.</p></article>
+<article id="medium"><h3>Lewati benderanya</h3><p>Ada 60 level Sedang. Kelereng hati harus melewati bendera hati sebelum masuk ke lubang. Bagaimana dengan dua kelereng lainnya?</p></article>
+<article id="hard"><h3>Coba urutkan dari akhir</h3><p>Ada 30 level Sulit. Dengan empat kelereng, dua bendera, dan jembatan tetap, coba telusuri jalur dari lubang ke titik awal.</p></article>
+</div>
+<a class="textlink" href="#download">Main di aplikasi <span>→</span></a>
+</div>
+<div class="phone">
+<img alt="Level Mudah 3 dengan hati, bintang, bulan, dan dua jembatan" height="1550" hidden="" loading="lazy" src="./assets/id-0.webp" width="780"/>
+<img alt="Level Sedang 1 dengan bendera hati di tengah" height="1550" loading="lazy" src="./assets/id-1.webp" width="780"/>
+<img alt="Level Sulit 30 dengan empat kelereng, dua bendera, dan tujuh jembatan" height="1550" hidden="" loading="lazy" src="./assets/id-2.webp" width="780"/>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="feature-title" id="features">
+<h2 id="feature-title">Main santai sesukamu</h2>
+<div class="reasons wrap">
+<div><i aria-hidden="true"></i><div><h3>Tanpa batas waktu</h3><p>Pikirkan jalurnya dan coba lagi sesering yang kamu mau.</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>Bisa offline</h3><p>Tidak ada sinyal? Kamu tetap bisa melanjutkan permainan.</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>120 level gratis</h3><p>Semua level langsung terbuka. Kamu bisa mulai dari yang tersulit.</p></div></div>
+</div>
+</section>
+<div aria-hidden="true" class="scroll-rail"><i>♥</i></div>
+<section aria-labelledby="faq-title" id="faq">
+<h2 id="faq-title">Pertanyaan umum</h2>
+<details><summary>Apa itu Rolling Marbles: Rail Puzzle?</summary><p>Ini game logika untuk satu pemain. Ketuk jembatan hijau untuk menyilangkan atau meluruskan jalur. Geser jembatan bertanda panah agar setiap kelereng masuk ke lubang dengan simbol yang sama.</p></details>
+<details><summary>Bisakah saya bermain tanpa mengunduh aplikasi?</summary><p>Bisa. <a href="#try">Coba tiga level di sini</a>. Di level Mudah 1, Mudah 2, dan Sedang 1, kamu akan belajar mengetuk, menggeser, dan melewati bendera. Progres di browser tidak dipindahkan ke aplikasi.</p></details>
+<details><summary>Apakah semua level gratis?</summary><p>Ya. Ada 30 level Mudah, 60 Sedang, dan 30 Sulit. Tidak perlu akun dan tidak ada pembelian dalam aplikasi. Ada iklan banner dan iklan saat aplikasi dibuka. Iklan pembuka tidak tampil selama 24 jam setelah aplikasi pertama kali dibuka atau setelah iklan pembuka ditampilkan.</p></details>
+<details><summary>Bisakah saya bermain tanpa internet?</summary><p>Bisa. Setelah aplikasi terpasang, semua level dapat dimainkan secara offline. Posisi jembatan di tiap level disimpan di perangkatmu.</p></details>
+<details><summary>Semua kelereng sudah masuk ke lubang yang tepat. Kenapa belum menang?</summary><p>Setiap bendera wajib dilewati. Kelereng hati harus melewati bendera hati sebelum masuk ke lubangnya. Jika ada dua bendera, masing-masing harus dilewati kelereng dengan simbol yang sama.</p></details>
+<details><summary>Bagaimana cara melihat petunjuk?</summary><p>Ketuk “Petunjuk” untuk melihat jembatan yang perlu diperhatikan. Ketuk “Langkah” untuk melihat langkah berikutnya. Kamu juga bisa memperlambat gerakan kelereng di pengaturan.</p></details>
+<details><summary>Perangkat dan bahasa apa saja yang didukung?</summary><p>Tersedia di Google Play untuk ponsel dan tablet Android. Versi iPhone dan iPad akan segera hadir. Pilihan bahasanya adalah Indonesia, Inggris, Jepang, Korea, Mandarin sederhana dan tradisional, Spanyol, Portugis Brasil, dan Jerman.</p></details>
+</section>
+</main>
+<footer class="sun" id="download">
+<h2><img alt="" height="104" src="./assets/icon.webp" width="104"/><span>Rolling Marbles:<br/>Rail Puzzle</span></h2>
+<p>120 level gratis · Berisi iklan</p>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Dapatkan di Google Play" height="250" src="./assets/google-play-badge-id.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>Segera hadir</b></span></span>
+</div>
+<div class="links"><a href="https://hinomaru-labs.com/en/">Tentang kami</a><a href="https://hinomaru-labs.com/support.html">Bantuan</a><a href="https://hinomaru-labs.com/privacy.html">Kebijakan privasi</a></div>
+<small>© Hinomaru Labs　/　Rolling Marbles: Rail Puzzle</small>
+</footer>
+</body>
+</html>

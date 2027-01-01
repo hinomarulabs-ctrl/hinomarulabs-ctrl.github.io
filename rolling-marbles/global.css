@@ -1,0 +1,88 @@
+/* Language menu stays available without JS. */
+header.wrap {position:relative;z-index:8;gap:clamp(15px,2.1vw,32px)}
+.languages {position:relative;border:0;font:600 15px/1.4 system-ui,sans-serif}
+.languages summary {padding:0 .5em;height:44px;min-width:44px;font:inherit;justify-content:center;gap:6px;border-radius:22px}
+.languages summary::after {display:none}
+.languages summary svg {stroke-width:1.9}
+.languages[open] summary,.languages summary:hover {background:#fff9df;color:var(--ink)}
+.languages>div {position:absolute;right:0;top:calc(100% + 6px);width:218px;max-height:min(70vh,425px);padding:8px;overflow:auto;overscroll-behavior:contain;border-radius:20px;background:white;box-shadow:0 8px 42px #17413129,0 1px 4px #31491d16}
+.languages a {display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:var(--ink);border-radius:12px;min-height:44px;padding:8px 14px;outline-offset:-3px}
+.languages a:hover,.languages a:focus-visible {background:#fff1b1}
+.languages [aria-current] {background:var(--mint)}
+.languages [aria-current]::after {content:'✓'}
+@media(max-width:1020px){header nav {display:none}}
+@media(max-width:700px){
+  header.wrap {gap:5px;padding-top:12px}
+  .languages {position:static}
+  .languages>div {top:calc(100% - 6px)}
+  .languages summary span {display:none}
+  .download {min-height:38px}
+}
+@media(max-width:430px){
+  .brand {font-size:clamp(16px,4.8vw,21px)}
+  .download {font-size:clamp(12px,3.38vw,14px);padding:.65em .88em}
+  .download svg {display:none}
+  header.wrap {gap:1px}
+}
+@font-face {font-family:Title;src:url(assets/fredoka-latin.woff2) format('woff2');font-display:swap}
+@font-face {font-family:Body;src:url(assets/nunito-latin.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face {font-family:Kr;src:url(assets/notosanskr.woff2) format('woff2');font-display:swap}
+@font-face {font-family:Sc;src:url(assets/notosanssc.woff2) format('woff2');font-display:swap}
+@font-face {font-family:Tc;src:url(assets/notosanstc.woff2) format('woff2');font-display:swap}
+html[lang=ko] {--cjk:Kr,'Apple SD Gothic Neo';word-break:keep-all}
+html[lang=zh-Hans] {--cjk:Sc,'PingFang SC','Microsoft YaHei'}
+html[lang=zh-Hant] {--cjk:Tc,'PingFang TC','Microsoft JhengHei'}
+html:not([lang=ja]) {
+  --round:Body,var(--cjk,system-ui),sans-serif;
+  --heading:Title,var(--round);
+  font-synthesis:none;
+}
+:where(html:not([lang=ja])) :is(nav,.download,.intro p,ol,h1,h2) {-webkit-text-stroke:0}
+:where(html:not([lang=ja])) :is(h1,h2,h3) {letter-spacing:-.018em}
+:where(html:not([lang=ja])) h1 {font-size:min(5.55vw,79px);line-height:1.03}
+:where(html:not([lang=ja])) h1 span:first-child {font-size:1em;letter-spacing:-.032em}
+:where(html:not([lang=ja])) h1 span:first-child i {right:-.2em}
+:where(html:not([lang=ja])) h1 span+span {font-size:1.39em;letter-spacing:-.035em}
+:where(html:not([lang=ja])) .intro p {font-size:min(1.67vw,24px);line-height:1.55;letter-spacing:0;text-wrap:balance}
+:where(html:not([lang=ja])) .ios b {letter-spacing:0}
+:where(html:not([lang=ja])) .scroll {font:700 clamp(14px,1.18vw,18px)/1.35 var(--round);letter-spacing:0;text-align:center;white-space:nowrap}
+:where(html:not([lang=ja])) #try .how h2 {font-size:clamp(32px,4.65vw,60px);letter-spacing:-.018em;line-height:1.15}
+:where(html:not([lang=ja])) #level-title span {white-space:normal}
+:where(html:not([lang=ja])) #level-title {font-size:clamp(28px,3.75vw,54px)}
+:where(html:not([lang=ja])) .switch button {font-size:clamp(14px,1.35vw,19px)}
+:where(html:not([lang=ja])) .reasons p {line-height:1.65;text-wrap:pretty}
+:where(html:not([lang=ja])) .descriptions p {line-height:1.75}
+:where(html:not([lang=ja])) #faq details p {line-height:1.8}
+:where(html:not([lang=ja])) .finish small {letter-spacing:0}
+:where(html:not([lang=ja])) .finish h3 {line-height:1.1}
+:where(html:not([lang=ja])) footer h2 {line-height:1.06}
+@media(max-width:700px){
+  :where(html:not([lang=ja])) h1 {font-size:min(10.55vw,61px)}
+  :where(html:not([lang=ja])) .intro p {font-size:clamp(13px,3.8vw,19px);margin:1.15em auto .4em}
+  :where(html:not([lang=ja])) .scroll {font-size:13px}
+  :where(html:not([lang=ja])) #try .how h2 {font-size:clamp(29px,8vw,44px)}
+  :where(html:not([lang=ja])) .switch button {font-size:clamp(13px,3.8vw,17px)}
+  :where(html:not([lang=ja])) #level-title {font-size:clamp(24px,6.8vw,39px)}
+  :where(html:not([lang=ja])) footer h2 {font-size:clamp(24px,7vw,38px)}
+  :where(html:not([lang=ja])) .reasons p {font-size:clamp(14px,3.6vw,16px)}
+}
+.languages:not([open])>div {display:none}
+.languages summary {-webkit-tap-highlight-color:transparent}
+html[lang=en] .store img {transform:scale(1.14)}
+html[lang=en] .store {overflow:clip}
+:where(html:not([lang=ja])) :is(#level-title,#faq h2) {position:relative;max-width:100%;width:fit-content;margin-inline:auto;padding-inline:1.15em}
+:where(html:not([lang=ja])) :is(#level-title,#faq h2)::before,
+:where(html:not([lang=ja])) :is(#level-title,#faq h2)::after {position:absolute;top:calc(50% - .4em);margin:0}
+:where(html:not([lang=ja])) :is(#level-title,#faq h2)::before {left:0}
+:where(html:not([lang=ja])) :is(#level-title,#faq h2)::after {right:0}
+@media(max-width:700px){
+  :where(html:not([lang=ja])) #level-title {padding:0}
+  :where(html:not([lang=ja])) #faq h2 {font-size:clamp(24px,7.1vw,38px);line-height:1.18}
+  :where(html:not([lang=ja])) #try.complete .how h2 br {display:block}
+  :where(html:not([lang=ja])) .scroll {min-height:42px;justify-content:center}
+  :where(html:not([lang=ja])) .steps {gap:.68em}
+  :where(html:not([lang=ja])) #sourceLevel {padding-left:.68em}
+}
+@media(max-width:355px){
+  :where(html:not([lang=ja])) .intro p {font-size:12.6px;margin-inline:-.35em}
+}

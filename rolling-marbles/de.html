@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Rolling Marbles: Rail Puzzle | Kostenloses Kugelrätsel</title>
+<meta content="Verschiebe Brücken und lenke jede Kugel ins passende Loch. Probiere 3 Rätsel im Browser aus. Alle 120 kannst du in der kostenlosen Android-App offline lösen." name="description"/>
+<meta content="#fff3c1" name="theme-color"/>
+<meta content="max-image-preview:large" name="robots"/>
+<link href="https://hinomaru-labs.com/rolling-marbles/de.html" rel="canonical"/>
+<link href="./assets/favicon.webp" rel="icon" type="image/webp"/>
+<link href="./assets/icon.png" rel="apple-touch-icon"/>
+<meta content="Hinomaru Labs" property="og:site_name"/>
+<meta content="de_DE" property="og:locale"/>
+<meta content="website" property="og:type"/>
+<meta content="Rolling Marbles: Rail Puzzle | Kostenloses Kugelrätsel" property="og:title"/>
+<meta content="Verschiebe Brücken und lenke jede Kugel ins passende Loch. Probiere 3 Rätsel im Browser aus. Alle 120 kannst du in der kostenlosen Android-App offline lösen." property="og:description"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/de.html" property="og:url"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/assets/share-de.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Die gekreuzten Bahnen führen das rote Herz nach rechts und den blauen Stern nach links." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link as="image" href="./assets/toy.webp" media="(width &gt; 700px)" rel="preload"/>
+<link as="image" href="./assets/toy-small.webp" media="(max-width:700px)" rel="preload"/>
+<link href="./style.css" rel="stylesheet"/>
+<script defer="" src="./game.js"></script>
+<script defer="" src="./marbles.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hinomaru-labs.com/#organization","name":"Hinomaru Labs","url":"https://hinomaru-labs.com/"},{"@type":"WebPage","@id":"https://hinomaru-labs.com/rolling-marbles/de.html#page","url":"https://hinomaru-labs.com/rolling-marbles/de.html","name":"Rolling Marbles: Rail Puzzle | Kostenloses Kugelrätsel","inLanguage":"de","mainEntity":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://hinomaru-labs.com/rolling-marbles/assets/share-de.jpg","width":1200,"height":630},"hasPart":{"@id":"https://hinomaru-labs.com/rolling-marbles/de.html#try"},"description":"Verschiebe Brücken und lenke jede Kugel ins passende Loch. Probiere 3 Rätsel im Browser aus. Alle 120 kannst du in der kostenlosen Android-App offline lösen."},{"@type":["MobileApplication","VideoGame"],"@id":"https://hinomaru-labs.com/rolling-marbles/#game","name":"Rolling Marbles: Rail Puzzle","alternateName":"ずらして！レールパズル","url":"https://hinomaru-labs.com/rolling-marbles/de.html","image":"https://hinomaru-labs.com/rolling-marbles/assets/icon.png","description":"Verschiebe Brücken und lenke jede Kugel ins passende Loch. Probiere 3 Rätsel im Browser aus. Alle 120 kannst du in der kostenlosen Android-App offline lösen.","applicationCategory":"GameApplication","genre":"Logikspiel mit Kugeln","playMode":"https://schema.org/SinglePlayer","isAccessibleForFree":true,"author":{"@id":"https://hinomaru-labs.com/#organization"},"inLanguage":["ja","en","ko","zh-Hans","zh-Hant","es","pt-BR","de","id"],"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"operatingSystem":"Android","downloadUrl":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"},"screenshot":["https://hinomaru-labs.com/rolling-marbles/assets/de-0.webp","https://hinomaru-labs.com/rolling-marbles/assets/de-1.webp","https://hinomaru-labs.com/rolling-marbles/assets/de-2.webp"]},{"@type":"WebPageElement","@id":"https://hinomaru-labs.com/rolling-marbles/de.html#try","name":"3 Rätsel ausprobieren","description":"Hier kannst du drei Rätsel ausprobieren. Leicht 1 und 2 zeigen dir, wie du Brücken antippst und verschiebst. In Mittel 1 kommt die Flagge dazu. Der Fortschritt im Browser wird nicht in die App übernommen.","about":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"inLanguage":"de"}]}</script>
+<link href="https://hinomaru-labs.com/rolling-marbles/" hreflang="ja" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="en" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/ko.html" hreflang="ko" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hans.html" hreflang="zh-Hans" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hant.html" hreflang="zh-Hant" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/es.html" hreflang="es" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/pt-br.html" hreflang="pt-BR" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/de.html" hreflang="de" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/id.html" hreflang="id" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="x-default" rel="alternate"/><link href="./global.css" rel="stylesheet"/><script id="messages" type="application/json">{"board":["Nach links schieben","Nach rechts schieben","Bahnen kreuzen","Obere Bahnen kreuzen","Untere Bahnen kreuzen","Kugeln von links","Löcher von links","Die Herzflagge steht unter der oberen Brücke in der Mitte."],"names":["Herz","Stern","Mond"],"demo":"Rätsel","source":["Leicht Level 1","Leicht Level 2","Mittel Level 1"],"how":["Tippe auf die grüne Brücke, um die Bahnen zu kreuzen.","Tippe auf den Pfeil, um die Brücke eine Spur nach rechts zu schieben.","Führe die Herzkugel an der Flagge in der Mitte vorbei."],"hint":["Das Herz nach rechts, den Stern nach links.","Tausche die Wege von Stern und Mond.","Passiere die Herzflagge und triff alle drei Löcher."],"objective":["Tippe auf „Start“. Jede Kugel muss ins Loch mit demselben Symbol.","Zwei Brücken. Wo müssen sich die Wege kreuzen, damit alle Kugeln ihr Ziel erreichen?"],"tip":["Zwei leichte Rätsel und ein mittelschweres warten hier im Browser. Du brauchst dafür keine App.","Du kannst die Brücke auch zur Seite ziehen. Durch Antippen wechselst du zwischen geraden und gekreuzten Bahnen.","Die obere Brücke lässt sich verschieben. Tippe auf eine der Brücken, um die Bahnen zu wechseln. Ein Häkchen zeigt, dass das Herz die Flagge passiert hat."],"end":"Jetzt mit <br>vier Kugeln.","roll":"Start","edit":"Ändern","move":["Brücke","Obere Brücke","Untere Brücke","Bahnen gekreuzt","Bahnen gerade"],"won":["Geschafft! Jetzt mit drei Kugeln.","Prima! Jetzt kommt eine Flagge dazu.","Flagge passiert, alle drei Rätsel gelöst!","Rätsel 2","Rätsel 3","Ergebnis"],"miss":["Alle Kugeln im Ziel, aber die Herzflagge fehlt. Kreuze oben die beiden linken Bahnen.","Herzflagge verpasst. Kreuze oben die beiden linken Bahnen.","Tippe auf die grüne Brücke, um die Bahnen zu kreuzen.","Schiebe die Brücke nach rechts und kreuze die Bahnen von Stern und Mond.","Flagge geschafft! Stelle die untere Brücke auf gerade."],"pause":"Animation anhalten","resume":"Animation starten"}</script><meta content="ja_JP" property="og:locale:alternate"/><meta content="en_US" property="og:locale:alternate"/><meta content="ko_KR" property="og:locale:alternate"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="zh_TW" property="og:locale:alternate"/><meta content="es_ES" property="og:locale:alternate"/><meta content="pt_BR" property="og:locale:alternate"/><meta content="id_ID" property="og:locale:alternate"/><script defer="" src="./language.js"></script></head>
+<body>
+<a class="skip" href="#try">Zum Probespiel</a>
+<div class="sun" id="top">
+<header class="wrap">
+<a class="brand" href="#top"><img alt="" height="56" src="./assets/icon.webp" width="56"/>Rolling Marbles</a>
+<nav aria-label="Hauptmenü"><a href="#try">Spielregeln</a><a href="#levels">Level</a><a href="#faq">Fragen</a></nav>
+<details class="languages"><summary aria-label="Sprache · Deutsch" title="Sprache"><svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4.6" ry="10"></ellipse><path d="M2 12h20"></path></svg><span>DE</span></summary><div><a href="./index.html" hreflang="ja" lang="ja">日本語</a><a href="./en.html" hreflang="en" lang="en">English</a><a href="./ko.html" hreflang="ko" lang="ko">한국어</a><a href="./zh-hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="./zh-hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="./es.html" hreflang="es" lang="es">Español</a><a href="./pt-br.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a aria-current="page" href="./de.html" hreflang="de" lang="de">Deutsch</a><a href="./id.html" hreflang="id" lang="id">Bahasa Indonesia</a></div></details><a class="download" href="#download"><svg aria-hidden="true" height="21" viewbox="0 0 24 24" width="21"><path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5"></path></svg>Download</a>
+</header>
+<div class="hero wrap">
+<div class="intro">
+<h1><span>Rolling Marbles:<i class="burst"></i></span> <span>Rail Puzzle</span></h1>
+<p>Brücken verschieben, Wege kreuzen.<br/>Knackst du alle 120 Rätsel?</p>
+</div>
+<div class="visual"><div class="diorama"><picture><source media="(max-width:700px)" srcset="./assets/toy-small.webp"/><img alt="Die gekreuzten Bahnen führen das rote Herz nach rechts und den blauen Stern nach links." fetchpriority="high" height="1254" src="./assets/toy.webp" width="1254"/></picture>
+<canvas aria-hidden="true" height="1000" width="1000"></canvas>
+</div>
+<div aria-hidden="true" class="decor"><i></i><i></i><i></i><i></i><i></i></div>
+<button aria-label="Animation anhalten" class="motion" hidden="" title="Animation anhalten" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M8 5V19M16 5V19"></path></svg></button></div>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Jetzt bei Google Play" height="250" src="./assets/google-play-badge-de.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>Bald verfügbar</b></span></span>
+</div>
+</div>
+<div class="edge"><svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 1440 74"><path d="M0 45 Q146 -6 326 29 T623 28 T972 44 T1262 46 Q1375 18 1440 31 V74 H0Z"></path></svg></div>
+<a aria-label="3 Rätsel ausprobieren" class="scroll" href="#try"><svg aria-hidden="true" height="16" viewbox="0 0 32 18" width="28"><path d="M3 3l13 12L29 3"></path></svg>3 Rätsel ausprobieren</a>
+</div>
+<main>
+<section aria-labelledby="try-title" id="try">
+<div class="how wrap">
+<h2 id="try-title"><span>Lass die Kugeln<i class="burst"></i></span> <br/>rollen!</h2>
+<div class="guide">
+<div class="after-game" hidden=""><p>Du hast Bahnen gekreuzt, Brücken verschoben und die Flagge passiert.</p><p>In den schweren Leveln warten vier Kugeln und zwei Flaggen. Welche zwei Wege tauschst du zuerst?</p><a class="textlink" href="#levels" id="see-hard">Schweres Rätsel ansehen <span>↓</span></a></div>
+<p class="steps"><span id="stepNo">Rätsel 1 / 3</span><span id="sourceLevel">Leicht Level 1</span></p>
+<ol>
+<li><span id="instruction">Tippe auf die grüne Brücke, um die Bahnen zu kreuzen.</span></li>
+<li><span id="objective">Tippe auf „Start“. Jede Kugel muss ins Loch mit demselben Symbol.</span></li>
+</ol>
+<p class="tip" id="tip">Zwei leichte Rätsel und ein mittelschweres warten hier im Browser. Du brauchst dafür keine App.</p>
+</div>
+<div aria-label="3 Rätsel ausprobieren" class="game" hidden="" role="group">
+<div class="board" role="group">
+<svg aria-hidden="true" class="rails" preserveaspectratio="none" viewbox="0 0 100 100">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="groove" x1="0" x2="0" y1="28" y2="75"><stop stop-color="#003831"></stop><stop offset=".5" stop-color="#007061"></stop><stop offset="1" stop-color="#004439"></stop></lineargradient>
+</defs>
+<g fill="none" id="paths" stroke="url(#groove)" stroke-linecap="round" stroke-width="8"></g>
+</svg>
+<button aria-label="Bahnen kreuzen" aria-pressed="false" id="bridge" type="button"><span aria-hidden="true" class="finger"><svg viewbox="0 0 56 62"><path d="M20 36V11c0-7 10-7 10 0v15c1-6 9-6 10 0 3-4 8-2 8 3q7-1 6 8l-2 11q-1 11-13 11H28q-8 0-12-6L6 39c-5-6 2-12 7-8l7 6" fill="#fff6dc" stroke="#003e35" stroke-width="3.5"></path><path d="M10 8l3 4M4 20h6M36 11l4-5" stroke="#ff9500" stroke-width="4"></path></svg></span></button>
+<button aria-label="Nach rechts schieben" hidden="" id="side" type="button">→</button>
+<button aria-label="Untere Bahnen kreuzen" aria-pressed="true" hidden="" id="lower" type="button"></button>
+<div aria-hidden="true" hidden="" id="flag"><i></i><span>♥</span></div>
+<div aria-hidden="true" class="goals"></div><div aria-hidden="true" class="balls"></div>
+</div>
+<div class="finish" hidden="">
+<h3 tabindex="-1">Geschafft!</h3>
+<p>Drei Rätsel gelöst. In der App geht’s weiter.</p>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Jetzt bei Google Play" height="250" src="./assets/google-play-badge-de.png" width="646"/></a>
+<small>120 kostenlose Rätsel · Mit Werbung</small>
+<button id="again" type="button">Noch mal spielen</button>
+</div>
+<div class="controls"><button aria-label="Level zurücksetzen" id="reset" type="button"><svg aria-hidden="true" viewbox="0 0 32 32"><path d="M26 12a11 11 0 1 0 0 9M26 4v8h-8"></path></svg></button><button id="roll" type="button">Start</button></div>
+<p aria-atomic="true" id="result" role="status">Das Herz nach rechts, den Stern nach links.</p>
+</div>
+<noscript><img alt="Leicht, Level 3 mit Herz, Stern, Mond und zwei Brücken" src="./assets/de-0.webp" width="260"/><p>Aktiviere JavaScript, um die drei Rätsel auszuprobieren.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="level-title" id="levels">
+<div class="wrap">
+<h2 id="level-title"><span>120 Rätsel.</span> <span>Du wählst den Einstieg.</span></h2>
+<div class="showcase">
+<div class="choice">
+<div aria-label="Schwierigkeit wählen" class="switch" hidden="" role="group">
+<button aria-controls="easy" aria-pressed="false">Leicht <small>30</small></button>
+<button aria-controls="medium" aria-pressed="true">Mittel <small>60</small></button>
+<button aria-controls="hard" aria-pressed="false">Schwer <small>30</small></button>
+</div>
+<div aria-live="polite" class="descriptions">
+<article id="easy"><h3>Zwei Wege tauschen</h3><p>30 leichte Rätsel. Verfolge die Bahn des Herzens. Bewegst du eine Brücke, ändert sich auch der Weg des Sterns.</p></article>
+<article id="medium"><h3>Denk an die Flagge!</h3><p>60 mittelschwere Rätsel. Die Herzkugel muss zuerst an ihrer Flagge vorbei. Finden auch Stern und Mond ihr Ziel?</p></article>
+<article id="hard"><h3>Vom Ziel zum Start</h3><p>30 schwere Rätsel. Vier Kugeln, zwei Flaggen und feste Brücken. Verfolge die Bahnen von den Löchern aus zurück zum Start.</p></article>
+</div>
+<a class="textlink" href="#download">In der App spielen <span>→</span></a>
+</div>
+<div class="phone">
+<img alt="Leicht, Level 3 mit Herz, Stern, Mond und zwei Brücken" height="1550" hidden="" loading="lazy" src="./assets/de-0.webp" width="780"/>
+<img alt="Mittel, Level 1 mit der Herzflagge in der Mitte" height="1550" loading="lazy" src="./assets/de-1.webp" width="780"/>
+<img alt="Schwer, Level 30 mit vier Kugeln, zwei Flaggen und sieben Brücken" height="1550" hidden="" loading="lazy" src="./assets/de-2.webp" width="780"/>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="feature-title" id="features">
+<h2 id="feature-title">Eine Pause in deinem Tempo</h2>
+<div class="reasons wrap">
+<div><i aria-hidden="true"></i><div><h3>Ohne Zeitdruck</h3><p>Denk in Ruhe nach und probiere so viele Wege aus, wie du möchtest.</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>Offline spielen</h3><p>Auch im Zug ohne Empfang kannst du da weitermachen, wo du aufgehört hast.</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>Alle 120 gratis</h3><p>Alle Level sind sofort offen. Du kannst auch mit den kniffligsten beginnen.</p></div></div>
+</div>
+</section>
+<div aria-hidden="true" class="scroll-rail"><i>♥</i></div>
+<section aria-labelledby="faq-title" id="faq">
+<h2 id="faq-title">Häufige Fragen</h2>
+<details><summary>Was ist Rolling Marbles: Rail Puzzle?</summary><p>Ein Logikspiel für eine Person. Tippe auf die grünen Brücken, um Bahnen zu kreuzen oder gerade zu stellen. Brücken mit Pfeilen lassen sich seitlich verschieben. Jede Kugel soll im Loch mit ihrem Symbol landen.</p></details>
+<details><summary>Kann ich das Spiel ohne Installation testen?</summary><p><a href="#try">Hier kannst du drei Rätsel ausprobieren</a>. Leicht 1 und 2 zeigen dir, wie du Brücken antippst und verschiebst. In Mittel 1 kommt die Flagge dazu. Der Fortschritt im Browser wird nicht in die App übernommen.</p></details>
+<details><summary>Sind alle Level kostenlos?</summary><p>Ja. Alle 30 leichten, 60 mittelschweren und 30 schweren Rätsel sind kostenlos. Du brauchst kein Konto. Es gibt keine In-App-Käufe. Die App zeigt Banner und Werbung beim Start. Nach dem ersten Öffnen und nach jeder Startanzeige bleiben die nächsten 24 Stunden frei von Startanzeigen.</p></details>
+<details><summary>Kann ich ohne Internet spielen?</summary><p>Ja. Nach der Installation sind alle Rätsel offline verfügbar. Die App speichert die Positionen der Brücken für jedes Level auf deinem Gerät.</p></details>
+<details><summary>Alle Kugeln sind im richtigen Loch. Was fehlt?</summary><p>Jede Flagge ist ein Pflichtpunkt. Die Herzkugel muss an der Herzflagge vorbei, bevor sie ihr Loch erreicht. Bei zwei Flaggen muss jeweils die passende Kugel vorbeikommen.</p></details>
+<details><summary>Wie bekomme ich einen Hinweis?</summary><p>„Tipp“ zeigt dir die entscheidende Brücke. Mit „Zug“ siehst du den nächsten Schritt. In den Einstellungen kannst du die Kugeln langsamer rollen lassen.</p></details>
+<details><summary>Welche Geräte und Sprachen werden unterstützt?</summary><p>Das Spiel gibt es bei Google Play für Android-Smartphones und -Tablets. Die Version für iPhone und iPad folgt. Unterstützt werden Deutsch, Englisch, Japanisch, Koreanisch, vereinfachtes und traditionelles Chinesisch, Spanisch, brasilianisches Portugiesisch und Indonesisch.</p></details>
+</section>
+</main>
+<footer class="sun" id="download">
+<h2><img alt="" height="104" src="./assets/icon.webp" width="104"/><span>Rolling Marbles:<br/>Rail Puzzle</span></h2>
+<p>120 kostenlose Rätsel · Mit Werbung</p>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Jetzt bei Google Play" height="250" src="./assets/google-play-badge-de.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>Bald verfügbar</b></span></span>
+</div>
+<div class="links"><a href="https://hinomaru-labs.com/en/">Über uns</a><a href="https://hinomaru-labs.com/support.html">Support</a><a href="https://hinomaru-labs.com/privacy.html">Datenschutz</a></div>
+<small>© Hinomaru Labs　/　Rolling Marbles: Rail Puzzle</small>
+</footer>
+</body>
+</html>

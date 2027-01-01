@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Rolling Marbles: Rail Puzzle | Juego de canicas gratis</title>
+<meta content="Cruza las vías y guía cada canica hasta su agujero. Prueba 3 puzles de lógica en el navegador y juega a los 120 sin conexión en la app gratuita para Android." name="description"/>
+<meta content="#fff3c1" name="theme-color"/>
+<meta content="max-image-preview:large" name="robots"/>
+<link href="https://hinomaru-labs.com/rolling-marbles/es.html" rel="canonical"/>
+<link href="./assets/favicon.webp" rel="icon" type="image/webp"/>
+<link href="./assets/icon.png" rel="apple-touch-icon"/>
+<meta content="Hinomaru Labs" property="og:site_name"/>
+<meta content="es_ES" property="og:locale"/>
+<meta content="website" property="og:type"/>
+<meta content="Rolling Marbles: Rail Puzzle | Juego de canicas gratis" property="og:title"/>
+<meta content="Cruza las vías y guía cada canica hasta su agujero. Prueba 3 puzles de lógica en el navegador y juega a los 120 sin conexión en la app gratuita para Android." property="og:description"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/es.html" property="og:url"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/assets/share-es.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="El cruce lleva el corazón rojo a la derecha y la estrella azul a la izquierda." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link as="image" href="./assets/toy.webp" media="(width &gt; 700px)" rel="preload"/>
+<link as="image" href="./assets/toy-small.webp" media="(max-width:700px)" rel="preload"/>
+<link href="./style.css" rel="stylesheet"/>
+<script defer="" src="./game.js"></script>
+<script defer="" src="./marbles.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hinomaru-labs.com/#organization","name":"Hinomaru Labs","url":"https://hinomaru-labs.com/"},{"@type":"WebPage","@id":"https://hinomaru-labs.com/rolling-marbles/es.html#page","url":"https://hinomaru-labs.com/rolling-marbles/es.html","name":"Rolling Marbles: Rail Puzzle | Juego de canicas gratis","inLanguage":"es","mainEntity":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://hinomaru-labs.com/rolling-marbles/assets/share-es.jpg","width":1200,"height":630},"hasPart":{"@id":"https://hinomaru-labs.com/rolling-marbles/es.html#try"},"description":"Cruza las vías y guía cada canica hasta su agujero. Prueba 3 puzles de lógica en el navegador y juega a los 120 sin conexión en la app gratuita para Android."},{"@type":["MobileApplication","VideoGame"],"@id":"https://hinomaru-labs.com/rolling-marbles/#game","name":"Rolling Marbles: Rail Puzzle","alternateName":"ずらして！レールパズル","url":"https://hinomaru-labs.com/rolling-marbles/es.html","image":"https://hinomaru-labs.com/rolling-marbles/assets/icon.png","description":"Cruza las vías y guía cada canica hasta su agujero. Prueba 3 puzles de lógica en el navegador y juega a los 120 sin conexión en la app gratuita para Android.","applicationCategory":"GameApplication","genre":"Puzle de canicas","playMode":"https://schema.org/SinglePlayer","isAccessibleForFree":true,"author":{"@id":"https://hinomaru-labs.com/#organization"},"inLanguage":["ja","en","ko","zh-Hans","zh-Hant","es","pt-BR","de","id"],"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"operatingSystem":"Android","downloadUrl":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"},"screenshot":["https://hinomaru-labs.com/rolling-marbles/assets/es-0.webp","https://hinomaru-labs.com/rolling-marbles/assets/es-1.webp","https://hinomaru-labs.com/rolling-marbles/assets/es-2.webp"]},{"@type":"WebPageElement","@id":"https://hinomaru-labs.com/rolling-marbles/es.html#try","name":"Prueba 3 puzles","description":"Sí. Prueba tres puzles aquí. Los niveles 1 y 2 de Fácil y el 1 de Medio te enseñan a tocar, deslizar y pasar por una bandera. El progreso del navegador no se transfiere a la app.","about":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"inLanguage":"es"}]}</script>
+<link href="https://hinomaru-labs.com/rolling-marbles/" hreflang="ja" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="en" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/ko.html" hreflang="ko" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hans.html" hreflang="zh-Hans" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hant.html" hreflang="zh-Hant" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/es.html" hreflang="es" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/pt-br.html" hreflang="pt-BR" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/de.html" hreflang="de" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/id.html" hreflang="id" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="x-default" rel="alternate"/><link href="./global.css" rel="stylesheet"/><script id="messages" type="application/json">{"board":["Mover a la izquierda","Mover a la derecha","Cruzar las vías","Cruzar las vías de arriba","Cruzar las vías de abajo","Canicas de izquierda a derecha","Agujeros de izquierda a derecha","La bandera del corazón está en el centro, debajo del primer puente."],"names":["corazón","estrella","luna"],"demo":"Puzle","source":["Fácil Nivel 1","Fácil Nivel 2","Medio Nivel 1"],"how":["Toca el puente verde para cruzar las vías.","Pulsa la flecha para mover el puente un carril a la derecha.","Haz que el corazón pase por la bandera del centro."],"hint":["El corazón a la derecha y la estrella a la izquierda.","Intercambia los caminos de la estrella y la luna.","Pasa por la bandera del corazón y acierta en los tres agujeros."],"objective":["Pulsa «Rodar». Cada canica debe caer en el agujero con su símbolo.","Hay dos puentes. ¿Qué vías tienes que cruzar para que lleguen todas?"],"tip":["Prueba dos puzles fáciles y uno de nivel medio en el navegador, sin instalar nada.","También puedes arrastrar el puente hacia los lados. Tócalo para alternar entre vías rectas y cruzadas.","Desliza el puente de arriba. Toca cualquiera de los dos para cambiar las vías. Al pasar el corazón por su bandera, aparecerá una marca."],"end":"Ahora con <br>cuatro canicas.","roll":"Rodar","edit":"Ajustar","move":["Puente","Puente superior","Puente inferior","Vías cruzadas","Vías rectas"],"won":["¡Perfecto! Ahora con tres canicas.","¡Muy bien! Ahora hay una bandera.","¡Has pasado por la bandera y resuelto los tres puzles!","Puzle 2","Puzle 3","Resultado"],"miss":["Los agujeros son correctos, pero falta la bandera. Cruza las dos vías de la izquierda en el puente superior.","El corazón no ha pasado por su bandera. Cruza las dos vías de la izquierda en el puente superior.","Toca el puente verde para cruzar las vías.","Mueve el puente a la derecha y cruza las vías de la estrella y la luna.","¡Bandera superada! Pon rectas las vías del puente de abajo."],"pause":"Pausar animación","resume":"Reproducir animación"}</script><meta content="ja_JP" property="og:locale:alternate"/><meta content="en_US" property="og:locale:alternate"/><meta content="ko_KR" property="og:locale:alternate"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="zh_TW" property="og:locale:alternate"/><meta content="pt_BR" property="og:locale:alternate"/><meta content="de_DE" property="og:locale:alternate"/><meta content="id_ID" property="og:locale:alternate"/><script defer="" src="./language.js"></script></head>
+<body>
+<a class="skip" href="#try">Ir a la prueba</a>
+<div class="sun" id="top">
+<header class="wrap">
+<a class="brand" href="#top"><img alt="" height="56" src="./assets/icon.webp" width="56"/>Rolling Marbles</a>
+<nav aria-label="Menú principal"><a href="#try">Cómo jugar</a><a href="#levels">Niveles</a><a href="#faq">Preguntas</a></nav>
+<details class="languages"><summary aria-label="Idioma · Español" title="Idioma"><svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4.6" ry="10"></ellipse><path d="M2 12h20"></path></svg><span>ES</span></summary><div><a href="./index.html" hreflang="ja" lang="ja">日本語</a><a href="./en.html" hreflang="en" lang="en">English</a><a href="./ko.html" hreflang="ko" lang="ko">한국어</a><a href="./zh-hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="./zh-hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a aria-current="page" href="./es.html" hreflang="es" lang="es">Español</a><a href="./pt-br.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="./de.html" hreflang="de" lang="de">Deutsch</a><a href="./id.html" hreflang="id" lang="id">Bahasa Indonesia</a></div></details><a class="download" href="#download"><svg aria-hidden="true" height="21" viewbox="0 0 24 24" width="21"><path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5"></path></svg>Descargar</a>
+</header>
+<div class="hero wrap">
+<div class="intro">
+<h1><span>Rolling Marbles:<i class="burst"></i></span> <span>Rail Puzzle</span></h1>
+<p>Mueve los puentes y cruza las vías.<br/>¿Encontrarás el camino en los 120 puzles?</p>
+</div>
+<div class="visual"><div class="diorama"><picture><source media="(max-width:700px)" srcset="./assets/toy-small.webp"/><img alt="El cruce lleva el corazón rojo a la derecha y la estrella azul a la izquierda." fetchpriority="high" height="1254" src="./assets/toy.webp" width="1254"/></picture>
+<canvas aria-hidden="true" height="1000" width="1000"></canvas>
+</div>
+<div aria-hidden="true" class="decor"><i></i><i></i><i></i><i></i><i></i></div>
+<button aria-label="Pausar animación" class="motion" hidden="" title="Pausar animación" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M8 5V19M16 5V19"></path></svg></button></div>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Disponible en Google Play" height="250" src="./assets/google-play-badge-es.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>Próximamente</b></span></span>
+</div>
+</div>
+<div class="edge"><svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 1440 74"><path d="M0 45 Q146 -6 326 29 T623 28 T972 44 T1262 46 Q1375 18 1440 31 V74 H0Z"></path></svg></div>
+<a aria-label="Prueba 3 puzles" class="scroll" href="#try"><svg aria-hidden="true" height="16" viewbox="0 0 32 18" width="28"><path d="M3 3l13 12L29 3"></path></svg>Prueba 3 puzles</a>
+</div>
+<main>
+<section aria-labelledby="try-title" id="try">
+<div class="how wrap">
+<h2 id="try-title"><span>¡Que rueden<i class="burst"></i></span> <br/>las canicas!</h2>
+<div class="guide">
+<div class="after-game" hidden=""><p>Has cruzado vías, movido puentes y pasado por la bandera.</p><p>En los niveles difíciles te esperan cuatro canicas y dos banderas. ¿Qué caminos cambiarías primero?</p><a class="textlink" href="#levels" id="see-hard">Ver un puzle difícil <span>↓</span></a></div>
+<p class="steps"><span id="stepNo">Puzle 1 / 3</span><span id="sourceLevel">Fácil Nivel 1</span></p>
+<ol>
+<li><span id="instruction">Toca el puente verde para cruzar las vías.</span></li>
+<li><span id="objective">Pulsa «Rodar». Cada canica debe caer en el agujero con su símbolo.</span></li>
+</ol>
+<p class="tip" id="tip">Prueba dos puzles fáciles y uno de nivel medio en el navegador, sin instalar nada.</p>
+</div>
+<div aria-label="Prueba 3 puzles" class="game" hidden="" role="group">
+<div class="board" role="group">
+<svg aria-hidden="true" class="rails" preserveaspectratio="none" viewbox="0 0 100 100">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="groove" x1="0" x2="0" y1="28" y2="75"><stop stop-color="#003831"></stop><stop offset=".5" stop-color="#007061"></stop><stop offset="1" stop-color="#004439"></stop></lineargradient>
+</defs>
+<g fill="none" id="paths" stroke="url(#groove)" stroke-linecap="round" stroke-width="8"></g>
+</svg>
+<button aria-label="Cruzar las vías" aria-pressed="false" id="bridge" type="button"><span aria-hidden="true" class="finger"><svg viewbox="0 0 56 62"><path d="M20 36V11c0-7 10-7 10 0v15c1-6 9-6 10 0 3-4 8-2 8 3q7-1 6 8l-2 11q-1 11-13 11H28q-8 0-12-6L6 39c-5-6 2-12 7-8l7 6" fill="#fff6dc" stroke="#003e35" stroke-width="3.5"></path><path d="M10 8l3 4M4 20h6M36 11l4-5" stroke="#ff9500" stroke-width="4"></path></svg></span></button>
+<button aria-label="Mover a la derecha" hidden="" id="side" type="button">→</button>
+<button aria-label="Cruzar las vías de abajo" aria-pressed="true" hidden="" id="lower" type="button"></button>
+<div aria-hidden="true" hidden="" id="flag"><i></i><span>♥</span></div>
+<div aria-hidden="true" class="goals"></div><div aria-hidden="true" class="balls"></div>
+</div>
+<div class="finish" hidden="">
+<h3 tabindex="-1">¡Lo lograste!</h3>
+<p>Tres puzles resueltos. Sigue jugando en la app.</p>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Disponible en Google Play" height="250" src="./assets/google-play-badge-es.png" width="646"/></a>
+<small>120 puzles gratis · Con anuncios</small>
+<button id="again" type="button">Volver a jugar</button>
+</div>
+<div class="controls"><button aria-label="Reiniciar el nivel" id="reset" type="button"><svg aria-hidden="true" viewbox="0 0 32 32"><path d="M26 12a11 11 0 1 0 0 9M26 4v8h-8"></path></svg></button><button id="roll" type="button">Rodar</button></div>
+<p aria-atomic="true" id="result" role="status">El corazón a la derecha y la estrella a la izquierda.</p>
+</div>
+<noscript><img alt="Nivel fácil 3 con corazón, estrella, luna y dos puentes" src="./assets/es-0.webp" width="260"/><p>Activa JavaScript para probar los tres puzles.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="level-title" id="levels">
+<div class="wrap">
+<h2 id="level-title"><span>120 puzles.</span> <span>Tú eliges por dónde empezar.</span></h2>
+<div class="showcase">
+<div class="choice">
+<div aria-label="Elegir dificultad" class="switch" hidden="" role="group">
+<button aria-controls="easy" aria-pressed="false">Fácil <small>30</small></button>
+<button aria-controls="medium" aria-pressed="true">Medio <small>60</small></button>
+<button aria-controls="hard" aria-pressed="false">Difícil <small>30</small></button>
+</div>
+<div aria-live="polite" class="descriptions">
+<article id="easy"><h3>Cambia dos caminos</h3><p>30 puzles fáciles. Sigue el camino del corazón desde arriba. Si mueves un solo puente, la estrella también cambia de rumbo.</p></article>
+<article id="medium"><h3>¡No te saltes la bandera!</h3><p>60 puzles de nivel medio. El corazón debe pasar por su bandera antes de llegar al agujero. ¿Lograrás que lleguen también las otras dos canicas?</p></article>
+<article id="hard"><h3>Empieza por el final</h3><p>30 puzles difíciles. Hay cuatro canicas, dos banderas y puentes fijos. Sigue las vías desde los agujeros hasta la salida.</p></article>
+</div>
+<a class="textlink" href="#download">Jugar en la app <span>→</span></a>
+</div>
+<div class="phone">
+<img alt="Nivel fácil 3 con corazón, estrella, luna y dos puentes" height="1550" hidden="" loading="lazy" src="./assets/es-0.webp" width="780"/>
+<img alt="Nivel medio 1 con la bandera del corazón en el centro" height="1550" loading="lazy" src="./assets/es-1.webp" width="780"/>
+<img alt="Nivel difícil 30 con cuatro canicas, dos banderas y siete puentes" height="1550" hidden="" loading="lazy" src="./assets/es-2.webp" width="780"/>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="feature-title" id="features">
+<h2 id="feature-title">Una pausa a tu ritmo</h2>
+<div class="reasons wrap">
+<div><i aria-hidden="true"></i><div><h3>Sin límite de tiempo</h3><p>Piensa con calma y prueba tantas veces como quieras.</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>Sin conexión</h3><p>Sigue donde lo dejaste, incluso en el tren sin cobertura.</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>Los 120 son gratis</h3><p>Juega en el orden que quieras. ¿Te atreves a empezar por el más difícil?</p></div></div>
+</div>
+</section>
+<div aria-hidden="true" class="scroll-rail"><i>♥</i></div>
+<section aria-labelledby="faq-title" id="faq">
+<h2 id="faq-title">Preguntas frecuentes</h2>
+<details><summary>¿Qué es Rolling Marbles: Rail Puzzle?</summary><p>Es un juego de lógica para una persona. Toca los puentes verdes para cruzar las vías o dejarlas rectas. Desliza los puentes con flechas hacia los lados hasta que cada canica llegue al agujero con su símbolo.</p></details>
+<details><summary>¿Puedo jugar sin instalar la app?</summary><p>Sí. <a href="#try">Prueba tres puzles aquí</a>. Los niveles 1 y 2 de Fácil y el 1 de Medio te enseñan a tocar, deslizar y pasar por una bandera. El progreso del navegador no se transfiere a la app.</p></details>
+<details><summary>¿Son gratis todos los niveles?</summary><p>Sí. Tienes 30 niveles fáciles, 60 medios y 30 difíciles. No necesitas cuenta ni hay compras en la app. Hay anuncios de banner y de apertura. Los de apertura no aparecen en las 24 horas siguientes al primer inicio ni en las 24 horas posteriores a cada aparición.</p></details>
+<details><summary>¿Se puede jugar sin internet?</summary><p>Sí. Tras instalar la app, puedes jugar a los 120 puzles sin conexión. La posición de los puentes de cada nivel se guarda en tu dispositivo.</p></details>
+<details><summary>Todas las canicas han llegado. ¿Por qué no he ganado?</summary><p>Es obligatorio pasar por las banderas. La canica con el corazón debe pasar por la bandera del corazón antes de llegar a su agujero. Si hay dos banderas, por cada una debe pasar la canica correspondiente.</p></details>
+<details><summary>¿Cómo puedo pedir una pista?</summary><p>Pulsa «Pista» para ver en qué puente fijarte y «Jugada» para saber qué hacer. En los ajustes también puedes reducir la velocidad de las canicas.</p></details>
+<details><summary>¿En qué dispositivos e idiomas está disponible?</summary><p>Puedes descargarlo en Google Play para móviles y tabletas Android. La versión para iPhone y iPad estará disponible próximamente. Idiomas disponibles: español, inglés, japonés, coreano, chino simplificado y tradicional, portugués de Brasil, alemán e indonesio.</p></details>
+</section>
+</main>
+<footer class="sun" id="download">
+<h2><img alt="" height="104" src="./assets/icon.webp" width="104"/><span>Rolling Marbles:<br/>Rail Puzzle</span></h2>
+<p>120 puzles gratis · Con anuncios</p>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Disponible en Google Play" height="250" src="./assets/google-play-badge-es.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>Próximamente</b></span></span>
+</div>
+<div class="links"><a href="https://hinomaru-labs.com/en/">Quiénes somos</a><a href="https://hinomaru-labs.com/support.html">Ayuda</a><a href="https://hinomaru-labs.com/privacy.html">Privacidad</a></div>
+<small>© Hinomaru Labs　/　Rolling Marbles: Rail Puzzle</small>
+</footer>
+</body>
+</html>

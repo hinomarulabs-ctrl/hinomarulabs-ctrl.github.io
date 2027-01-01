@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Rolling Marbles: Rail Puzzle | Quebra-cabeça de bolinhas grátis</title>
+<meta content="Mova as pontes e leve cada bolinha ao buraco certo. Teste 3 desafios no navegador e jogue as 120 fases offline no app grátis para Android." name="description"/>
+<meta content="#fff3c1" name="theme-color"/>
+<meta content="max-image-preview:large" name="robots"/>
+<link href="https://hinomaru-labs.com/rolling-marbles/pt-br.html" rel="canonical"/>
+<link href="./assets/favicon.webp" rel="icon" type="image/webp"/>
+<link href="./assets/icon.png" rel="apple-touch-icon"/>
+<meta content="Hinomaru Labs" property="og:site_name"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="website" property="og:type"/>
+<meta content="Rolling Marbles: Rail Puzzle | Quebra-cabeça de bolinhas grátis" property="og:title"/>
+<meta content="Mova as pontes e leve cada bolinha ao buraco certo. Teste 3 desafios no navegador e jogue as 120 fases offline no app grátis para Android." property="og:description"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/pt-br.html" property="og:url"/>
+<meta content="https://hinomaru-labs.com/rolling-marbles/assets/share-pt-BR.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Os trilhos cruzados levam o coração vermelho para a direita e a estrela azul para a esquerda." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link as="image" href="./assets/toy.webp" media="(width &gt; 700px)" rel="preload"/>
+<link as="image" href="./assets/toy-small.webp" media="(max-width:700px)" rel="preload"/>
+<link href="./style.css" rel="stylesheet"/>
+<script defer="" src="./game.js"></script>
+<script defer="" src="./marbles.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hinomaru-labs.com/#organization","name":"Hinomaru Labs","url":"https://hinomaru-labs.com/"},{"@type":"WebPage","@id":"https://hinomaru-labs.com/rolling-marbles/pt-br.html#page","url":"https://hinomaru-labs.com/rolling-marbles/pt-br.html","name":"Rolling Marbles: Rail Puzzle | Quebra-cabeça de bolinhas grátis","inLanguage":"pt-BR","mainEntity":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://hinomaru-labs.com/rolling-marbles/assets/share-pt-BR.jpg","width":1200,"height":630},"hasPart":{"@id":"https://hinomaru-labs.com/rolling-marbles/pt-br.html#try"},"description":"Mova as pontes e leve cada bolinha ao buraco certo. Teste 3 desafios no navegador e jogue as 120 fases offline no app grátis para Android."},{"@type":["MobileApplication","VideoGame"],"@id":"https://hinomaru-labs.com/rolling-marbles/#game","name":"Rolling Marbles: Rail Puzzle","alternateName":"ずらして！レールパズル","url":"https://hinomaru-labs.com/rolling-marbles/pt-br.html","image":"https://hinomaru-labs.com/rolling-marbles/assets/icon.png","description":"Mova as pontes e leve cada bolinha ao buraco certo. Teste 3 desafios no navegador e jogue as 120 fases offline no app grátis para Android.","applicationCategory":"GameApplication","genre":"Quebra-cabeça de bolinhas","playMode":"https://schema.org/SinglePlayer","isAccessibleForFree":true,"author":{"@id":"https://hinomaru-labs.com/#organization"},"inLanguage":["ja","en","ko","zh-Hans","zh-Hant","es","pt-BR","de","id"],"publisher":{"@id":"https://hinomaru-labs.com/#organization"},"operatingSystem":"Android","downloadUrl":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL","url":"https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"},"screenshot":["https://hinomaru-labs.com/rolling-marbles/assets/pt-BR-0.webp","https://hinomaru-labs.com/rolling-marbles/assets/pt-BR-1.webp","https://hinomaru-labs.com/rolling-marbles/assets/pt-BR-2.webp"]},{"@type":"WebPageElement","@id":"https://hinomaru-labs.com/rolling-marbles/pt-br.html#try","name":"Jogue 3 fases aqui","description":"Sim. Experimente três fases aqui. As fases 1 e 2 do nível Fácil e a fase 1 do Médio ensinam a tocar, deslizar e passar pela bandeira. O progresso no navegador não é transferido para o app.","about":{"@id":"https://hinomaru-labs.com/rolling-marbles/#game"},"inLanguage":"pt-BR"}]}</script>
+<link href="https://hinomaru-labs.com/rolling-marbles/" hreflang="ja" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="en" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/ko.html" hreflang="ko" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hans.html" hreflang="zh-Hans" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/zh-hant.html" hreflang="zh-Hant" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/es.html" hreflang="es" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/pt-br.html" hreflang="pt-BR" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/de.html" hreflang="de" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/id.html" hreflang="id" rel="alternate"/><link href="https://hinomaru-labs.com/rolling-marbles/en.html" hreflang="x-default" rel="alternate"/><link href="./global.css" rel="stylesheet"/><script id="messages" type="application/json">{"board":["Mover para a esquerda","Mover para a direita","Cruzar os trilhos","Cruzar os trilhos de cima","Cruzar os trilhos de baixo","Bolinhas da esquerda para a direita","Buracos da esquerda para a direita","A bandeira do coração fica no centro, abaixo da primeira ponte."],"names":["coração","estrela","lua"],"demo":"Desafio","source":["Fácil Fase 1","Fácil Fase 2","Médio Fase 1"],"how":["Toque na ponte verde para cruzar os trilhos.","Toque na seta para mover a ponte uma posição para a direita.","Faça o coração passar pela bandeira do meio."],"hint":["Coração à direita e estrela à esquerda.","Troque os caminhos da estrela e da lua.","Passe pela bandeira do coração e acerte os três buracos."],"objective":["Toque em “Rolar”. Cada bolinha precisa cair no buraco com o mesmo símbolo.","São duas pontes. Quais trilhos precisam se cruzar para todas as bolinhas chegarem?"],"tip":["Jogue duas fases fáceis e uma de nível médio no navegador. Não precisa instalar nada.","Você também pode arrastar a ponte para os lados. Toque nela para alternar entre trilhos retos e cruzados.","Deslize a ponte de cima. Toque em qualquer uma para mudar os trilhos. Um sinal de confirmação aparece quando o coração passa pela bandeira."],"end":"Agora são <br>quatro bolinhas.","roll":"Rolar","edit":"Ajustar","move":["Ponte","Ponte de cima","Ponte de baixo","Trilhos cruzados","Trilhos retos"],"won":["Acertou! Agora são três bolinhas.","Muito bem! Agora tem uma bandeira.","Passou pela bandeira e venceu os três desafios!","Fase 2","Fase 3","Resultado"],"miss":["Os buracos estão certos, mas faltou a bandeira. Cruze os dois trilhos da esquerda na ponte de cima.","O coração não passou pela bandeira. Cruze os dois trilhos da esquerda na ponte de cima.","Toque na ponte verde para cruzar os trilhos.","Mova a ponte para a direita e cruze os trilhos da estrela e da lua.","Passou pela bandeira! Deixe retos os trilhos da ponte de baixo."],"pause":"Pausar animação","resume":"Reproduzir animação"}</script><meta content="ja_JP" property="og:locale:alternate"/><meta content="en_US" property="og:locale:alternate"/><meta content="ko_KR" property="og:locale:alternate"/><meta content="zh_CN" property="og:locale:alternate"/><meta content="zh_TW" property="og:locale:alternate"/><meta content="es_ES" property="og:locale:alternate"/><meta content="de_DE" property="og:locale:alternate"/><meta content="id_ID" property="og:locale:alternate"/><script defer="" src="./language.js"></script></head>
+<body>
+<a class="skip" href="#try">Ir para a demonstração</a>
+<div class="sun" id="top">
+<header class="wrap">
+<a class="brand" href="#top"><img alt="" height="56" src="./assets/icon.webp" width="56"/>Rolling Marbles</a>
+<nav aria-label="Menu principal"><a href="#try">Como jogar</a><a href="#levels">Fases</a><a href="#faq">Dúvidas</a></nav>
+<details class="languages"><summary aria-label="Idioma · Português (Brasil)" title="Idioma"><svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4.6" ry="10"></ellipse><path d="M2 12h20"></path></svg><span>PT</span></summary><div><a href="./index.html" hreflang="ja" lang="ja">日本語</a><a href="./en.html" hreflang="en" lang="en">English</a><a href="./ko.html" hreflang="ko" lang="ko">한국어</a><a href="./zh-hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="./zh-hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="./es.html" hreflang="es" lang="es">Español</a><a aria-current="page" href="./pt-br.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="./de.html" hreflang="de" lang="de">Deutsch</a><a href="./id.html" hreflang="id" lang="id">Bahasa Indonesia</a></div></details><a class="download" href="#download"><svg aria-hidden="true" height="21" viewbox="0 0 24 24" width="21"><path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5"></path></svg>Baixar</a>
+</header>
+<div class="hero wrap">
+<div class="intro">
+<h1><span>Rolling Marbles:<i class="burst"></i></span> <span>Rail Puzzle</span></h1>
+<p>Deslize as pontes e cruze os trilhos.<br/>Consegue achar o caminho nas 120 fases?</p>
+</div>
+<div class="visual"><div class="diorama"><picture><source media="(max-width:700px)" srcset="./assets/toy-small.webp"/><img alt="Os trilhos cruzados levam o coração vermelho para a direita e a estrela azul para a esquerda." fetchpriority="high" height="1254" src="./assets/toy.webp" width="1254"/></picture>
+<canvas aria-hidden="true" height="1000" width="1000"></canvas>
+</div>
+<div aria-hidden="true" class="decor"><i></i><i></i><i></i><i></i><i></i></div>
+<button aria-label="Pausar animação" class="motion" hidden="" title="Pausar animação" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M8 5V19M16 5V19"></path></svg></button></div>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Disponível no Google Play" height="250" src="./assets/google-play-badge-pt-br.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>Em breve</b></span></span>
+</div>
+</div>
+<div class="edge"><svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 1440 74"><path d="M0 45 Q146 -6 326 29 T623 28 T972 44 T1262 46 Q1375 18 1440 31 V74 H0Z"></path></svg></div>
+<a aria-label="Jogue 3 fases aqui" class="scroll" href="#try"><svg aria-hidden="true" height="16" viewbox="0 0 32 18" width="28"><path d="M3 3l13 12L29 3"></path></svg>Jogue 3 fases aqui</a>
+</div>
+<main>
+<section aria-labelledby="try-title" id="try">
+<div class="how wrap">
+<h2 id="try-title"><span>Vamos soltar<i class="burst"></i></span> <br/>as bolinhas?</h2>
+<div class="guide">
+<div class="after-game" hidden=""><p>Você cruzou trilhos, moveu pontes e passou pela bandeira.</p><p>Nas fases difíceis, são quatro bolinhas e duas bandeiras. Quais caminhos você trocaria primeiro?</p><a class="textlink" href="#levels" id="see-hard">Ver uma fase difícil <span>↓</span></a></div>
+<p class="steps"><span id="stepNo">Desafio 1 / 3</span><span id="sourceLevel">Fácil Fase 1</span></p>
+<ol>
+<li><span id="instruction">Toque na ponte verde para cruzar os trilhos.</span></li>
+<li><span id="objective">Toque em “Rolar”. Cada bolinha precisa cair no buraco com o mesmo símbolo.</span></li>
+</ol>
+<p class="tip" id="tip">Jogue duas fases fáceis e uma de nível médio no navegador. Não precisa instalar nada.</p>
+</div>
+<div aria-label="Jogue 3 fases aqui" class="game" hidden="" role="group">
+<div class="board" role="group">
+<svg aria-hidden="true" class="rails" preserveaspectratio="none" viewbox="0 0 100 100">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="groove" x1="0" x2="0" y1="28" y2="75"><stop stop-color="#003831"></stop><stop offset=".5" stop-color="#007061"></stop><stop offset="1" stop-color="#004439"></stop></lineargradient>
+</defs>
+<g fill="none" id="paths" stroke="url(#groove)" stroke-linecap="round" stroke-width="8"></g>
+</svg>
+<button aria-label="Cruzar os trilhos" aria-pressed="false" id="bridge" type="button"><span aria-hidden="true" class="finger"><svg viewbox="0 0 56 62"><path d="M20 36V11c0-7 10-7 10 0v15c1-6 9-6 10 0 3-4 8-2 8 3q7-1 6 8l-2 11q-1 11-13 11H28q-8 0-12-6L6 39c-5-6 2-12 7-8l7 6" fill="#fff6dc" stroke="#003e35" stroke-width="3.5"></path><path d="M10 8l3 4M4 20h6M36 11l4-5" stroke="#ff9500" stroke-width="4"></path></svg></span></button>
+<button aria-label="Mover para a direita" hidden="" id="side" type="button">→</button>
+<button aria-label="Cruzar os trilhos de baixo" aria-pressed="true" hidden="" id="lower" type="button"></button>
+<div aria-hidden="true" hidden="" id="flag"><i></i><span>♥</span></div>
+<div aria-hidden="true" class="goals"></div><div aria-hidden="true" class="balls"></div>
+</div>
+<div class="finish" hidden="">
+<h3 tabindex="-1">Mandou bem!</h3>
+<p>Você passou das três fases. Continue no app.</p>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Disponível no Google Play" height="250" src="./assets/google-play-badge-pt-br.png" width="646"/></a>
+<small>120 fases grátis · Com anúncios</small>
+<button id="again" type="button">Jogar de novo</button>
+</div>
+<div class="controls"><button aria-label="Reiniciar a fase" id="reset" type="button"><svg aria-hidden="true" viewbox="0 0 32 32"><path d="M26 12a11 11 0 1 0 0 9M26 4v8h-8"></path></svg></button><button id="roll" type="button">Rolar</button></div>
+<p aria-atomic="true" id="result" role="status">Coração à direita e estrela à esquerda.</p>
+</div>
+<noscript><img alt="Fase fácil 3 com coração, estrela, lua e duas pontes" src="./assets/pt-BR-0.webp" width="260"/><p>Ative o JavaScript para jogar as três fases.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="level-title" id="levels">
+<div class="wrap">
+<h2 id="level-title"><span>120 fases.</span> <span>Comece por onde quiser.</span></h2>
+<div class="showcase">
+<div class="choice">
+<div aria-label="Escolher dificuldade" class="switch" hidden="" role="group">
+<button aria-controls="easy" aria-pressed="false">Fácil <small>30</small></button>
+<button aria-controls="medium" aria-pressed="true">Médio <small>60</small></button>
+<button aria-controls="hard" aria-pressed="false">Difícil <small>30</small></button>
+</div>
+<div aria-live="polite" class="descriptions">
+<article id="easy"><h3>Troque dois caminhos</h3><p>30 fases fáceis. Siga o coração desde o início. Ao mover uma única ponte, você também muda o caminho da estrela.</p></article>
+<article id="medium"><h3>Passe pela bandeira</h3><p>60 fases de nível médio. O coração precisa passar pela bandeira dele antes de cair no buraco. E as outras duas bolinhas, vão chegar ao lugar certo?</p></article>
+<article id="hard"><h3>Comece pelo fim</h3><p>30 fases difíceis. Com quatro bolinhas, duas bandeiras e pontes fixas, vale a pena seguir os trilhos dos buracos até o ponto de partida.</p></article>
+</div>
+<a class="textlink" href="#download">Jogar no app <span>→</span></a>
+</div>
+<div class="phone">
+<img alt="Fase fácil 3 com coração, estrela, lua e duas pontes" height="1550" hidden="" loading="lazy" src="./assets/pt-BR-0.webp" width="780"/>
+<img alt="Fase média 1 com a bandeira do coração no meio" height="1550" loading="lazy" src="./assets/pt-BR-1.webp" width="780"/>
+<img alt="Fase difícil 30 com quatro bolinhas, duas bandeiras e sete pontes" height="1550" hidden="" loading="lazy" src="./assets/pt-BR-2.webp" width="780"/>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="feature-title" id="features">
+<h2 id="feature-title">Uma pausa no seu ritmo</h2>
+<div class="reasons wrap">
+<div><i aria-hidden="true"></i><div><h3>Sem limite de tempo</h3><p>Pense com calma e tente quantas vezes quiser.</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>Jogue offline</h3><p>Mesmo sem sinal, dá para retomar a fase de onde você parou.</p></div></div>
+<div><i aria-hidden="true"></i><div><h3>120 fases grátis</h3><p>Todas as fases estão liberadas. Você pode até começar pela mais difícil.</p></div></div>
+</div>
+</section>
+<div aria-hidden="true" class="scroll-rail"><i>♥</i></div>
+<section aria-labelledby="faq-title" id="faq">
+<h2 id="faq-title">Perguntas frequentes</h2>
+<details><summary>O que é Rolling Marbles: Rail Puzzle?</summary><p>É um jogo de lógica para uma pessoa. Toque nas pontes verdes para cruzar os trilhos ou deixá-los retos. Deslize as pontes com setas para os lados e leve cada bolinha ao buraco com o mesmo símbolo.</p></details>
+<details><summary>Dá para jogar sem instalar o app?</summary><p>Sim. <a href="#try">Experimente três fases aqui</a>. As fases 1 e 2 do nível Fácil e a fase 1 do Médio ensinam a tocar, deslizar e passar pela bandeira. O progresso no navegador não é transferido para o app.</p></details>
+<details><summary>Todas as fases são gratuitas?</summary><p>Sim. São 30 fases fáceis, 60 médias e 30 difíceis, sem cadastro nem compras no app. Há banners e anúncios de abertura. Os anúncios de abertura não aparecem nas primeiras 24 horas de uso nem nas 24 horas após cada exibição.</p></details>
+<details><summary>Posso jogar sem internet?</summary><p>Sim. Depois de instalar o app, você pode jogar as 120 fases offline. A posição das pontes de cada fase fica salva no aparelho.</p></details>
+<details><summary>Acertei todos os buracos. Por que não passei de fase?</summary><p>É obrigatório passar pelas bandeiras. A bolinha de coração deve passar pela bandeira de coração antes de cair no buraco. Se houver duas bandeiras, cada uma exige a bolinha com o símbolo correspondente.</p></details>
+<details><summary>Como vejo uma dica?</summary><p>Toque em “Dica” para ver qual ponte observar e em “Jogada” para saber o que fazer. Também dá para diminuir a velocidade das bolinhas nas configurações.</p></details>
+<details><summary>Quais aparelhos e idiomas são compatíveis?</summary><p>O jogo está no Google Play para celulares e tablets Android. A versão para iPhone e iPad chega em breve. Há nove opções de idioma, incluindo português do Brasil, inglês, japonês, coreano, chinês simplificado e tradicional, espanhol, alemão e indonésio.</p></details>
+</section>
+</main>
+<footer class="sun" id="download">
+<h2><img alt="" height="104" src="./assets/icon.webp" width="104"/><span>Rolling Marbles:<br/>Rail Puzzle</span></h2>
+<p>120 fases grátis · Com anúncios</p>
+<div class="badges">
+<a class="store" href="https://play.google.com/store/apps/details?id=com.hinomarulabs.koroiro"><img alt="Disponível no Google Play" height="250" src="./assets/google-play-badge-pt-br.png" width="646"/></a>
+<span class="ios"><svg aria-hidden="true" viewbox="0 0 24 32"><rect height="29" rx="3.5" width="18" x="3" y="1.5"></rect><path d="M10 5h4m-4 22h4"></path></svg><span>iPhone / iPad<br/><b>Em breve</b></span></span>
+</div>
+<div class="links"><a href="https://hinomaru-labs.com/en/">Sobre nós</a><a href="https://hinomaru-labs.com/support.html">Suporte</a><a href="https://hinomaru-labs.com/privacy.html">Privacidade</a></div>
+<small>© Hinomaru Labs　/　Rolling Marbles: Rail Puzzle</small>
+</footer>
+</body>
+</html>
